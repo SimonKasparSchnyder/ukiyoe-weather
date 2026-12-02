@@ -163,6 +163,23 @@ function hueSat([r, g, b]) {
   return [(h * 60 + 360) % 360, s];
 }
 
+/** Warm and clearly coloured (red, orange, ochre): a colour that reads as a sun. */
+function isWarm([r, g, b]) {
+  const [h] = hueSat([r, g, b]);
+  return (Math.max(r, g, b) - Math.min(r, g, b)) / 255 >= 0.15 && (h < 60 || h >= 335);
+}
+const SUN_FALLBACK = [200, 146, 58]; // soft ochre, for prints without any warm ink
+
+/** The sun's colour: the print's lighter ink if it is warm, else its most colourful warm ink, else soft ochre. */
+function sunInk(print) {
+  const c = print.colors || {};
+  const lighter = hexToRgb(c.accent_dark);
+  if (lighter && isWarm(lighter)) return lighter;
+  const chroma = ([r, g, b]) => Math.max(r, g, b) - Math.min(r, g, b);
+  const warm = [...(c.palette || []), c.accent_light, ...(print.palette || [])].map(hexToRgb).filter((x) => x && isWarm(x));
+  return warm.sort((a, b) => chroma(b) - chroma(a))[0] || SUN_FALLBACK;
+}
+
 /** Dark-mode paper: near black, carrying the hue of one of the print's dark inks, with only a little colour. */
 function darkPaper(ink) {
   const [h, s] = ink ? hueSat(ink) : [40, 0.1];
@@ -206,9 +223,11 @@ function applyPalette(print) {
   const inkD = hexToRgb(measured.accent_dark) || inkL;
   if (inkL) root.setProperty("--accent-l", css(withContrast(inkL, PANEL_LIGHT, [0, 0, 0])));
   if (inkD) root.setProperty("--accent-d", css(withContrast(inkD, PANEL_DARK, [255, 255, 255])));
-  // the sun in the weather icons, light mode: the lighter ink (the dark-mode accent), darkened only as far as needed
-  // to stand out against the light panel (3 : 1, the contrast guideline for graphics). In dark mode it is the accent.
-  if (inkD) root.setProperty("--sun-l", css(withContrast(inkD, PANEL_LIGHT, [0, 0, 0], 3)));
+  // the sun in the weather icons: a warm ink of the print (see sunInk), darkened or lightened only as far as needed to
+  // stand out against the light or dark panel (3 : 1, the contrast guideline for graphics)
+  const sunCol = sunInk(print);
+  root.setProperty("--sun-l", css(withContrast(sunCol, PANEL_LIGHT, [0, 0, 0], 3)));
+  root.setProperty("--sun-d", css(withContrast(sunCol, PANEL_DARK, [255, 255, 255], 3)));
 
   // surround, dark mode: near-black paper tinted with the print's dark ink (the same one the light panel's accent uses)
   root.setProperty("--paper-d", darkPaper(inkL));

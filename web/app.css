@@ -24,7 +24,7 @@
   --ink: #2a2620; --muted: #6f675b; --line: rgba(60, 50, 35, .16);
   --panel: #f8f4ea; --panel-alpha: 86%;
   --accent: var(--accent-l, #8c3b2b); /* --accent-l / --accent-d are set from the print's palette */
-  --sun: var(--sun-l, var(--accent));  /* the sun in the weather icons: the print's lighter ink (see applyPalette) */
+  --sun: var(--sun-l, var(--accent));  /* the sun in the weather icons: a warm ink of the print (sunInk in app.js) */
   --on-accent: #fff;                  /* text on an accent-coloured button */
   --ui-scale: 1;                      /* size of the panel, buttons and dialogs */
   --u: calc(1px * var(--ui-scale));
@@ -47,7 +47,7 @@
     --ink: #ece5d6; --muted: #a59b8a; --line: rgba(236, 229, 214, .14);
     --panel: #23201b; --panel-alpha: 84%;
     --plain: var(--paper-d, #1b1915); --mat: var(--plain); --washi-fibres: var(--washi-fibres-soft);
-    --accent: var(--accent-d, #e0a48f); --on-accent: #1c1a17; --sun: var(--accent);
+    --accent: var(--accent-d, #e0a48f); --on-accent: #1c1a17; --sun: var(--sun-d, var(--accent));
     --shadow: 0 2px 18px rgba(0, 0, 0, .5);
     color-scheme: dark;
   }
@@ -67,7 +67,7 @@
   --ink: #ece5d6; --muted: #a59b8a; --line: rgba(236, 229, 214, .14);
   --panel: #23201b; --panel-alpha: 84%;
   --plain: var(--paper-d, #1b1915); --mat: var(--plain); --washi-fibres: var(--washi-fibres-soft);
-  --accent: var(--accent-d, #e0a48f); --on-accent: #1c1a17; --sun: var(--accent);
+  --accent: var(--accent-d, #e0a48f); --on-accent: #1c1a17; --sun: var(--sun-d, var(--accent));
   --shadow: 0 2px 18px rgba(0, 0, 0, .5);
   color-scheme: dark;
 }
