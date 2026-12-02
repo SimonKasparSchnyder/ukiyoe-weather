@@ -31,4 +31,4 @@ Then open <http://localhost:8766/web/>. Add `?dev` to the address for developer 
 
 ## Licence
 
-Code: MIT (see [LICENSE](LICENSE)). Prints, font and data are covered by their own terms — see the Credits in the app.
+Code: MIT (see [LICENSE](LICENSE)). Prints, font and data are covered by their own terms — see About in the app.

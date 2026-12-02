@@ -168,7 +168,7 @@ a { color: var(--accent); }
 .actions button.primary { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
 .status { color: var(--muted); font-size: calc(11 * var(--u)); margin: 0; line-height: 1.3; }
 
-/* pills: the minimised weather box and the Credits button share one shape, 34 units tall like the round gear button
+/* pills: the minimised weather box and the About button share one shape, 34 units tall like the round gear button
    (5.5 + 21 line + 5.5 padding + 2 border) */
 .expand, .pill-btn { border: 1px solid var(--line); border-radius: var(--radius);
   padding: calc(5.5 * var(--u)) calc(13 * var(--u)); cursor: pointer; font-size: calc(15 * var(--u)); line-height: calc(21 * var(--u));
@@ -213,7 +213,7 @@ body:not(.dev) .dev-only { display: none !important; }
 .status[hidden] { display: none; }
 .credits p { margin: 0; font-size: calc(13.5 * var(--u)); line-height: 1.45; }
 
-/* always-visible controls: the Credits pill and the settings gear, bottom right */
+/* always-visible controls: the About pill and the settings gear, bottom right */
 .controls { position: absolute; z-index: 6; display: flex; gap: calc(8 * var(--u)); }
 .round-btn { width: calc(34 * var(--u)); height: calc(34 * var(--u)); border-radius: 50%; padding: 0; cursor: pointer;
   display: grid; place-items: center; color: var(--ink); border: 1px solid var(--line);

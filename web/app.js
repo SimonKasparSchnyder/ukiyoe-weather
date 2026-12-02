@@ -276,7 +276,7 @@ function layout() {
   const belowW = Math.min(B.max_width_px * scale, vw - 2 * pad);
   const overlayW = Math.min(O.max_width_px * scale, vw - 2 * inset);
 
-  // the always-visible buttons (credits, settings) sit in the bottom-right corner; the panel keeps clear of them
+  // the always-visible buttons (About, settings) sit in the bottom-right corner; the panel keeps clear of them
   const controls = $("controls");
   Object.assign(controls.style, { right: `${inset}px`, bottom: `${inset}px` });
   const ctrlW = controls.offsetWidth, gap = 8 * scale;
