@@ -24,6 +24,7 @@
   --ink: #2a2620; --muted: #6f675b; --line: rgba(60, 50, 35, .16);
   --panel: #f8f4ea; --panel-alpha: 86%;
   --accent: var(--accent-l, #8c3b2b); /* --accent-l / --accent-d are set from the print's palette */
+  --sun: var(--sun-l, var(--accent));  /* the sun in the weather icons: the print's lighter ink (see applyPalette) */
   --on-accent: #fff;                  /* text on an accent-coloured button */
   --ui-scale: 1;                      /* size of the panel, buttons and dialogs */
   --u: calc(1px * var(--ui-scale));
@@ -46,7 +47,7 @@
     --ink: #ece5d6; --muted: #a59b8a; --line: rgba(236, 229, 214, .14);
     --panel: #23201b; --panel-alpha: 84%;
     --plain: var(--paper-d, #1b1915); --mat: var(--plain); --washi-fibres: var(--washi-fibres-soft);
-    --accent: var(--accent-d, #e0a48f); --on-accent: #1c1a17;
+    --accent: var(--accent-d, #e0a48f); --on-accent: #1c1a17; --sun: var(--accent);
     --shadow: 0 2px 18px rgba(0, 0, 0, .5);
     color-scheme: dark;
   }
@@ -66,7 +67,7 @@
   --ink: #ece5d6; --muted: #a59b8a; --line: rgba(236, 229, 214, .14);
   --panel: #23201b; --panel-alpha: 84%;
   --plain: var(--paper-d, #1b1915); --mat: var(--plain); --washi-fibres: var(--washi-fibres-soft);
-  --accent: var(--accent-d, #e0a48f); --on-accent: #1c1a17;
+  --accent: var(--accent-d, #e0a48f); --on-accent: #1c1a17; --sun: var(--accent);
   --shadow: 0 2px 18px rgba(0, 0, 0, .5);
   color-scheme: dark;
 }
@@ -122,6 +123,7 @@ a { color: var(--accent); }
   stroke-linecap: round; stroke-linejoin: round; }
 .ico .f { fill: currentColor; stroke: none; }
 .ico .bg { fill: var(--panel); }
+.ico .sun { color: var(--sun); }
 .now-main { display: flex; align-items: baseline; gap: calc(8 * var(--u)); flex-wrap: wrap; }
 .temp { font-size: calc(32 * var(--u)); line-height: 1; font-weight: 400; font-variant-numeric: tabular-nums; }
 .cond { font-size: calc(15 * var(--u)); }

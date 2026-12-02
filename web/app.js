@@ -206,6 +206,9 @@ function applyPalette(print) {
   const inkD = hexToRgb(measured.accent_dark) || inkL;
   if (inkL) root.setProperty("--accent-l", css(withContrast(inkL, PANEL_LIGHT, [0, 0, 0])));
   if (inkD) root.setProperty("--accent-d", css(withContrast(inkD, PANEL_DARK, [255, 255, 255])));
+  // the sun in the weather icons, light mode: the lighter ink (the dark-mode accent), darkened only as far as needed
+  // to stand out against the light panel (3 : 1, the contrast guideline for graphics). In dark mode it is the accent.
+  if (inkD) root.setProperty("--sun-l", css(withContrast(inkD, PANEL_LIGHT, [0, 0, 0], 3)));
 
   // surround, dark mode: near-black paper tinted with the print's dark ink (the same one the light panel's accent uses)
   root.setProperty("--paper-d", darkPaper(inkL));

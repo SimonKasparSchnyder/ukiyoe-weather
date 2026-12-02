@@ -1,5 +1,6 @@
 // Icon set: thin line drawings on a 24 × 24 grid, drawn in the current text colour.
 // Parts with class "f" are filled; class "bg" is filled with the panel colour to hide what lies behind.
+// The sun of the weather icons sits in a group with class "sun", so it can take its own colour (--sun in app.css).
 // Rain is drawn as fine slanted lines and mist as long bands, after the ukiyo-e conventions.
 
 const svg = (body, label) =>
@@ -19,7 +20,7 @@ function rays(cx, cy, r1, r2, angles) {
 }
 
 const sun = (cx, cy, r, rayIn, rayOut) =>
-  `<circle class="f" cx="${cx}" cy="${cy}" r="${r}"/>` + rays(cx, cy, rayIn, rayOut, [0, 45, 90, 135, 180, 225, 270, 315]);
+  `<g class="sun"><circle class="f" cx="${cx}" cy="${cy}" r="${r}"/>${rays(cx, cy, rayIn, rayOut, [0, 45, 90, 135, 180, 225, 270, 315])}</g>`;
 
 const MOON = (s = 1, dx = 0, dy = 0) =>
   `<path class="f" transform="translate(${dx} ${dy}) scale(${s})" d="M19 14.6A7.6 7.6 0 1 1 9.4 5a6 6 0 0 0 9.6 9.6z"/>`;
