@@ -152,6 +152,23 @@ function hexToRgb(h) {
 const lum = ([r, g, b]) => (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255;
 const mix = (a, b, t) => a.map((x, i) => Math.round(x * (1 - t) + b[i] * t));
 const css = ([r, g, b]) => `rgb(${r} ${g} ${b})`;
+
+/** Hue (0–360) and saturation (0–1) of an RGB colour, as in HSL. */
+function hueSat([r, g, b]) {
+  r /= 255; g /= 255; b /= 255;
+  const max = Math.max(r, g, b), min = Math.min(r, g, b), d = max - min, l = (max + min) / 2;
+  if (!d) return [0, 0];
+  const s = d / (1 - Math.abs(2 * l - 1));
+  const h = max === r ? ((g - b) / d) % 6 : max === g ? (b - r) / d + 2 : (r - g) / d + 4;
+  return [(h * 60 + 360) % 360, s];
+}
+
+/** Dark-mode paper: near black, carrying the hue of one of the print's dark inks, with only a little colour. */
+function darkPaper(ink) {
+  const [h, s] = ink ? hueSat(ink) : [40, 0.1];
+  const sat = Math.min(0.32, Math.max(0.06, s * 0.45));
+  return `hsl(${Math.round(h)} ${Math.round(sat * 100)}% 11%)`;
+}
 const PANEL_LIGHT = [248, 244, 234], PANEL_DARK = [35, 32, 27]; // --panel in light and dark mode
 
 /** WCAG contrast ratio between two colours. */
@@ -179,9 +196,9 @@ function applyPalette(print) {
   const cols = (print.palette || []).map(hexToRgb).filter(Boolean).sort((a, b) => lum(a) - lum(b));
   const dark = cols[0], light = cols[cols.length - 1];
 
-  // surround: the print's paper colour as measured from the scan, else the tagger's lightest colour toned down
+  // surround, light mode: the print's paper colour as measured from the scan, else the tagger's lightest colour toned down
   const paper = hexToRgb(measured.paper) || (light && mix(light, [233, 226, 211], 0.35));
-  if (paper) root.setProperty("--plain", css(paper));
+  if (paper) root.setProperty("--paper-l", css(paper));
 
   // Two accents: a dark ink of the print for the light panel, a lighter ink for the dark panel (both measured
   // from the scan), each adjusted until it reaches readable contrast (WCAG 4.5 : 1) against its panel colour.
@@ -189,6 +206,9 @@ function applyPalette(print) {
   const inkD = hexToRgb(measured.accent_dark) || inkL;
   if (inkL) root.setProperty("--accent-l", css(withContrast(inkL, PANEL_LIGHT, [0, 0, 0])));
   if (inkD) root.setProperty("--accent-d", css(withContrast(inkD, PANEL_DARK, [255, 255, 255])));
+
+  // surround, dark mode: near-black paper tinted with the print's dark ink (the same one the light panel's accent uses)
+  root.setProperty("--paper-d", darkPaper(inkL));
 }
 
 // ---------------------------------------------------------------- layout
