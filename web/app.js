@@ -284,7 +284,8 @@ function layout() {
   const gapBox = LB.gap_px * scale, gap = 8 * scale;
 
   // The pills stand in for minimised boxes. The weather pill rests in the bottom left corner (its box opens from
-  // there), About and settings in the bottom right; the print's pill goes near the top, placed once the print is.
+  // there), or above About and settings when the print's pill sits top right; the print's pill goes near the top.
+  // Both are placed for good once the print is.
   wPill.hidden = weatherOpen;
   tPill.hidden = labelOpen;
   Object.assign(controls.style, { right: `${inset}px`, bottom: `${inset}px` });
@@ -330,13 +331,14 @@ function layout() {
   if (mode === "overlay") {
     const f = fit(box.w, box.h);
     pr = { x: (vw - f.w) / 2, y: (vh - f.h) / 2, w: f.w, h: f.h };
-    const lift = hitsControls(inset, overlayW) ? ctrlReserve : 0;
-    const labelLeft = titleSpot(pr) === "right" ? vw - inset - labelW : (vw - labelW) / 2;
-    // on narrow screens the two boxes would overlap: they share the height, the label above the weather box
-    const clash = weatherOpen && labelOpen && labelLeft < inset + overlayW + gapBox;
+    const right = titleSpot(pr) === "right"; // both pills on the right: both boxes open there, the weather box above the buttons
+    const lift = right || hitsControls(inset, overlayW) ? ctrlReserve : 0;
+    const labelLeft = right ? vw - inset - labelW : (vw - labelW) / 2;
+    // one column, or a narrow screen where the boxes would overlap: they share the height, the label above
+    const clash = weatherOpen && labelOpen && (right || labelLeft < inset + overlayW + gapBox);
     if (weatherOpen) {
       const avail = vh - 2 * inset - lift;
-      place(panel, { left: `${inset}px`, bottom: `${inset + lift}px`, width: `${overlayW}px`,
+      place(panel, { [right ? "right" : "left"]: `${inset}px`, bottom: `${inset + lift}px`, width: `${overlayW}px`,
         maxHeight: `${Math.min(vh * O.max_height_fraction, clash ? avail * 0.6 : avail)}px` });
     }
     if (labelOpen) {
@@ -368,6 +370,11 @@ function layout() {
     }
   }
 
+  // with the print's pill top right, the weather pill joins the right edge too, just above About and settings
+  // (where the weather box opens in the side column)
+  if (!weatherOpen && titleSpot(pr) === "right") {
+    Object.assign(wPill.style, { left: "auto", right: `${inset}px`, bottom: `${inset + ctrlReserve}px` });
+  }
   if (!labelOpen) {
     const spot = titleSpot(pr), maxW = LB.pill_max_px * scale;
     const st = { left: "auto", right: "auto", top: `${inset}px`, bottom: "auto" };
