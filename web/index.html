@@ -43,25 +43,34 @@
       <section class="hours" id="hours" aria-label="Next hours"></section>
       <section class="days" id="days" aria-label="Next days"></section>
 
-      <section class="print-info" id="print-info"></section>
-
-      <details class="why dev-only" id="why">
-        <summary>Why this print</summary>
-        <div id="why-body"></div>
-      </details>
-
       <div class="foot">
         <p class="status" id="status"></p>
-        <div class="actions">
-          <button id="another-btn" class="dev-only">Another print</button>
-        </div>
       </div>
     </div>
   </aside>
 
+  <!-- the print's label, like the card beside a print on a museum wall: its own box, minimised to its own pill -->
+  <aside id="label" class="hidden" aria-label="About this print">
+    <header class="p-head">
+      <span class="l-title" id="print-title"></span>
+      <button class="close-btn" id="label-close" title="Close" aria-label="Close print details"></button>
+    </header>
+    <div class="p-body">
+      <section class="print-info" id="print-info"></section>
+      <details class="why dev-only" id="why">
+        <summary>Why this print</summary>
+        <div id="why-body"></div>
+      </details>
+      <div class="actions dev-only"><button id="another-btn">Another print</button></div>
+    </div>
+  </aside>
+
   <div id="controls" class="controls">
-    <button id="credits-btn" class="pill-btn">About</button>
-    <button id="settings-btn" class="round-btn" title="Settings" aria-label="Settings"></button>
+    <button id="label-btn" class="pill-btn label-btn" aria-label="Show print details"><span id="label-btn-text"></span></button>
+    <div class="ctrl-row">
+      <button id="credits-btn" class="pill-btn">About</button>
+      <button id="settings-btn" class="round-btn" title="Settings" aria-label="Settings"></button>
+    </div>
   </div>
 
   <button id="expand-btn" class="expand" hidden aria-label="Show weather">

@@ -39,7 +39,7 @@ const DEV = storage.get("ukiyoe-dev") === "1" || DEBUG;
 document.body.classList.toggle("dev", DEV);
 
 let cfg, index;
-const DEFAULT_SETTINGS = { locmode: "device", place: null, surround: "washi", size: "framed", collapsed: true };
+const DEFAULT_SETTINGS = { locmode: "device", place: null, surround: "washi", size: "framed", collapsed: true, labelCollapsed: true };
 // saved settings on top of the defaults, so a value missing from an older save falls back to its default
 let settings = { ...DEFAULT_SETTINGS, ...storage.getJSON(K.settings, {}) };
 settings.surround = "washi"; // Japanese paper over the print colour is the only surround
@@ -248,83 +248,145 @@ function uiScale() {
 }
 
 /**
- * Place the print and the panel. All numbers come from config/layout.json.
- * Modes: "overlay" (panel floats over the print), "side" (panel to the right), "below" (panel under the print).
+ * Place the print, the weather box (#panel) and the print's label (#label). All numbers come from config/layout.json.
+ * Each box can be open or minimised on its own. Modes, decided from the print's and the window's shapes:
+ *   "overlay"  the print fills the window; the weather box floats bottom left, the label bottom right above the
+ *              buttons (stacked above the weather box when the two would overlap)
+ *   "side"     a column on the right: weather box at the top, label at the bottom
+ *   "below"    under the print: weather box and label side by side, or one above the other when narrow
  */
 function layout() {
   const L = cfg?.layout;
   if (!L) return;
   const print = state.chosen?.print;
-  const panel = $("panel");
+  const panel = $("panel"), label = $("label");
   const vw = window.innerWidth, vh = window.innerHeight;
-  // "Fit to window": no margins, the print touches the window edges in one direction, the panel floats over it
+  // "Fit to window": no margins, the print touches the window edges in one direction, the boxes float over it
   const fitMode = settings.size === "fit";
   const pad = fitMode ? 0 : Math.max(L.pad_min_px, Math.round(Math.min(vw, vh) * L.pad_fraction));
-  const inset = fitMode ? L.fit_panel_inset_px : pad; // the panel's distance from the window edge
+  const inset = fitMode ? L.fit_panel_inset_px : pad; // the boxes' distance from the window edge
   const mat = 0; // extra room around the print for a drawn frame (none at the moment)
   const a = print ? croppedAspect(print) : 1.5;
-  const collapsed = settings.collapsed;
+  const weatherOpen = !settings.collapsed, labelOpen = !settings.labelCollapsed;
 
   const fit = (w, h) => (w / h > a ? { w: h * a, h } : { w, h: w / a });
   const box = { w: vw - 2 * pad - 2 * mat, h: vh - 2 * pad - 2 * mat };
   const shapeMatch = Math.abs(Math.log(a / (box.w / box.h))) < L.shape_tolerance;
 
-  // panel sizes for each mode, scaled with the interface (larger on touch screens, see --ui-scale)
+  // box sizes for each mode, scaled with the interface (larger on touch screens, see --ui-scale)
   const scale = uiScale();
-  const S = L.side_panel, B = L.below_panel, O = L.overlay_panel;
+  const S = L.side_panel, B = L.below_panel, O = L.overlay_panel, LB = L.label_panel;
   const sideW = Math.min(S.max_px * scale, Math.max(S.min_px * scale, vw * S.width_fraction), vw - 2 * pad);
   const belowW = Math.min(B.max_width_px * scale, vw - 2 * pad);
   const overlayW = Math.min(O.max_width_px * scale, vw - 2 * inset);
+  const labelW = Math.min(LB.max_width_px * scale, vw - 2 * inset);
+  const gapBox = LB.gap_px * scale;
 
-  // the always-visible buttons (About, settings) sit in the bottom-right corner; the panel keeps clear of them
+  // the pills show for minimised boxes; the always-visible buttons (print pill, About, settings) sit bottom right
+  $("expand-btn").hidden = weatherOpen;
+  $("label-btn").hidden = labelOpen;
   const controls = $("controls");
   Object.assign(controls.style, { right: `${inset}px`, bottom: `${inset}px` });
+  fitControls(vw, inset, scale);
   const ctrlW = controls.offsetWidth, gap = 8 * scale;
   const ctrlReserve = controls.offsetHeight + gap;           // height to keep free above the buttons
   const hitsControls = (left, width) => left + width > vw - inset - ctrlW - gap;
 
-  // the panel's height when it sits below the print, measured at that width
-  panel.style.width = `${belowW}px`;
-  panel.style.height = "auto";
-  panel.style.maxHeight = "none";
-  const belowH = Math.min(panel.scrollHeight || 400, vh * B.max_height_fraction) + (hitsControls((vw - belowW) / 2, belowW) ? ctrlReserve : 0);
+  // heights of the open boxes when they sit below the print, measured at those widths
+  const measure = (el, w) => {
+    Object.assign(el.style, { width: `${w}px`, height: "auto", maxHeight: "none" });
+    return el.scrollHeight || 300;
+  };
+  const lBelowW = Math.min(labelW, belowW);
+  const wBelowH = weatherOpen ? measure(panel, belowW) : 0;
+  const lBelowH = labelOpen ? measure(label, lBelowW) : 0;
+  const both = weatherOpen && labelOpen;
+  const besideBelow = both && belowW + gapBox + lBelowW <= vw - 2 * pad;
+  const groupW = both ? (besideBelow ? belowW + gapBox + lBelowW : Math.max(belowW, lBelowW)) : weatherOpen ? belowW : lBelowW;
+  const groupH = besideBelow ? Math.max(wBelowH, lBelowH) : wBelowH + lBelowH + (both ? gapBox : 0);
+  const belowH = Math.min(groupH, vh * (both ? B.max_height_fraction_both : B.max_height_fraction)) + (hitsControls((vw - groupW) / 2, groupW) ? ctrlReserve : 0);
 
   const side = fit(vw - 3 * pad - sideW - 2 * mat, box.h);
   const below = fit(box.w, vh - 3 * pad - belowH - 2 * mat);
-  let mode = shapeMatch || collapsed || fitMode ? "overlay" : side.w * side.h >= below.w * below.h ? "side" : "below";
+  let mode = shapeMatch || !(weatherOpen || labelOpen) || fitMode ? "overlay"
+    : side.w * side.h >= below.w * below.h ? "side" : "below";
   if (mode === "side" && side.w < vw * L.min_print_width_side) mode = "below";
   if (mode === "below" && below.h < vh * L.min_print_height_below) mode = "overlay";
 
+  const place = (el, st) => Object.assign(el.style, { left: "auto", right: "auto", top: "auto", bottom: "auto", height: "auto", ...st });
   let pr;
   if (mode === "overlay") {
     const f = fit(box.w, box.h);
     pr = { x: (vw - f.w) / 2, y: (vh - f.h) / 2, w: f.w, h: f.h };
     const lift = hitsControls(inset, overlayW) ? ctrlReserve : 0;
-    Object.assign(panel.style, {
-      left: `${inset}px`, top: "auto", bottom: `${inset + lift}px`,
-      width: `${overlayW}px`, height: "auto", maxHeight: `${Math.min(vh * O.max_height_fraction, vh - 2 * inset - lift)}px`,
-    });
+    const avail = vh - 2 * inset - lift;
+    // on narrow screens the two boxes can't sit side by side: the label goes above the weather box
+    const clash = both && inset + overlayW + gapBox > vw - inset - labelW;
+    if (weatherOpen) {
+      place(panel, { left: `${inset}px`, bottom: `${inset + lift}px`, width: `${overlayW}px`,
+        maxHeight: `${Math.min(vh * O.max_height_fraction, clash ? avail * 0.6 : avail)}px` });
+    }
+    if (labelOpen) {
+      const bottom = clash ? inset + lift + panel.offsetHeight + gapBox : inset + ctrlReserve;
+      place(label, { right: `${inset}px`, bottom: `${bottom}px`, width: `${labelW}px`, maxHeight: `${Math.max(0, vh - bottom - inset)}px` });
+    }
   } else if (mode === "side") {
     const left = pad + mat + (vw - 3 * pad - sideW - 2 * mat - side.w) / 2;
     pr = { x: left, y: (vh - side.h) / 2, w: side.w, h: side.h };
-    Object.assign(panel.style, {
-      left: `${vw - pad - sideW}px`, top: `${pad}px`, bottom: "auto",
-      width: `${sideW}px`, height: "auto", maxHeight: `${vh - 2 * pad - ctrlReserve}px`,
-    });
+    const colH = vh - 2 * pad - ctrlReserve;
+    if (labelOpen) {
+      place(label, { left: `${vw - pad - sideW}px`, bottom: `${pad + ctrlReserve}px`, width: `${sideW}px`,
+        maxHeight: `${weatherOpen ? colH * 0.45 : colH}px` });
+    }
+    if (weatherOpen) {
+      const used = labelOpen ? label.offsetHeight + gapBox : 0;
+      place(panel, { left: `${vw - pad - sideW}px`, top: `${pad}px`, width: `${sideW}px`, maxHeight: `${colH - used}px` });
+    }
   } else {
     pr = { x: (vw - below.w) / 2, y: pad + mat, w: below.w, h: below.h };
     const top = pad + mat + below.h + mat + pad;
-    const left = (vw - belowW) / 2;
-    const keep = hitsControls(left, belowW) ? ctrlReserve : 0;
-    Object.assign(panel.style, {
-      left: `${left}px`, top: `${top}px`, bottom: "auto",
-      width: `${belowW}px`, height: "auto", maxHeight: `${vh - top - pad - keep}px`,
-    });
+    const groupLeft = (vw - groupW) / 2;
+    const avail = vh - top - pad - (hitsControls(groupLeft, groupW) ? ctrlReserve : 0);
+    if (besideBelow) {
+      place(panel, { left: `${groupLeft}px`, top: `${top}px`, width: `${belowW}px`, maxHeight: `${avail}px` });
+      place(label, { left: `${groupLeft + belowW + gapBox}px`, top: `${top}px`, width: `${lBelowW}px`, maxHeight: `${avail}px` });
+    } else {
+      let y = top;
+      if (weatherOpen) {
+        const room = labelOpen ? Math.max(avail * 0.5, avail - lBelowH - gapBox) : avail;
+        place(panel, { left: `${(vw - belowW) / 2}px`, top: `${y}px`, width: `${belowW}px`, maxHeight: `${room}px` });
+        y += panel.offsetHeight + gapBox;
+      }
+      if (labelOpen) {
+        place(label, { left: `${(vw - lBelowW) / 2}px`, top: `${y}px`, width: `${lBelowW}px`, maxHeight: `${Math.max(0, top + avail - y)}px` });
+      }
+    }
   }
   Object.assign($("printbox").style, { left: `${pr.x}px`, top: `${pr.y}px`, width: `${pr.w}px`, height: `${pr.h}px` });
-  panel.classList.toggle("hidden", collapsed);
-  $("expand-btn").hidden = !collapsed;
+  panel.classList.toggle("hidden", !weatherOpen);
+  label.classList.toggle("hidden", !labelOpen);
   document.body.dataset.mode = mode;
+}
+
+/**
+ * The buttons bottom right: the print's pill, About and settings in one row, the pill cut short to fit beside the
+ * weather pill (when that sits bottom left). Where even a short pill wouldn't fit, the pill goes above the row.
+ */
+function fitControls(vw, inset, scale) {
+  const controls = $("controls"), pill = $("label-btn"), row = controls.querySelector(".ctrl-row");
+  const LB = cfg.layout.label_panel, gap = 8 * scale;
+  controls.classList.remove("stacked");
+  if (pill.hidden) return;
+  const b = settings.bubble || {};
+  const weatherPill = $("expand-btn");
+  const leftUsed = !weatherPill.hidden && b.left != null && b.bottom != null ? b.left + weatherPill.offsetWidth + gap : inset;
+  const room = vw - inset - row.offsetWidth - gap - leftUsed;
+  if (room >= LB.pill_min_px * scale) {
+    pill.style.maxWidth = `${Math.min(LB.pill_max_px * scale, room)}px`;
+  } else {
+    controls.classList.add("stacked");
+    pill.style.maxWidth = `${Math.min(LB.pill_max_px * scale, vw - 2 * inset)}px`;
+  }
 }
 
 // ---------------------------------------------------------------- minimise / restore
@@ -389,8 +451,17 @@ function bubbleFromPanelRect(r) {
 /** While minimised: work out where the panel would be (invisibly) and anchor the bubble there. */
 function anchorBubble() {
   if (!settings.collapsed) return;
-  const panel = $("panel");
-  panel.style.transition = "none";
+  const panel = $("panel"), label = $("label");
+  if (!settings.labelCollapsed && oneBoxAtATime()) {
+    // phones: the weather box would replace the open label, so its pill waits just above the label
+    layout();
+    const r = label.getBoundingClientRect(), gap = 8 * uiScale();
+    settings.bubble = { right: Math.round(window.innerWidth - r.right), bottom: Math.round(window.innerHeight - r.top + gap) };
+    placeBubble();
+    layout();
+    return;
+  }
+  for (const el of [panel, label]) el.style.transition = "none"; // the trial layout must not animate the boxes
   panel.style.visibility = "hidden";
   settings.collapsed = false;
   layout();
@@ -399,7 +470,8 @@ function anchorBubble() {
   layout();
   panel.style.visibility = "";
   bubbleFromPanelRect(r);
-  requestAnimationFrame(() => { panel.style.transition = ""; });
+  layout(); // the buttons bottom right fit themselves around the weather pill's new place
+  requestAnimationFrame(() => { for (const el of [panel, label]) el.style.transition = ""; });
 }
 
 async function collapsePanel() {
@@ -429,8 +501,21 @@ async function collapsePanel() {
   layout();
 }
 
+/**
+ * Too narrow for the weather box and the print's label to sit side by side (phones): there, opening one box first
+ * minimises the other, so the print stays large and each box shows in full.
+ */
+function oneBoxAtATime() {
+  const L = cfg.layout, scale = uiScale(), vw = window.innerWidth;
+  const inset = settings.size === "fit" ? L.fit_panel_inset_px : Math.max(L.pad_min_px, Math.round(Math.min(vw, window.innerHeight) * L.pad_fraction));
+  const overlayW = Math.min(L.overlay_panel.max_width_px * scale, vw - 2 * inset);
+  const labelW = Math.min(L.label_panel.max_width_px * scale, vw - 2 * inset);
+  return inset + overlayW + L.label_panel.gap_px * scale > vw - inset - labelW;
+}
+
 /** The bubble grows back into the panel at its place in the layout. */
 async function expandPanel() {
+  if (!settings.labelCollapsed && oneBoxAtATime()) await collapseLabel();
   const panel = $("panel"), bubble = $("expand-btn");
   const from = bubble.getBoundingClientRect();
   settings.collapsed = false; saveSettings();
@@ -446,6 +531,53 @@ async function expandPanel() {
   const fades = fadeContents(panel, [{ opacity: 0 }, { opacity: 0, offset: 0.55 }, { opacity: 1 }], ms);
   fades.forEach((f) => f.finished.then(() => f.cancel(), () => {}));
   panel.animate(morphKeyframes(to, from, radius, [...MORPH_STEPS].reverse(), () => 1),
+    { duration: ms, easing: "cubic-bezier(.3, 0, .2, 1)" });
+}
+
+/** The print's label shrinks into its pill among the buttons bottom right. */
+async function collapseLabel() {
+  const box = $("label"), pill = $("label-btn");
+  const from = box.getBoundingClientRect();
+  pill.hidden = false;
+  pill.style.visibility = "hidden";
+  fitControls(window.innerWidth, parseFloat($("controls").style.right) || 16, uiScale());
+  const to = pill.getBoundingClientRect();
+  if (!reduceMotion()) {
+    const radius = parseFloat(getComputedStyle(box).borderTopLeftRadius);
+    const ms = cfg.layout.minimise_ms;
+    const fades = fadeContents(box, [{ opacity: 1 }, { opacity: 0, offset: 0.3 }, { opacity: 0 }], ms);
+    const anim = box.animate(morphKeyframes(from, to, radius, MORPH_STEPS, () => 1),
+      { duration: ms, easing: "cubic-bezier(.5, 0, .2, 1)", fill: "forwards" });
+    await anim.finished;
+    box.classList.add("hidden");
+    anim.cancel();
+    fades.forEach((f) => f.cancel());
+    pill.style.visibility = "";
+    fadeContents(pill, [{ opacity: 0 }, { opacity: 1 }], 180).forEach((f) => f.finished.then(() => f.cancel(), () => {}));
+  }
+  pill.style.visibility = "";
+  settings.labelCollapsed = true; saveSettings();
+  layout();
+  anchorBubble();
+}
+
+/** The pill grows back into the print's label at its place in the layout. */
+async function expandLabel() {
+  if (!settings.collapsed && oneBoxAtATime()) await collapsePanel();
+  const box = $("label"), pill = $("label-btn");
+  const from = pill.getBoundingClientRect();
+  settings.labelCollapsed = false; saveSettings();
+  box.style.transition = "none";
+  layout();
+  anchorBubble();
+  const to = box.getBoundingClientRect();
+  requestAnimationFrame(() => { box.style.transition = ""; });
+  if (reduceMotion()) return;
+  const radius = parseFloat(getComputedStyle(box).borderTopLeftRadius);
+  const ms = cfg.layout.restore_ms;
+  const fades = fadeContents(box, [{ opacity: 0 }, { opacity: 0, offset: 0.55 }, { opacity: 1 }], ms);
+  fades.forEach((f) => f.finished.then(() => f.cancel(), () => {}));
+  box.animate(morphKeyframes(to, from, radius, [...MORPH_STEPS].reverse(), () => 1),
     { duration: ms, easing: "cubic-bezier(.3, 0, .2, 1)" });
 }
 
@@ -477,8 +609,9 @@ function showPrint(r) {
   applyPalette(p);
   const artist = (p.artist || "").split(";")[0];
   const { title, series } = splitTitle(p);
+  $("print-title").textContent = title;
+  $("label-btn-text").textContent = title;
   $("print-info").innerHTML = `
-    <div class="title">${esc(title)}</div>
     <div class="meta">${esc(artist)}${p.date ? " · " + esc(p.date) : ""}${series ? "<br>" + esc(series) : ""}</div>
     <div class="credit">From <a href="${esc(p.object_url)}" target="_blank" rel="noopener">${esc(p.source)}</a> · ${esc(p.rights || "Public domain")}</div>`;
   renderWhy(r);
@@ -738,18 +871,22 @@ async function init() {
   $("place-btn").addEventListener("click", openSettings);
   $("settings-btn").innerHTML = ICON.gear;
   $("credits-btn").addEventListener("click", () => openDialog($("credits")));
-  // a click or tap on the print (or the paper around it) minimises the weather box
+  // a click or tap on the print (or the paper around it) minimises whichever boxes are open
   $("stage").addEventListener("click", (e) => {
-    if (settings.collapsed || e.target.closest("#panel, #controls, #expand-btn")) return;
-    collapsePanel();
+    if (e.target.closest("#panel, #label, #controls, #expand-btn")) return;
+    if (!settings.collapsed) collapsePanel();
+    if (!settings.labelCollapsed) collapseLabel();
   });
   $("settings-btn").addEventListener("click", openSettings);
-  settings.collapsed = true; // always start with the weather box minimised
+  settings.collapsed = true;      // always start with the weather box minimised
+  settings.labelCollapsed = true; // and the print's label
   $("another-btn").addEventListener("click", () => {
     state.chosen = choosePrint(true);
     showPrint(state.chosen);
   });
   $("collapse-btn").addEventListener("click", collapsePanel);
+  $("label-close").addEventListener("click", collapseLabel);
+  $("label-btn").addEventListener("click", expandLabel);
   document.querySelectorAll(".close-btn").forEach((b) => { b.innerHTML = ICON.close; });
   // a tap outside a dialog (on its backdrop) closes it
   document.querySelectorAll("dialog").forEach((d) => d.addEventListener("click", (e) => { if (e.target === d) d.close(); }));
