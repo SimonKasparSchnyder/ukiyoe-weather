@@ -454,13 +454,6 @@ function fadeContents(el, keyframes, duration) {
 function showPlaceName(name) {
   $("place-name").textContent = name;
   $("mini-place").textContent = name;
-  showLocMode();
-}
-
-/** Beside the place name: a location arrow while following the device, a pin for a place picked by hand. */
-function showLocMode() {
-  const ico = settings.locmode === "fixed" ? ICON.pin : ICON.locate;
-  document.querySelectorAll(".loc-ico").forEach((el) => { el.innerHTML = ico; });
 }
 
 /**
@@ -804,7 +797,7 @@ function wirePlacePicker() {
   d.addEventListener("change", (e) => {
     if (e.target.name === "locmode") {
       if (e.target.value === "fixed" && !settings.place) { $("place-search").focus(); return; }
-      settings.locmode = e.target.value; saveSettings(); showLocMode(); refresh({ newPlace: true });
+      settings.locmode = e.target.value; saveSettings(); refresh({ newPlace: true });
     }
   });
   let timer, pending;
@@ -832,7 +825,6 @@ function wirePlacePicker() {
         settings.locmode = "fixed"; saveSettings();
         $("fixed-name").textContent = r.name;
         d.querySelector('input[name="locmode"][value="fixed"]').checked = true;
-        showLocMode();
         refresh({ newPlace: true });
         d.close(); // the place is chosen: back to the print
       };
@@ -850,7 +842,6 @@ async function init() {
   document.documentElement.style.setProperty("--fade-ms", `${cfg.layout.print_fade_ms}ms`);
   applySurround();
   wirePlacePicker();
-  showLocMode();
   $("place-btn").addEventListener("click", openPlacePicker);
   $("credits-btn").addEventListener("click", () => openDialog($("credits")));
   // a click or tap on the print (or the paper around it) minimises whichever boxes are open

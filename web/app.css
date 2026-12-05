@@ -183,11 +183,6 @@ a { color: var(--accent); }
 #mini-sym { color: var(--accent); }
 #mini-place { max-width: calc(180 * var(--u)); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 #mini-place:empty { display: none; }
-/* the small arrow (or pin) before the place name in the weather box: says where the weather is for, and that it can be changed */
-.loc-ico { color: var(--muted); flex: none; transition: color .15s; }
-.loc-ico .ico { width: .82em; height: .82em; stroke-width: 1.5; vertical-align: -0.05em; }
-button:hover > .loc-ico { color: inherit; }
-.place .loc-ico { margin-right: calc(4 * var(--u)); }
 .expand[hidden] { display: none; }
 
 /* ---------------------------------------------------------------- settings dialog */
