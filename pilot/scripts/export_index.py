@@ -36,6 +36,9 @@ DUPLICATE_OF = {
     "mia-64061": "rijks-RP-P-1956-751",  # Hotohoto Festival, Izumo (Sixty-odd Provinces)
     "mia-64489": "aic-18278",            # Hodogaya (Reisho Tōkaidō)
 }
+# hand corrections to titles, series and artist names (translations, typos, macrons); the app tidies the rest
+TITLE_FIXES = {k: v for k, v in json.loads((PROJECT / "pilot" / "data" / "title_fixes.json").read_text()).items()
+               if not k.startswith("_")}
 # scans that need turning (degrees, clockwise), found during tagging
 ROTATION = {"rijks-RP-P-1952-193": 180}  # Toyoharu, Meguro Fudō: scanned upside down
 
@@ -69,6 +72,9 @@ def copy_fallback(pid):
     return f"fallback/{pid}.jpg"
 
 
+unknown = set(TITLE_FIXES) - {r["meta"]["id"] for r in json.loads(SRC.read_text())}
+assert not unknown, f"title_fixes.json names prints not in {SRC.name}: {sorted(unknown)}"
+
 index = []
 for rec in json.loads(SRC.read_text()):
     m, t = rec["meta"], rec["tags"]
@@ -76,13 +82,14 @@ for rec in json.loads(SRC.read_text()):
         continue
     t = dict(t)
     t["seasonal_markers"] = sorted({ALIASES.get(x, x) for x in t.get("seasonal_markers") or []})
+    fix = TITLE_FIXES.get(m["id"], {})
     index.append({
         "id": m["id"],
         "design_id": slug(f"{(m.get('artist') or '').split(';')[0]} {m.get('title', '')}"),
-        "title": m.get("title"),
-        "artist": m.get("artist"),
+        "title": fix.get("title", m.get("title")),
+        "artist": fix.get("artist", m.get("artist")),
         "date": m.get("date"),
-        "series": m.get("series"),
+        "series": fix.get("series", m.get("series")),
         "source": m.get("source"),
         "rights": m.get("rights"),
         "object_url": m.get("object_url"),

@@ -10,26 +10,61 @@ const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<
 
 const REFRESH_MS = 15 * 60 * 1000; // Open-Meteo updates its "current" values every 15 minutes
 
-const CJK = /[々〆぀-ヿ㐀-鿿豈-﫿]+/g;
-/** "English (romaji 漢字), also known as …" → "English 漢字". */
+const CJK = /[々〆぀-ヿ㐀-鿿豈-﫿]+/g;
+const MACRON = { a: "ā", e: "ē", i: "ī", o: "ō", u: "ū", A: "Ā", E: "Ē", I: "Ī", O: "Ō", U: "Ū" };
+
+/**
+ * Typography for titles and series: "o_" (an old way of writing ō) → ō, "Tsuchiyama--Spring Rain" →
+ * "Tsuchiyama: Spring Rain", typographic apostrophes, single spaces, no closing full stop.
+ */
+function tidy(s) {
+  return s.replace(/([aeiouAEIOU])_/g, (_, v) => MACRON[v])
+    .replace(/\s*--\s*/g, ": ")
+    .replace(/(\w)'/g, "$1’")
+    .replace(/\s{2,}/g, " ")
+    .replace(/([a-z]{3,})\.$/, "$1")
+    .trim();
+}
+
+/** "English (romaji 漢字), also known as …" → "English 漢字"; "From the series …", "Untitled series known as …" and
+ *  ", here called …" (the name printed on these sheets; its kanji stay if there are no others) are dropped. */
 function cleanSeries(s) {
   if (!s) return "";
+  s = tidy(s).replace(/^from the series\s+/i, "").replace(/^untitled series known as\s+/i, "");
+  let kanji = "";
   const m = /^(.*?)\s*\(([^)]*)\)/.exec(s);
-  if (!m) return s.split(", also known as")[0].trim();
-  const kanji = (m[2].match(CJK) || []).join("");
-  return `${m[1].trim()}${kanji ? " " + kanji : ""}`;
+  if (m) { s = m[1]; kanji = (m[2].match(CJK) || []).join(""); } else s = s.split(", also known as")[0];
+  const here = /,\s*here called (.*)$/i.exec(s);
+  if (here) { s = s.slice(0, here.index); kanji ||= (here[1].match(CJK) || []).join(""); }
+  return `${s.trim()}${kanji ? " " + kanji : ""}`;
 }
+
 /**
  * AIC-style titles: drop romaji in parentheses, move ', from the series "…"' into the series. Also handles a print
  * number before it ('—No. 5, from the series', ',no. 33 from the series') and a nickname after it
- * ('…," also known as the Reisho Tokaido', which cleanSeries drops).
+ * ('…," also known as the Reisho Tokaido', which cleanSeries drops). Print numbers ("No. 62, Samegai",
+ * "39, Yahagi Bridge", "…, no. 73") and notes in brackets ("[first state]") go; a title that is all in
+ * parentheses (a museum's description of an untitled print) keeps its words.
  */
 function splitTitle(p) {
-  let title = p.title || "", series = p.series || "";
+  let title = tidy(p.title || ""), series = p.series || "";
   const fs = /\s*[,—–]?\s*(?:no\.\s*\d+,?\s*)?from the (?:untitled )?series\s+(.+)$/i.exec(title);
   if (fs) { title = title.slice(0, fs.index); if (!series) series = fs[1].replace(/"/g, ""); }
-  title = title.replace(/\s*\(([^)]*)\)/g, (all, inner) => ((inner.match(CJK) || []).length ? ` ${(inner.match(CJK) || []).join("")}` : ""));
+  const whole = /^\(([^)]*)\)$/.exec(title);
+  if (whole) title = whole[1];
+  title = title.replace(/\s*\(([^)]*)\)/g, (all, inner) => ((inner.match(CJK) || []).length ? ` ${(inner.match(CJK) || []).join("")}` : ""))
+    .replace(/\s*\[[^\]]*\]/g, "")
+    .replace(/^(?:no\.\s*\d+,?|\d+,)\s+/i, "")
+    .replace(/,\s*no\.\s*\d+$/i, "");
   return { title: title.trim(), series: cleanSeries(series) };
+}
+
+/** "Utagawa Hiroshige (II) (mentioned on object)" → "Utagawa Hiroshige II"; "Name 漢字\nJapanese, 1797–1858" → "Name";
+ *  other notes in parentheses ("(self-published)") go. */
+function cleanArtist(a) {
+  return (a || "").split(";")[0].split("\n")[0]
+    .replace(/\s*\(mentioned on object\)/gi, "").replace(/\s*\(I\)/g, "").replace(/\s*\((II|III)\)/g, " $1")
+    .replace(/\s*\([^)]*\)/g, "").replace(CJK, "").replace(/\s{2,}/g, " ").trim();
 }
 const DEFAULT_PLACE = { name: "Nihonbashi, Tokyo", lat: 35.684, lon: 139.774 };
 const K = { settings: "ukiyoe-settings-v1", recent: "ukiyoe-recent-designs-v1", current: "ukiyoe-current-print-v1", last: "ukiyoe-last-view-v1" };
@@ -561,7 +596,8 @@ function showPrint(r) {
     img.classList.remove("loaded");
     img.dataset.id = p.id;
     img.dataset.fallback = p.local_image || "";
-    img.alt = `${p.title}${p.artist ? ", " + p.artist.split(";")[0] : ""}`;
+    const a = cleanArtist(p.artist);
+    img.alt = `${splitTitle(p).title}${a ? ", " + a : ""}`;
     img.onload = () => { img.classList.add("loaded"); mark("print image loaded"); };
     img.onerror = () => {
       if (img.dataset.fallback) { img.src = img.dataset.fallback; img.dataset.fallback = ""; return; }
@@ -572,7 +608,7 @@ function showPrint(r) {
     img.src = imageUrl(p);
   }
   applyPalette(p);
-  const artist = (p.artist || "").split(";")[0];
+  const artist = cleanArtist(p.artist);
   const { title, series } = splitTitle(p);
   $("print-title").textContent = title;
   $("label-btn-text").textContent = title;
