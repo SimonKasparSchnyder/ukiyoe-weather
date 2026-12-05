@@ -1,0 +1,84 @@
+[
+ {
+  "id": "mia-62103",
+  "source": "Minneapolis Institute of Art",
+  "group": "request",
+  "title": "Nezu",
+  "title_alt": null,
+  "artist": "Utagawa Hiroshige II; Publisher: Fujiokaya Keijirō",
+  "date": "1862, 11th lunar month",
+  "series": "Views of Famous Places in Edo (Edo meishō zue)",
+  "genre_hint": "Print (ukiyo-e / fūkei-ga)",
+  "dimensions": "13 3/8 × 9 in. (33.9 × 22.9 cm) (image, vertical ōban)",
+  "rights": "Public Domain",
+  "image_url": "https://img.artsmia.org/web_objects_cache/062000/100/00/62103/mia_36576a_800.jpg",
+  "object_url": "https://collections.artsmia.org/art/62103",
+  "pixel_size": [
+   1816,
+   2683
+  ],
+  "lookup": "requested: prints of Nezu and Itabashi"
+ },
+ {
+  "id": "mia-22662",
+  "source": "Minneapolis Institute of Art",
+  "group": "request",
+  "title": "No. 02, Itabashi Station",
+  "title_alt": "Dai ni, Itabashi no eki",
+  "artist": "Eisen 英泉; Publisher: Takenouchi Magohachi",
+  "date": "c. 1835–38",
+  "series": "The Sixty-nine Stations of the Kisokaidō, here called Kisokaidō 木曾街道",
+  "genre_hint": "Print (ukiyo-e / fūkei-ga)",
+  "dimensions": "8 11/16 × 13 9/16 in. (22 × 34.5 cm) (image, horizontal ōban)",
+  "rights": "Public Domain",
+  "image_url": "https://img.artsmia.org/web_objects_cache/022000/600/60/22662/mia_39648a_800.jpg",
+  "object_url": "https://collections.artsmia.org/art/22662",
+  "pixel_size": [
+   2893,
+   1898
+  ],
+  "lookup": "requested: prints of Nezu and Itabashi"
+ },
+ {
+  "id": "rijks-RP-P-2022-107-302",
+  "source": "Rijksmuseum",
+  "group": "request",
+  "title": "Landscape of Nerima in Itabashi Ward, no. 73",
+  "title_alt": "Landschap van Nerima in de Itabashi-wijk, nr. 73",
+  "artist": "Koizumi Kishio",
+  "date": "1935, 11th month",
+  "series": "One Hundred Views of Great Tokyo in the Shōwa Era (Shōwa dai Tōkyō hyakuzue)",
+  "genre_hint": null,
+  "dimensions": null,
+  "notes": "Gift of Stichting Für Elise. Nihon no hanga collection, collected by Elise Wessels | Schenking van Stichting Für Elise. Collectie Nihon no hanga, verzameld door Elise Wessels | Een man en vrouw omgeven door een herfstachtig boeren landschap zijn bezig met het sorteren van daikon, grote witte Japanse radijzen. Prentnummer 73 uit een serie van 100. | seal: ‘Koizumi Kishio.’ | signature: ‘小泉癸巳男’ | signature: ‘泉’ | signatuur, linksonder in beeld, gedrukt: ‘泉’ | signatuur, linksonder in marge, geschreven: ‘小泉癸巳男’ | zegel, linksonder in beeld, gedrukt: ‘Koizumi Kishio.’ | Een man en vrouw omgeven do",
+  "rights": "Public Domain Mark 1.0",
+  "image_url": "https://iiif.micr.io/aHnGE/full/800,/0/default.jpg",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-302",
+  "pixel_size": [
+   6687,
+   5213
+  ],
+  "lookup": "requested: prints of Nezu and Itabashi"
+ },
+ {
+  "id": "rijks-RP-P-2022-107-270",
+  "source": "Rijksmuseum",
+  "group": "request",
+  "title": "The pond of Sanpōji Temple in Shakuji, Itabashi Ward, no. 40",
+  "title_alt": "De vijver van de Sanpō-tempel bij Shakuji in de Itabashi-wijk, nr. 40",
+  "artist": "Koizumi Kishio",
+  "date": "1933, 7th month",
+  "series": "One Hundred Views of Great Tokyo in the Shōwa Era (Shōwa dai Tōkyō hyakuzue)",
+  "genre_hint": null,
+  "dimensions": null,
+  "notes": "Gift of Stichting Für Elise. Nihon no hanga collection, collected by Elise Wessels | Schenking van Stichting Für Elise. Collectie Nihon no hanga, verzameld door Elise Wessels | Een gezicht op een grote vijver, die geel en groen kleurt door de weerspiegeling van de omringende bebossing. Twee plezierbootjes varen rechts en links op het water. Prentnummer 40 uit een serie van 100. | seal: ‘Koizumi Kisio’ | signature: ‘小泉癸巳男’ | signature: ‘泉’ | signatuur, linksonder in beeld, gedrukt: ‘泉’ | signatuur, rechtsonder in marge, geschreven: ‘小泉癸巳男’ | zegel, linksonder in beeld, gedrukt: ‘Koizumi Kisio’ ",
+  "rights": "Public Domain Mark 1.0",
+  "image_url": "https://iiif.micr.io/ShJCF/full/800,/0/default.jpg",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-270",
+  "pixel_size": [
+   6659,
+   5179
+  ],
+  "lookup": "requested: prints of Nezu and Itabashi"
+ }
+]

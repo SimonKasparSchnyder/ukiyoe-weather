@@ -213,3 +213,13 @@ Testing the rotation showed the same design twice in a row (AIC's and Mia's *Nig
 ## Round 6: a single requested print
 
 Asked for Kiyochika's "Snow at Sumida River": no print of that title turned up in Mia, the Rijksmuseum or museum catalogues online. Added the closest public-domain match instead, Kiyochika's triptych *The Second Month, Matsuchiyama in Snow at Dusk* (1896, Mia 9657; the Rijksmuseum's copy RP-P-1968-273 is not in the index) — a ferry crossing the Sumida in falling snow below Matsuchiyama. Tagged by hand under the round-5 rules (`harvest_round6.py`, `tags_r6_batch0.json`, `merge_round6.py` → `tags_v6.json`; export with `v6`). Its cropped aspect (1.93) is the widest in the index; the orientation term handles it. For snowfall at dusk in Tokyo it ranks 4th, inside the rotation pool → **353 prints**.
+
+## Round 7: Nezu and Itabashi, on request
+
+Searched Mia, the Rijksmuseum, AIC, Cleveland and the Met for prints of Nezu and Itabashi. AIC, Cleveland and the Met had none; Mia's Kunisada actor print set at Itabashi is a figure print, and its second copy of Hiroshige II's *Nezu* has no image. Added four (`harvest_round7.py`, `tags_r7_batch0.json`, `merge_round7.py` → `tags_v7.json`; export with `v7`):
+
+- Hiroshige II, *Nezu*, from *Views of Famous Places in Edo* (1862, Mia 62103): Nezu Shrine in falling snow under a black sky. The black sky is partly a convention for snowfall, so the time is shared (night 0.5, dusk 0.3, day 0.2).
+- Eisen, *No. 2, Itabashi Station*, Kisokaidō (c. 1835–38, Mia 22662): travellers at the first Nakasendō station under a low-sun sky; dawn and dusk shared, no seasonal cue.
+- Koizumi Kishio, *Landscape of Nerima in Itabashi Ward* (1935) and *The Pond of Sanpōji Temple in Shakujii* (1933), from *One Hundred Views of Great Tokyo in the Shōwa Era* (Rijksmuseum RP-P-2022-107-302, -270; Public Domain Mark, Koizumi died 1945). Both places were in Itabashi Ward then and have been in Nerima Ward since 1947; the place tags give today's location. Era `modern`, like Koizumi's two Fuji prints already in.
+
+In the tuner (Ueno as location) each ranks at or near the top for its own conditions: *Nezu* 2nd for a snowy night in the city, Eisen 3rd for a clear dawn in a town, the Nerima daikon harvest 1st for a clear late autumn afternoon in the country, Sanpōji 1st for a summer day by a park lake → **357 prints**.

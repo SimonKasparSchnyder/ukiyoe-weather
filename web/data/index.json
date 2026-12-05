@@ -29856,5 +29856,356 @@
    "fuji": false,
    "evidence": "Ferry passengers under snow-laden umbrellas, boatman in a straw rain cape; snow heavy on the trees of Matsuchiyama and the roofs along the far bank, under a flat grey sky. Title gives dusk (tasogare) and the second month (Kisaragi), but the light is still grey daylight, so a day share."
   }
+ },
+ {
+  "id": "mia-62103",
+  "design_id": "utagawa-hiroshige-ii-nezu",
+  "title": "Nezu",
+  "artist": "Utagawa Hiroshige II; Publisher: Fujiokaya Keijirō",
+  "date": "1862, 11th lunar month",
+  "series": "Views of Famous Places in Edo (Edo meishō zue)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/62103",
+  "image_url": "https://img.artsmia.org/web_objects_cache/062000/100/00/62103/mia_36576a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1816,
+   2683
+  ],
+  "crop": [
+   0.006,
+   0.006,
+   0.988,
+   0.988
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#f2ead6",
+   "#1c1a1a",
+   "#c8382a",
+   "#3a8a5a",
+   "#e8c860"
+  ],
+  "colors": {
+   "paper": "#f4e4be",
+   "accent_light": "#5f2c28",
+   "accent_dark": "#b17463",
+   "palette": [
+    "#24201e",
+    "#f4e4be",
+    "#b4a68c",
+    "#f2e1bd",
+    "#f7e7c2",
+    "#d5c5a5"
+   ]
+  },
+  "era": "edo",
+  "group": "request",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "snowfall": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "night": 0.5,
+    "dusk": 0.3,
+    "day": 0.2
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "town": 0.6,
+     "city": 0.4
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 0.5,
+     "hilly": 0.5
+    },
+    "flags": [
+     "temple_shrine",
+     "garden_park"
+    ]
+   },
+   "place": {
+    "name": "Nezu Shrine (Nezu Gongen), Bunkyō, Tokyo",
+    "lat": 35.7203,
+    "lon": 139.7608,
+    "precision_km": 0.5
+   },
+   "fuji": false,
+   "evidence": "Heavy falling snow against a black sky over the shrine grounds: snow-laden cedars and a weeping tree, red lattice fences, a snow-capped bush, visitors under yellow umbrellas leaving footprints. Published in the 11th lunar month. The black sky is partly a convention for falling snow, so night shares with dusk and day."
+  }
+ },
+ {
+  "id": "mia-22662",
+  "design_id": "eisen-no-02-itabashi-station",
+  "title": "No. 02, Itabashi Station",
+  "artist": "Eisen 英泉; Publisher: Takenouchi Magohachi",
+  "date": "c. 1835–38",
+  "series": "The Sixty-nine Stations of the Kisokaidō, here called Kisokaidō 木曾街道",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/22662",
+  "image_url": "https://img.artsmia.org/web_objects_cache/022000/600/60/22662/mia_39648a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2893,
+   1898
+  ],
+  "crop": [
+   0.047,
+   0.086,
+   0.904,
+   0.878
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#f3e8d8",
+   "#2a3e7a",
+   "#3a7a5a",
+   "#e8a060",
+   "#c84a2a"
+  ],
+  "colors": {
+   "paper": "#f3ebd6",
+   "accent_light": "#947568",
+   "accent_dark": "#dc9f8c",
+   "palette": [
+    "#f3ebd6",
+    "#dc9f8c",
+    "#615851",
+    "#7a6f65",
+    "#89897d",
+    "#e3b299"
+   ]
+  },
+  "era": "edo",
+  "group": "request",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dawn": 0.4,
+    "dusk": 0.4,
+    "day": 0.2
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 0.8,
+     "rural": 0.2
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Itabashi-shuku, the first Nakasendō station out of Edo, Itabashi, Tokyo",
+    "lat": 35.751,
+    "lon": 139.71,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Travellers, porters and a packhorse on the road at the edge of the post town, a tea stall under a big tree, a station marker in green fields, a line of thatched houses. Clear sky, deep blue at the top shading to an orange glow at the horizon: low sun, morning departures from Edo or evening arrivals. Trees in leaf, no seasonal flowers."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2022-107-302",
+  "design_id": "koizumi-kishio-landscape-of-nerima-in-itabashi-ward-no-73",
+  "title": "Landscape of Nerima in Itabashi Ward, no. 73",
+  "artist": "Koizumi Kishio",
+  "date": "1935, 11th month",
+  "series": "One Hundred Views of Great Tokyo in the Shōwa Era (Shōwa dai Tōkyō hyakuzue)",
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-302",
+  "image_url": "https://iiif.micr.io/aHnGE/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6687,
+   5213
+  ],
+  "crop": [
+   0.026,
+   0.032,
+   0.946,
+   0.934
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#f0d870",
+   "#8cb848",
+   "#2a2a2a",
+   "#c87a3a",
+   "#e8e0d0"
+  ],
+  "colors": {
+   "paper": "#e3d1b0",
+   "accent_light": "#686a54",
+   "accent_dark": "#c19361",
+   "palette": [
+    "#e3d1b0",
+    "#4f514f",
+    "#aa825a",
+    "#c19361",
+    "#8e7255",
+    "#82644d"
+   ]
+  },
+  "era": "modern",
+  "group": "request",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.5,
+    "dusk": 0.5
+   },
+   "moon": false,
+   "season": {
+    "autumn": 1.0
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 0.8,
+     "hilly": 0.2
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Nerima (then in Itabashi Ward, now Nerima Ward), Tokyo",
+    "lat": 35.738,
+    "lon": 139.655,
+    "precision_km": 3
+   },
+   "fuji": false,
+   "evidence": "A farm couple washing and sorting daikon radishes in tubs by a well frame, daikon hung to dry on a rack behind, rice straw and bare-branched trees under a glowing yellow sky. Dated the 11th month of Shōwa 10 (1935). The warm low light suggests late afternoon."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2022-107-270",
+  "design_id": "koizumi-kishio-the-pond-of-sanp-ji-temple-in-shakuji-itabash",
+  "title": "The pond of Sanpōji Temple in Shakuji, Itabashi Ward, no. 40",
+  "artist": "Koizumi Kishio",
+  "date": "1933, 7th month",
+  "series": "One Hundred Views of Great Tokyo in the Shōwa Era (Shōwa dai Tōkyō hyakuzue)",
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-270",
+  "image_url": "https://iiif.micr.io/ShJCF/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6659,
+   5179
+  ],
+  "crop": [
+   0.02,
+   0.028,
+   0.957,
+   0.94
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#e8dcc8",
+   "#3aa0b0",
+   "#5a9a48",
+   "#e8e070",
+   "#c8783a"
+  ],
+  "colors": {
+   "paper": "#e1c4a2",
+   "accent_light": "#5e9479",
+   "accent_dark": "#d3b164",
+   "palette": [
+    "#c9c177",
+    "#e1c4a2",
+    "#e1c6a1",
+    "#e2c7a1",
+    "#699574",
+    "#70a277"
+   ]
+  },
+  "era": "modern",
+  "group": "request",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.6,
+    "cloudy": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "summer": 1.0
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 0.7,
+     "town": 0.3
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "flat": 0.6,
+     "hilly": 0.4
+    },
+    "flags": [
+     "garden_park",
+     "forest",
+     "bridge"
+    ]
+   },
+   "place": {
+    "name": "Sanpōji Pond, Shakujii (then in Itabashi Ward, now Shakujii Park, Nerima), Tokyo",
+    "lat": 35.738,
+    "lon": 139.597,
+    "precision_km": 0.5
+   },
+   "fuji": false,
+   "evidence": "A wooded pond with a thatched pavilion on a jetty, a small arched bridge and two rowing boats; dense green trees reflected yellow-green in the water, a strip of blue sky above large white clouds. Dated the 7th month of Shōwa 8 (1933)."
+  }
  }
 ]
