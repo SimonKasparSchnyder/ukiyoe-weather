@@ -235,7 +235,9 @@ body:not(.dev) .dev-only { display: none !important; }
 /* always-visible controls: the About pill and the settings gear, bottom right */
 .controls { position: absolute; z-index: 6; display: flex; gap: calc(8 * var(--u)); align-items: center; }
 /* too narrow for one row beside the weather pill: the print's pill goes above About and settings */
-.label-btn { position: absolute; z-index: 6; font-style: italic; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+/* the print's title: one line, or two balanced lines for a long title, cut short with … after that */
+.label-btn { position: absolute; z-index: 6; font-style: italic; overflow: hidden;
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; text-wrap: balance; }
 .label-btn[hidden] { display: none; }
 .round-btn { width: calc(34 * var(--u)); height: calc(34 * var(--u)); border-radius: 50%; padding: 0; cursor: pointer;
   display: grid; place-items: center; color: var(--ink); border: 1px solid var(--line);

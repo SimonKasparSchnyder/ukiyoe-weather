@@ -380,8 +380,9 @@ function layout() {
     const st = { left: "auto", right: "auto", top: `${inset}px`, bottom: "auto" };
     if (spot === "above") {
       // a caption over the print, centred on it
-      Object.assign(tPill.style, st, { top: `${pr.y - gap - pillH}px`, maxWidth: `${Math.min(maxW, pr.w)}px` });
-      tPill.style.left = `${pr.x + (pr.w - tPill.offsetWidth) / 2}px`;
+      Object.assign(tPill.style, st, { maxWidth: `${Math.min(maxW, pr.w)}px` });
+      // measured at its final width: a long title wraps to two lines and the pill grows upwards from the print
+      Object.assign(tPill.style, { top: `${pr.y - gap - tPill.offsetHeight}px`, left: `${pr.x + (pr.w - tPill.offsetWidth) / 2}px` });
     } else if (spot === "right") {
       // as wide as the title needs, reaching over the print's corner if the room beside it is narrow (up to 40 % of the window)
       Object.assign(tPill.style, st, { right: `${inset}px`, maxWidth: `${Math.min(maxW, Math.max(vw - pr.x - pr.w - inset - gap, vw * 0.4))}px` });
