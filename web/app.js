@@ -383,7 +383,8 @@ function layout() {
       Object.assign(tPill.style, st, { top: `${pr.y - gap - pillH}px`, maxWidth: `${Math.min(maxW, pr.w)}px` });
       tPill.style.left = `${pr.x + (pr.w - tPill.offsetWidth) / 2}px`;
     } else if (spot === "right") {
-      Object.assign(tPill.style, st, { right: `${inset}px`, maxWidth: `${Math.min(maxW, vw - pr.x - pr.w - inset - gap)}px` });
+      // as wide as the title needs, reaching over the print's corner if the room beside it is narrow (up to 40 % of the window)
+      Object.assign(tPill.style, st, { right: `${inset}px`, maxWidth: `${Math.min(maxW, Math.max(vw - pr.x - pr.w - inset - gap, vw * 0.4))}px` });
     } else {
       Object.assign(tPill.style, st, { maxWidth: `${Math.min(maxW, vw - 2 * inset)}px` });
       tPill.style.left = `${(vw - tPill.offsetWidth) / 2}px`;
