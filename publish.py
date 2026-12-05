@@ -6,6 +6,8 @@ GitHub Actions runs the same script on every push (.github/workflows/pages.yml) 
 Not published: the Matching Tuner, the icon page, web/README.md, and everything outside web/
 (pilot data, planning documents, scripts).
 """
+import hashlib
+import re
 import shutil
 import sys
 from pathlib import Path
@@ -52,6 +54,39 @@ def slim_index(path):
     print(f"index.json: {before / 1000:.0f} KB -> {path.stat().st_size / 1000:.0f} KB")
 
 
+def stamp_version():
+    """Give every reference between the app's own files a version from their contents (app.css?v=…, lib/x.js?v=…,
+    config and index fetches), so a browser always loads one matching set. GitHub Pages lets browsers keep each file
+    for 10 minutes; without this, a visitor right after an update can get the new page with an old stylesheet or
+    script and see a broken layout."""
+    texts = sorted(p for p in SITE.rglob("*") if p.suffix in (".html", ".js", ".css", ".json") and p.is_file())
+    h = hashlib.sha256()
+    for f in texts:
+        h.update(f.relative_to(SITE).as_posix().encode())
+        h.update(f.read_bytes())
+    v = h.hexdigest()[:10]
+
+    def rewrite(path, pairs):
+        s = path.read_text()
+        for pattern, repl, expect in pairs:
+            s, n = re.subn(pattern, repl, s)
+            assert n == expect, f"publish: {path.name}: {pattern!r} matched {n} times, expected {expect}"
+        path.write_text(s)
+
+    rewrite(SITE / "index.html", [(r'href="app\.css"', f'href="app.css?v={v}"', 1),
+                                  (r'src="app\.js"', f'src="app.js?v={v}"', 1)])
+    js_import = (r'(from\s+"\.{1,2}/[^"?]+\.js)"', rf'\1?v={v}"')
+    for f in [SITE / "app.js", *sorted((SITE / "lib").glob("*.js"))]:
+        n = len(re.findall(js_import[0], f.read_text()))
+        pairs = [(*js_import, n)]
+        if f.name == "app.js":
+            pairs.append((r'fetch\("data/index\.json"\)', f'fetch("data/index.json?v={v}")', 1))
+        if f.name == "scoring.js":
+            pairs.append((r'\$\{base\}\$\{n\}\.json`', f'${{base}}${{n}}.json?v={v}`', 1))
+        rewrite(f, pairs)
+    print(f"version: {v}")
+
+
 def main():
     if SITE.exists():
         shutil.rmtree(SITE)
@@ -67,6 +102,7 @@ def main():
             shutil.copy2(src, dst)
     (SITE / ".nojekyll").write_text("")  # serve files as they are, no Jekyll processing
     slim_index(SITE / "data" / "index.json")
+    stamp_version()
 
     # sanity check: nothing developer-only slipped in
     for name in ("tuning.html", "tuning.js", "icons.html"):
