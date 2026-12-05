@@ -584,6 +584,7 @@ async function expandLabel() {
 // ---------------------------------------------------------------- rendering
 
 function showPrint(r) {
+  document.documentElement.classList.remove("booting", "boot-failed", "boot-controls"); // the first print: boxes and buttons appear
   const p = r.print;
   const img = $("printimg");
   const [cx, cy, cw, ch] = p.crop || [0, 0, 1, 1];
@@ -768,6 +769,7 @@ async function refresh({ forcePick = false, newPlace = false } = {}) {
       envPromise.then((env) => { state.env = env; mark("geographic features received"); rescore(false); report(); });
     }
   } catch (e) {
+    if (!state.chosen) bootFailed("Couldn't load the weather. Trying again in a few minutes.", { controls: true });
     setStatus(DEV ? `Could not update: ${e.message}. Retrying in a few minutes.` : "Couldn't load the weather. Trying again in a few minutes.");
     setTimeout(() => refresh(), 3 * 60 * 1000);
   }
@@ -905,4 +907,12 @@ async function init() {
   await refresh({ newPlace: true });
 }
 
-init().catch((e) => setStatus(`Could not start: ${e.message}`));
+/** Nothing to show yet and loading failed: say so where the loading dot is (the boxes are still hidden). */
+function bootFailed(msg, { controls = false } = {}) {
+  if (!document.documentElement.classList.contains("booting")) return;
+  document.documentElement.classList.add("boot-failed");
+  if (controls) document.documentElement.classList.add("boot-controls"); // only once they are laid out
+  $("boot-msg").textContent = msg;
+}
+
+init().catch((e) => { setStatus(`Could not start: ${e.message}`); bootFailed("Couldn't start. Please reload the page."); });

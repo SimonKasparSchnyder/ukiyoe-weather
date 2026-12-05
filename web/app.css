@@ -204,6 +204,21 @@ legend { color: var(--muted); font-size: calc(13 * var(--u)); padding: 0 calc(4 
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 
+/* --- while starting: boxes and buttons stay hidden until the first print is shown (they are not laid out yet);
+   a small pulsing dot appears in the centre only if loading takes a moment */
+.booting #panel, .booting #label, .booting #label-btn, .booting #expand-btn, .booting #controls { visibility: hidden; }
+.booting.boot-controls #controls { visibility: visible; } /* the weather didn't load: Settings stays reachable to pick a place */
+#boot { display: none; }
+.booting #boot { display: flex; position: fixed; inset: 0; z-index: 1; flex-direction: column; align-items: center;
+  justify-content: center; gap: 14px; color: var(--muted); font-size: 15px; pointer-events: none;
+  opacity: 0; animation: boot-in .6s ease .7s forwards; }
+.boot-dot { width: 9px; height: 9px; border-radius: 50%; background: currentColor; animation: boot-pulse 1.6s ease-in-out infinite; }
+.boot-failed .boot-dot { animation: none; opacity: .5; }
+#boot-msg:empty { display: none; }
+@keyframes boot-in { to { opacity: 1; } }
+@keyframes boot-pulse { 0%, 100% { opacity: .25; transform: scale(.8); } 50% { opacity: .8; transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) { .boot-dot { animation: none; opacity: .5; } }
+
 /* icon sizes in the panel */
 #sym .ico { width: 1.45em; height: 1.45em; vertical-align: -0.32em; }
 .hours .s .ico { width: calc(19 * var(--u)); height: calc(19 * var(--u)); }

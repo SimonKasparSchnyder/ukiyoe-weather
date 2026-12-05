@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="booting">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -21,6 +21,9 @@
 </head>
 <body>
 <div id="stage" class="surround-washi size-framed">
+  <!-- shown only until the first print is ready: a quiet mark instead of half-built boxes -->
+  <div id="boot" role="status"><span class="boot-dot"></span><span id="boot-msg"></span></div>
+
   <figure id="printbox" aria-live="polite">
     <div class="frame" id="frame"><img id="printimg" alt=""></div>
   </figure>
