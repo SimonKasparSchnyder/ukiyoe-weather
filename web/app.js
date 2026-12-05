@@ -65,12 +65,13 @@ function mark(label) {
 // Privacy: the device position is rounded to 2 decimals (a ~1 km square) as soon as it arrives, so the precise
 // point is never kept, stored or sent. Low accuracy is enough and spares the phone's GPS.
 function deviceLocation() {
+  // low accuracy (Wi-Fi and cell towers, no GPS); a fix up to 2 minutes old will do
   return new Promise((resolve) => {
     if (!navigator.geolocation) return resolve(null);
     navigator.geolocation.getCurrentPosition(
       (p) => resolve({ lat: coarse(p.coords.latitude), lon: coarse(p.coords.longitude) }),
       () => resolve(null),
-      { enableHighAccuracy: false, timeout: 10000, maximumAge: 10 * 60 * 1000 },
+      { enableHighAccuracy: false, timeout: 10000, maximumAge: 2 * 60 * 1000 },
     );
   });
 }
@@ -87,6 +88,21 @@ function deviceLocation() {
     storage.remove(K.last);
   }
 })();
+
+const MOVE_KM = 1.5; // a move to a neighbouring ~1 km square (even diagonally) doesn't count: no flip-flopping at an edge
+
+/**
+ * While the page stays open: look again where the device is, and return the new place if it has moved more than
+ * MOVE_KM (or if the location was unavailable before and is known now). Null if it hasn't moved or can't be told.
+ */
+async function movedPlace() {
+  if (settings.locmode !== "device" || !state.place) return null;
+  const loc = await deviceLocation();
+  if (!loc) return null; // location off or no fix: keep the last place rather than falling back to Tokyo
+  const p = state.place;
+  const km = Math.hypot((loc.lat - p.lat) * 111.2, (loc.lon - p.lon) * 111.2 * Math.cos((p.lat * Math.PI) / 180));
+  return p.fallback || km > MOVE_KM ? { ...loc, name: null } : null;
+}
 
 async function resolvePlace() {
   if (settings.locmode === "fixed" && settings.place) return { ...settings.place, fixed: true };
@@ -671,13 +687,21 @@ function rescore(forcePick) {
   layout();
 }
 
-async function refresh({ forcePick = false, newPlace = false } = {}) {
+/**
+ * Fetch the weather and choose the print. `ifMoved`: only if the device has moved (or the last refresh is due again);
+ * every other refresh also looks again where the device is.
+ */
+async function refresh({ forcePick = false, newPlace = false, ifMoved = false } = {}) {
   try {
     if (newPlace || !state.place) {
       mark("locating");
       state.place = await resolvePlace();
       mark(state.place.fallback ? "location unavailable" : "location known");
       showPlaceName(state.place.name || "Here");
+    } else {
+      const moved = await movedPlace();
+      if (moved) { state.place = moved; mark("moved"); }  // its name follows below; the old one shows meanwhile
+      else if (ifMoved && Date.now() - state.lastRefresh <= REFRESH_MS) return;
     }
     const p = state.place;
     if (DEV) setStatus("Updating…");
@@ -843,9 +867,8 @@ async function init() {
   $("expand-btn").addEventListener("click", expandPanel);
   let rt;
   window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(layout, 120); });
-  document.addEventListener("visibilitychange", () => {
-    if (!document.hidden && Date.now() - state.lastRefresh > REFRESH_MS) refresh();
-  });
+  // back on the page: look again where the device is (weather due or not), so a move across town shows at once
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) refresh({ ifMoved: true }); });
   setInterval(() => { if (!document.hidden) refresh(); }, REFRESH_MS);
   setInterval(rotateIfDue, 30 * 1000);
   document.addEventListener("visibilitychange", () => setTimeout(rotateIfDue, 1500)); // back after a while: a new print
