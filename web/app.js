@@ -19,11 +19,15 @@ function cleanSeries(s) {
   const kanji = (m[2].match(CJK) || []).join("");
   return `${m[1].trim()}${kanji ? " " + kanji : ""}`;
 }
-/** AIC-style titles: drop romaji in parentheses, move ', from the series "…"' into the series. */
+/**
+ * AIC-style titles: drop romaji in parentheses, move ', from the series "…"' into the series. Also handles a print
+ * number before it ('—No. 5, from the series', ',no. 33 from the series') and a nickname after it
+ * ('…," also known as the Reisho Tokaido', which cleanSeries drops).
+ */
 function splitTitle(p) {
   let title = p.title || "", series = p.series || "";
-  const fs = /,?\s*from the (?:series|untitled series)\s*"?([^"]+)"?\s*$/i.exec(title);
-  if (fs) { title = title.slice(0, fs.index); if (!series) series = fs[1]; }
+  const fs = /\s*[,—–]?\s*(?:no\.\s*\d+,?\s*)?from the (?:untitled )?series\s+(.+)$/i.exec(title);
+  if (fs) { title = title.slice(0, fs.index); if (!series) series = fs[1].replace(/"/g, ""); }
   title = title.replace(/\s*\(([^)]*)\)/g, (all, inner) => ((inner.match(CJK) || []).length ? ` ${(inner.match(CJK) || []).join("")}` : ""));
   return { title: title.trim(), series: cleanSeries(series) };
 }
