@@ -10,9 +10,8 @@
   "side_panel": { "width_fraction": 0.24, "min_px": 290, "max_px": 330 },
   "below_panel": { "max_width_px": 460, "max_height_fraction": 0.45, "max_height_fraction_both": 0.52 },
   "overlay_panel": { "max_width_px": 320, "max_height_fraction": 0.62 },
-  "label_panel": { "max_width_px": 300, "pill_max_px": 260, "pill_min_px": 110, "gap_px": 10 },
+  "label_panel": { "max_width_px": 300, "pill_max_px": 480, "pill_min_px": 110, "gap_px": 10 },
 
-  "bubble_min_edge_px": 8,
   "minimise_ms": 340,
   "restore_ms": 380,
   "layout_transition_ms": 400,

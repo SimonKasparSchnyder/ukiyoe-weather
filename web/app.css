@@ -233,10 +233,8 @@ body:not(.dev) .dev-only { display: none !important; }
 
 /* always-visible controls: the About pill and the settings gear, bottom right */
 .controls { position: absolute; z-index: 6; display: flex; gap: calc(8 * var(--u)); align-items: center; }
-.ctrl-row { display: flex; gap: calc(8 * var(--u)); align-items: center; }
 /* too narrow for one row beside the weather pill: the print's pill goes above About and settings */
-.controls.stacked { flex-direction: column; align-items: flex-end; }
-.label-btn { font-style: italic; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.label-btn { position: absolute; z-index: 6; font-style: italic; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .label-btn[hidden] { display: none; }
 .round-btn { width: calc(34 * var(--u)); height: calc(34 * var(--u)); border-radius: 50%; padding: 0; cursor: pointer;
   display: grid; place-items: center; color: var(--ink); border: 1px solid var(--line);
