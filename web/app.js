@@ -381,17 +381,18 @@ function layout() {
   }
   if (!labelOpen) {
     const spot = titleSpot(pr), maxW = LB.pill_max_px * scale;
-    const st = { left: "auto", right: "auto", top: `${inset}px`, bottom: "auto" };
+    const room = spot === "above" ? pr.w
+      // top right: reaching over the print's corner if the room beside it is narrow (up to 40 % of the window)
+      : spot === "right" ? Math.max(vw - pr.x - pr.w - inset - gap, vw * 0.4)
+      : vw - 2 * inset;
+    Object.assign(tPill.style, { left: "auto", right: "auto", top: `${inset}px`, bottom: "auto", maxWidth: `${Math.min(maxW, room)}px` });
+    hugText(tPill);
     if (spot === "above") {
-      // a caption over the print, centred on it
-      Object.assign(tPill.style, st, { maxWidth: `${Math.min(maxW, pr.w)}px` });
-      // measured at its final width: a long title wraps to two lines and the pill grows upwards from the print
+      // a caption over the print, centred on it; a two-line title grows upwards from the print
       Object.assign(tPill.style, { top: `${pr.y - gap - tPill.offsetHeight}px`, left: `${pr.x + (pr.w - tPill.offsetWidth) / 2}px` });
     } else if (spot === "right") {
-      // as wide as the title needs, reaching over the print's corner if the room beside it is narrow (up to 40 % of the window)
-      Object.assign(tPill.style, st, { right: `${inset}px`, maxWidth: `${Math.min(maxW, Math.max(vw - pr.x - pr.w - inset - gap, vw * 0.4))}px` });
+      tPill.style.right = `${inset}px`;
     } else {
-      Object.assign(tPill.style, st, { maxWidth: `${Math.min(maxW, vw - 2 * inset)}px` });
       tPill.style.left = `${(vw - tPill.offsetWidth) / 2}px`;
     }
   }
@@ -471,6 +472,22 @@ function collapsePanel() { return shrinkInto($("panel"), $("expand-btn"), () => 
 
 /** The print's label shrinks into its pill near the top. */
 function collapseLabel() { return shrinkInto($("label"), $("label-btn"), () => { settings.labelCollapsed = true; }); }
+
+/**
+ * A title that wraps leaves its pill as wide as allowed: the browser sizes the box before it balances the lines and
+ * doesn't shrink it afterwards. Measure the lines and fit the pill to the longest one.
+ */
+function hugText(el) {
+  el.style.width = "";
+  const range = document.createRange();
+  range.selectNodeContents(el);
+  const rects = [...range.getClientRects()].filter((r) => r.width > 0);
+  if (new Set(rects.map((r) => Math.round(r.top))).size < 2) return; // one line: the pill already fits it
+  const textW = Math.max(...rects.map((r) => r.right)) - Math.min(...rects.map((r) => r.left));
+  const cs = getComputedStyle(el);
+  const frame = ["paddingLeft", "paddingRight", "borderLeftWidth", "borderRightWidth"].reduce((a, k) => a + parseFloat(cs[k]), 0);
+  el.style.width = `${Math.ceil(textW + frame) + 1}px`;
+}
 
 /**
  * Too narrow for the weather box and the print's label to sit side by side (phones): there, opening one box first
