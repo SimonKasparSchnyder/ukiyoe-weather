@@ -173,7 +173,8 @@ a { color: var(--accent); }
 
 /* pills: the minimised weather box and the About button share one shape, 34 units tall like the round gear button
    (5.5 + 21 line + 5.5 padding + 2 border) */
-.expand, .pill-btn { border: 1px solid var(--line); border-radius: var(--radius);
+/* the pills: the weather pill, the print's title and About share one look and one hover */
+.pill-btn { border: 1px solid var(--line); border-radius: var(--radius);
   padding: calc(5.5 * var(--u)) calc(13 * var(--u)); cursor: pointer; font-size: calc(15 * var(--u)); line-height: calc(21 * var(--u));
   background: color-mix(in srgb, var(--panel) var(--panel-alpha), transparent);
   -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); box-shadow: var(--shadow); }
