@@ -35,7 +35,7 @@ Then open:
 
 ## How the app works
 
-1. **Location:** the browser's location (it asks once), or a place picked by tapping the place name. Falls back to Tokyo if neither is available.
+1. **Location:** the browser's location (it asks once), or a place picked from the place name in the weather box. Falls back to Tokyo if neither is available.
 2. **Weather:** Open-Meteo (current, hourly, 7 days). If it doesn't answer within 10 s, MET Norway is used instead (no snow depth there).
 3. **Sky:** sun elevation decides dawn/day/dusk/night; the moon counts as visible when it is up, more than a thin crescent, the sky is at most half cloudy and it is dark.
 4. **Surroundings:** relief from 9 elevation points (hilly, flat, mountain). **The OpenStreetMap part is paused** (`"osm_features": false` in `config/environment.json`): the public Overpass servers were often too slow (40 s and more), and near the coast it risked showing almost nothing but sea views. The code stays; set it to `true` to bring it back. When on: one OpenStreetMap query per place (river, coast, buildings, farmland, onsen, temples, castle, park, forest, waterfall, bridge) plus relief from 9 elevation points. The first lookup can take a while when the Overpass servers are busy; the app shows the weather and a print meanwhile and re-ranks when the surroundings arrive.
@@ -48,7 +48,7 @@ Coordinates go only to the weather services (Open-Meteo, MET Norway), OpenStreet
 
 ## Known limits
 
-- **Phone over Wi-Fi:** the page opens from another device at `http://<this Mac's address>:8766/web/`, but browsers block location on plain `http` from another device — pick a place there (tap the place name).
+- **Phone over Wi-Fi:** the page opens from another device at `http://<this Mac's address>:8766/web/`, but browsers block location on plain `http` from another device — pick a place there (the place name in the weather box).
 - **Image sharpness:** Minneapolis only offers 800 px or a ~17 MB original, so its prints look soft on large screens (local image cache is the planned fix). Rijksmuseum and AIC images load at 1,600–1,700 px.
 - **Season** is neutral for about half the pilot prints until they are re-tagged with taxonomy draft 3.
 
@@ -58,6 +58,6 @@ Coordinates go only to the weather services (Open-Meteo, MET Norway), OpenStreet
 - **Touch screens** (phones, tablets) get the panel, buttons and dialogs 20 % larger: `--ui-scale` in `app.css`; all interface sizes are multiples of `--u`, and the layout scales the panel widths by the same factor.
 - **Two boxes:** the weather box and the print's label (title, artist, date, series, museum link), each minimised on its own to a pill and opened again from it. Both start minimised; a click on the print minimises whichever are open. `layout()` places them by mode: *overlay* (weather bottom left, label at the top), *side* (a column on the right, label at the top, weather at the bottom) or *below* (a tall window: label just above the print, growing upwards out of its pill, weather below it in the bottom left corner; the print stays where it rests unless the boxes need the room). On screens too narrow for both side by side (phones), opening one box first minimises the other.
 - **Pills:** the weather pill rests in the bottom left corner, or just above About when the print's pill sits top right. The print's pill (its title) goes above the print, centred on it, where there is room above it; top right where there is room beside the print; top centre where the print fills the window. About sits bottom right. Each box grows out of its pill and shrinks back into it.
-- **Location picker:** there is no settings button; the place name (in the weather pill and at the top of the weather box) opens the location dialog. A small arrow before the name marks a location that follows the device, a pin a place picked by hand. In the weather pill the name and the weather are separate buttons that light up on their own: the name opens the dialog, the weather opens the box. "Fit to window" is no longer offered (the layout code for it stays).
+- **Location picker:** there is no settings button; the place name at the top of the open weather box opens the location dialog. A small arrow before it marks a location that follows the device, a pin a place picked by hand. The weather pill always opens the weather box (only if the weather failed to load does it open the location dialog, the one thing left to do). "Fit to window" is no longer offered (the layout code for it stays).
 - **Colours from the scan:** `pilot/scripts/colors.py` measures each print's paper colour (the surround) and two inks — a dark one for the light panel, a lighter one for dark mode — by clustering the scan's colours and skipping the beige paper tones. Faded prints with no clear ink fall back to the colours the tagger saw.
 - **Dynamic Type (iPhone/iPad):** on Apple touch devices the interface follows the text size from Settings → Display & Brightness → Text Size (via Safari's `-apple-system-body`), capped so it never covers the whole print.

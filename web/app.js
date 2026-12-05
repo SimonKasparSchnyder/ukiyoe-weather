@@ -789,7 +789,7 @@ function openDialog(d) {
   d.focus();
 }
 
-/** The location picker, opened from the place name (in the weather pill or the open weather box). */
+/** The location picker, opened from the place name at the top of the open weather box. */
 function openPlacePicker() {
   const d = $("place-dlg");
   d.querySelectorAll('input[name="locmode"]').forEach((r) => { r.checked = r.value === settings.locmode; });
@@ -852,7 +852,6 @@ async function init() {
   wirePlacePicker();
   showLocMode();
   $("place-btn").addEventListener("click", openPlacePicker);
-  $("mini-loc").addEventListener("click", openPlacePicker);
   $("credits-btn").addEventListener("click", () => openDialog($("credits")));
   // a click or tap on the print (or the paper around it) minimises whichever boxes are open
   $("stage").addEventListener("click", (e) => {
@@ -872,8 +871,8 @@ async function init() {
   document.querySelectorAll(".close-btn").forEach((b) => { b.innerHTML = ICON.close; });
   // a tap outside a dialog (on its backdrop) closes it
   document.querySelectorAll("dialog").forEach((d) => d.addEventListener("click", (e) => { if (e.target === d) d.close(); }));
-  // the weather pill: its place name opens the location picker, the rest of it (the weather) opens the box
-  $("expand-btn").addEventListener("click", (e) => { if (!e.target.closest("#mini-loc")) expandPanel(); });
+  // the weather pill opens the weather box; with no weather yet (it failed to load) there's only the place to change
+  $("expand-btn").addEventListener("click", () => (state.weather ? expandPanel() : openPlacePicker()));
   let rt;
   window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(layout, 120); });
   // back on the page: look again where the device is (weather due or not), so a move across town shows at once

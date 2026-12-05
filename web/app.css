@@ -181,20 +181,9 @@ a { color: var(--accent); }
 .pill-btn { color: var(--ink); }
 .pill-btn:hover { color: var(--accent); }
 #mini-sym { color: var(--accent); }
-/* the weather pill holds two buttons, the place and the weather now; they carry the pill's padding between them,
-   so each reaches the pill's edge, and each lights up on its own */
-.expand.pill-btn { padding: 0; gap: 0; align-items: stretch; }
-.expand.pill-btn:hover { color: var(--ink); }
-.expand > button { display: flex; align-items: baseline; gap: calc(6 * var(--u)); background: none; border: 0; cursor: pointer;
-  padding: calc(5.5 * var(--u)) calc(13 * var(--u)); border-radius: var(--radius); }
-.expand > button:hover { color: var(--accent); }
-.expand > button:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
-.mini-loc { padding-right: calc(3 * var(--u)) !important; gap: calc(4 * var(--u)) !important; }
-.mini-loc + .mini-wx { padding-left: calc(3 * var(--u)); }
-.mini-loc:has(#mini-place:empty) { display: none !important; }
-.mini-loc:has(#mini-place:empty) + .mini-wx { padding-left: calc(13 * var(--u)); }
 #mini-place { max-width: calc(180 * var(--u)); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-/* the small arrow (or pin) before the place name: says where the weather is for, and that the name can be changed */
+#mini-place:empty { display: none; }
+/* the small arrow (or pin) before the place name in the weather box: says where the weather is for, and that it can be changed */
 .loc-ico { color: var(--muted); flex: none; transition: color .15s; }
 .loc-ico .ico { width: .82em; height: .82em; stroke-width: 1.5; vertical-align: -0.05em; }
 button:hover > .loc-ico { color: inherit; }
@@ -221,10 +210,8 @@ dialog::backdrop { background: rgba(20, 15, 10, .35); }
 /* --- while starting: boxes and buttons stay hidden until the first print is shown (they are not laid out yet);
    a small pulsing dot appears in the centre only if loading takes a moment */
 .booting #panel, .booting #label, .booting #label-btn, .booting #expand-btn, .booting #controls { visibility: hidden; }
-/* the weather didn't load: About and the place name stay reachable (to pick another place) */
+/* the weather didn't load: About and the weather pill (showing just the place; it opens the location picker) stay reachable */
 .booting.boot-controls #controls, .booting.boot-controls #expand-btn { visibility: visible; }
-.booting .mini-wx { display: none; }
-.booting .mini-loc { padding-right: calc(13 * var(--u)) !important; }
 #boot { display: none; }
 .booting #boot { display: flex; position: fixed; inset: 0; z-index: 1; flex-direction: column; align-items: center;
   justify-content: center; gap: 14px; color: var(--muted); font-size: 15px; pointer-events: none;
