@@ -4,7 +4,7 @@ The local web app (work in progress).
 
 | Path | What |
 |---|---|
-| `index.html`, `app.js`, `app.css` | **The app**: live weather for your location (or a set place), the best-matching print, forecast panel, settings. |
+| `index.html`, `app.js`, `app.css` | **The app**: live weather for your location (or a set place), the best-matching print, forecast panel, location picker. |
 | `colors.html` | Developer page: each print's measured paper colour and accents on light and dark panels. |
 | `tuning.html`, `tuning.js` | **Matching Tuner**: scenarios, condition controls, weight sliders, ranked results with score breakdown. |
 | `config/layout.json` | Layout numbers: margins, mode thresholds, panel sizes, animation timings. |
@@ -31,11 +31,11 @@ Then open:
 - the app: <http://localhost:8766/web/>
 - the tuner: <http://localhost:8766/web/tuning.html>
 
-**Developer mode** is off by default, so the app looks exactly as it will for friends. Add `?dev` to the address once to switch it on (this browser remembers), `?dev=0` to switch it off. It shows "Why this print", the "Another print" button, technical status notes and links to the tuner and icon page in Settings. `?debug` additionally shows sun, moon and cloud values, for one visit.
+**Developer mode** is off by default, so the app looks exactly as it will for friends. Add `?dev` to the address once to switch it on (this browser remembers), `?dev=0` to switch it off. It shows "Why this print", the "Another print" button, technical status notes and links to the tuner and icon page in the location dialog. `?debug` additionally shows sun, moon and cloud values, for one visit.
 
 ## How the app works
 
-1. **Location:** the browser's location (it asks once), or a place set in Settings. Falls back to Tokyo if neither is available.
+1. **Location:** the browser's location (it asks once), or a place picked by tapping the place name. Falls back to Tokyo if neither is available.
 2. **Weather:** Open-Meteo (current, hourly, 7 days). If it doesn't answer within 10 s, MET Norway is used instead (no snow depth there).
 3. **Sky:** sun elevation decides dawn/day/dusk/night; the moon counts as visible when it is up, more than a thin crescent, the sky is at most half cloudy and it is dark.
 4. **Surroundings:** relief from 9 elevation points (hilly, flat, mountain). **The OpenStreetMap part is paused** (`"osm_features": false` in `config/environment.json`): the public Overpass servers were often too slow (40 s and more), and near the coast it risked showing almost nothing but sea views. The code stays; set it to `true` to bring it back. When on: one OpenStreetMap query per place (river, coast, buildings, farmland, onsen, temples, castle, park, forest, waterfall, bridge) plus relief from 9 elevation points. The first lookup can take a while when the Overpass servers are busy; the app shows the weather and a print meanwhile and re-ranks when the surroundings arrive.
@@ -48,7 +48,7 @@ Coordinates go only to the weather services (Open-Meteo, MET Norway), OpenStreet
 
 ## Known limits
 
-- **Phone over Wi-Fi:** the page opens from another device at `http://<this Mac's address>:8766/web/`, but browsers block location on plain `http` from another device — set a place in Settings there.
+- **Phone over Wi-Fi:** the page opens from another device at `http://<this Mac's address>:8766/web/`, but browsers block location on plain `http` from another device — pick a place there (tap the place name).
 - **Image sharpness:** Minneapolis only offers 800 px or a ~17 MB original, so its prints look soft on large screens (local image cache is the planned fix). Rijksmuseum and AIC images load at 1,600–1,700 px.
 - **Season** is neutral for about half the pilot prints until they are re-tagged with taxonomy draft 3.
 
@@ -57,6 +57,7 @@ Coordinates go only to the weather services (Open-Meteo, MET Norway), OpenStreet
 - **Light and dark mode** follow the system setting. Colours are tokens in `app.css` (`:root`), redefined for dark mode. The accent colour comes from each print's palette in two versions, `--accent-l` and `--accent-d`, each adjusted in `app.js` until it has at least 4.5 : 1 contrast against the light or dark panel. The sun in the weather icons has its own colour, `--sun-l` / `--sun-d`: the lighter ink if it is warm, else the print's most colourful warm ink, else a soft ochre, adjusted only to 3 : 1 against the panel. The washi around the print is the print's own paper colour in light mode (`--paper-l`); in dark mode it is a near-black paper (11% lightness) carrying the hue of the print's dark ink with a little of its colour (`--paper-d`, `darkPaper()` in `app.js`), with softer light fibres so they don't read as white streaks.
 - **Touch screens** (phones, tablets) get the panel, buttons and dialogs 20 % larger: `--ui-scale` in `app.css`; all interface sizes are multiples of `--u`, and the layout scales the panel widths by the same factor.
 - **Two boxes:** the weather box and the print's label (title, artist, date, series, museum link), each minimised on its own to a pill and opened again from it. Both start minimised; a click on the print minimises whichever are open. `layout()` places them by mode: *overlay* (weather bottom left, label at the top), *side* (a column on the right, label at the top, weather at the bottom) or *below* (a tall window: label just above the print, growing upwards out of its pill, weather below it in the bottom left corner; the print stays where it rests unless the boxes need the room). On screens too narrow for both side by side (phones), opening one box first minimises the other.
-- **Pills:** the weather pill rests in the bottom left corner, or just above About and Settings when the print's pill sits top right. The print's pill (its title) goes above the print, centred on it, where there is room above it; top right where there is room beside the print; top centre where the print fills the window. About and Settings sit bottom right. Each box grows out of its pill and shrinks back into it.
+- **Pills:** the weather pill rests in the bottom left corner, or just above About when the print's pill sits top right. The print's pill (its title) goes above the print, centred on it, where there is room above it; top right where there is room beside the print; top centre where the print fills the window. About sits bottom right. Each box grows out of its pill and shrinks back into it.
+- **Location picker:** there is no settings button; the place name (in the weather pill and at the top of the weather box) opens the location dialog. A small arrow before the name marks a location that follows the device, a pin a place picked by hand. In the weather pill the name and the weather are separate buttons that light up on their own: the name opens the dialog, the weather opens the box. "Fit to window" is no longer offered (the layout code for it stays).
 - **Colours from the scan:** `pilot/scripts/colors.py` measures each print's paper colour (the surround) and two inks — a dark one for the light panel, a lighter one for dark mode — by clustering the scan's colours and skipping the beige paper tones. Faded prints with no clear ink fall back to the colours the tagger saw.
 - **Dynamic Type (iPhone/iPad):** on Apple touch devices the interface follows the text size from Settings → Display & Brightness → Text Size (via Safari's `-apple-system-body`), capped so it never covers the whole print.

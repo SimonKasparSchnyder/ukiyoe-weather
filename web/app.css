@@ -171,8 +171,7 @@ a { color: var(--accent); }
 .actions button.primary { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
 .status { color: var(--muted); font-size: calc(11 * var(--u)); margin: 0; line-height: 1.3; }
 
-/* pills: the minimised weather box and the About button share one shape, 34 units tall like the round gear button
-   (5.5 + 21 line + 5.5 padding + 2 border) */
+/* pills: one shape, 34 units tall (5.5 + 21 line + 5.5 padding + 2 border) */
 /* the pills: the weather pill, the print's title and About share one look and one hover */
 .pill-btn { border: 1px solid var(--line); border-radius: var(--radius);
   padding: calc(5.5 * var(--u)) calc(13 * var(--u)); cursor: pointer; font-size: calc(15 * var(--u)); line-height: calc(21 * var(--u));
@@ -182,8 +181,24 @@ a { color: var(--accent); }
 .pill-btn { color: var(--ink); }
 .pill-btn:hover { color: var(--accent); }
 #mini-sym { color: var(--accent); }
+/* the weather pill holds two buttons, the place and the weather now; they carry the pill's padding between them,
+   so each reaches the pill's edge, and each lights up on its own */
+.expand.pill-btn { padding: 0; gap: 0; align-items: stretch; }
+.expand.pill-btn:hover { color: var(--ink); }
+.expand > button { display: flex; align-items: baseline; gap: calc(6 * var(--u)); background: none; border: 0; cursor: pointer;
+  padding: calc(5.5 * var(--u)) calc(13 * var(--u)); border-radius: var(--radius); }
+.expand > button:hover { color: var(--accent); }
+.expand > button:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.mini-loc { padding-right: calc(3 * var(--u)) !important; gap: calc(4 * var(--u)) !important; }
+.mini-loc + .mini-wx { padding-left: calc(3 * var(--u)); }
+.mini-loc:has(#mini-place:empty) { display: none !important; }
+.mini-loc:has(#mini-place:empty) + .mini-wx { padding-left: calc(13 * var(--u)); }
 #mini-place { max-width: calc(180 * var(--u)); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-#mini-place:empty { display: none; }
+/* the small arrow (or pin) before the place name: says where the weather is for, and that the name can be changed */
+.loc-ico { color: var(--muted); flex: none; transition: color .15s; }
+.loc-ico .ico { width: .82em; height: .82em; stroke-width: 1.5; vertical-align: -0.05em; }
+button:hover > .loc-ico { color: inherit; }
+.place .loc-ico { margin-right: calc(4 * var(--u)); }
 .expand[hidden] { display: none; }
 
 /* ---------------------------------------------------------------- settings dialog */
@@ -192,8 +207,6 @@ dialog { border: 1px solid var(--line); border-radius: var(--radius); background
 dialog::backdrop { background: rgba(20, 15, 10, .35); }
 .settings-form { padding: var(--box-pad); display: flex; flex-direction: column; gap: calc(12 * var(--u)); }
 .settings-form h2 { margin: 0; font-size: calc(19 * var(--u)); font-weight: 600; }
-fieldset { border: 1px solid var(--line); border-radius: calc(6 * var(--u)); padding: calc(8 * var(--u)) calc(12 * var(--u)) calc(10 * var(--u)); margin: 0; }
-legend { color: var(--muted); font-size: calc(13 * var(--u)); padding: 0 calc(4 * var(--u)); }
 .radio { display: flex; gap: calc(8 * var(--u)); align-items: center; margin: calc(4 * var(--u)) 0; }
 .search input { width: 100%; margin-top: calc(6 * var(--u)); padding: calc(5 * var(--u)) calc(8 * var(--u)); border: 1px solid var(--line); border-radius: calc(5 * var(--u)); background: transparent; }
 #place-results { list-style: none; margin: calc(4 * var(--u)) 0 0; padding: 0; }
@@ -208,7 +221,10 @@ legend { color: var(--muted); font-size: calc(13 * var(--u)); padding: 0 calc(4 
 /* --- while starting: boxes and buttons stay hidden until the first print is shown (they are not laid out yet);
    a small pulsing dot appears in the centre only if loading takes a moment */
 .booting #panel, .booting #label, .booting #label-btn, .booting #expand-btn, .booting #controls { visibility: hidden; }
-.booting.boot-controls #controls { visibility: visible; } /* the weather didn't load: Settings stays reachable to pick a place */
+/* the weather didn't load: About and the place name stay reachable (to pick another place) */
+.booting.boot-controls #controls, .booting.boot-controls #expand-btn { visibility: visible; }
+.booting .mini-wx { display: none; }
+.booting .mini-loc { padding-right: calc(13 * var(--u)) !important; }
 #boot { display: none; }
 .booting #boot { display: flex; position: fixed; inset: 0; z-index: 1; flex-direction: column; align-items: center;
   justify-content: center; gap: 14px; color: var(--muted); font-size: 15px; pointer-events: none;
@@ -232,25 +248,18 @@ body:not(.dev) .dev-only { display: none !important; }
 .status[hidden] { display: none; }
 .credits p { margin: 0; font-size: calc(13.5 * var(--u)); line-height: 1.45; }
 
-/* always-visible controls: the About pill and the settings gear, bottom right */
+/* always-visible controls: the About pill, bottom right */
 .controls { position: absolute; z-index: 6; display: flex; gap: calc(8 * var(--u)); align-items: center; }
-/* too narrow for one row beside the weather pill: the print's pill goes above About and settings */
 /* the print's title: one line, or two balanced lines for a long title, cut short with … after that */
 .label-btn { position: absolute; z-index: 6; font-style: italic; overflow: hidden;
   display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; text-wrap: balance; }
 .label-btn[hidden] { display: none; }
-.round-btn { width: calc(34 * var(--u)); height: calc(34 * var(--u)); border-radius: 50%; padding: 0; cursor: pointer;
-  display: grid; place-items: center; color: var(--ink); border: 1px solid var(--line);
-  background: color-mix(in srgb, var(--panel) var(--panel-alpha), transparent);
-  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); box-shadow: var(--shadow); }
-.round-btn:hover { color: var(--accent); }
-.round-btn .ico { width: calc(19 * var(--u)); height: calc(19 * var(--u)); stroke-width: 1.1; }
 
 /* close buttons: a circled x, top right of the weather box and the dialogs.
    The button is exactly the circle, and the title line is exactly as tall as the button, so the circle sits
    --box-pad from the top and right edges and the title --box-pad from the left edge, centred on the circle. */
 :root { --close-size: calc(22 * var(--u)); }
-/* one corner radius for everything that floats over the print: half the 34-unit height of the pills and the gear
+/* one corner radius for everything that floats over the print: half the 34-unit height of the pills
    button, so the weather box and the dialogs have the same corners as the buttons */
 :root { --radius: calc(17 * var(--u)); }
 .close-btn { background: none; border: 0; padding: 0; margin: 0; cursor: pointer; color: var(--muted); line-height: 0;

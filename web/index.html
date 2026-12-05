@@ -30,7 +30,7 @@
 
   <aside id="panel" aria-label="Weather">
     <header class="p-head">
-      <button class="place" id="place-btn" title="Change location"><span id="place-name">Locating…</span></button>
+      <button class="place" id="place-btn" title="Change location"><span class="loc-ico"></span><span id="place-name">Locating…</span></button>
       <button class="close-btn" id="collapse-btn" title="Close" aria-label="Close weather"></button>
     </header>
 
@@ -73,31 +73,27 @@
 
   <div id="controls" class="controls">
     <button id="credits-btn" class="pill-btn">About</button>
-    <button id="settings-btn" class="round-btn" title="Settings" aria-label="Settings"></button>
   </div>
 
-  <button id="expand-btn" class="pill-btn expand" hidden aria-label="Show weather">
-    <span id="mini-place"></span> <span id="mini-temp"></span> <span id="mini-sym"></span>
-  </button>
+  <!-- the weather box minimised: the place (opens the location picker) and the weather now (opens the box) -->
+  <div id="expand-btn" class="pill-btn expand" hidden>
+    <button id="mini-loc" class="mini-loc" title="Change location"><span class="loc-ico"></span><span id="mini-place"></span></button>
+    <button id="mini-wx" class="mini-wx" aria-label="Show weather"><span id="mini-temp"></span> <span id="mini-sym"></span></button>
+  </div>
 </div>
 
-<dialog id="settings" tabindex="-1">
+<!-- the location picker: opens from the place name, in the weather pill or the open weather box -->
+<dialog id="place-dlg" tabindex="-1" aria-labelledby="place-dlg-title">
   <form method="dialog" class="settings-form">
-    <div class="dlg-head"><h2>Settings</h2><button value="close" class="close-btn" title="Close" aria-label="Close settings"></button></div>
-    <fieldset>
-      <legend>Location</legend>
+    <div class="dlg-head"><h2 id="place-dlg-title">Location</h2><button value="close" class="close-btn" title="Close" aria-label="Close"></button></div>
+    <div class="locmodes" role="radiogroup" aria-labelledby="place-dlg-title">
       <label class="radio"><input type="radio" name="locmode" value="device"> Use this device's location</label>
       <label class="radio"><input type="radio" name="locmode" value="fixed"> Set a custom location: <strong id="fixed-name">–</strong></label>
       <div class="search">
         <input type="search" id="place-search" placeholder="Search a place, e.g. Kyoto" autocomplete="off">
         <ul id="place-results"></ul>
       </div>
-    </fieldset>
-    <fieldset>
-      <legend>Print size</legend>
-      <label class="radio"><input type="radio" name="size" value="framed"> Framed with a margin</label>
-      <label class="radio"><input type="radio" name="size" value="fit"> Fit to window</label>
-    </fieldset>
+    </div>
     <p class="small dev-only"><a href="tuning.html" target="_blank" rel="noopener">Open the Matching Tuner</a> · <a href="icons.html" target="_blank" rel="noopener">Icon set</a> · <a href="colors.html" target="_blank" rel="noopener">Print colours</a></p>
   </form>
 </dialog>

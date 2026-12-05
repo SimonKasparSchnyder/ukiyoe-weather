@@ -64,6 +64,9 @@ export const ICON = {
     rays(12, 19, 6.8, 9.2, [45, 135]) + '<path d="M12 4v8M9.4 9.4 12 12l2.6-2.6"/>', "sunset"),
   wind: svg('<path d="M3 9h10.5a3 3 0 1 0-3-3"/><path d="M3 14h15a3 3 0 1 1-3 3"/>', "wind"),
   drop: svg('<path d="M12 3.5c3.2 4.4 5.5 7.4 5.5 10.2a5.5 5.5 0 0 1-11 0c0-2.8 2.3-5.8 5.5-10.2z"/>', "chance of rain"),
+  // where the weather is for: a location arrow while following the device, a pin for a place picked by hand
+  locate: svg('<path d="M19.5 4.5L4.5 10.6l6.4 2.5 2.5 6.4z"/>', "this device's location"),
+  pin: svg('<path d="M12 20.5s-6-5.6-6-10.3a6 6 0 0 1 12 0c0 4.7-6 10.3-6 10.3z"/><circle cx="12" cy="10.2" r="2.1"/>', "chosen place"),
   gear: svg(`<path d="${gearPath()}"/><circle cx="12" cy="12" r="3"/>`, "settings"),
   // circle fills the whole icon box, so the button's edge is the circle's edge (for exact spacing)
   close: svg('<circle cx="12" cy="12" r="11.2"/><path d="M8.2 8.2l7.6 7.6M15.8 8.2l-7.6 7.6"/>', "close"),

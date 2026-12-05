@@ -47,7 +47,7 @@ const DEFAULT_SETTINGS = { locmode: "device", place: null, surround: "washi", si
 // saved settings on top of the defaults, so a value missing from an older save falls back to its default
 let settings = { ...DEFAULT_SETTINGS, ...storage.getJSON(K.settings, {}) };
 settings.surround = "washi"; // Japanese paper over the print colour is the only surround
-if (!["framed", "fit"].includes(settings.size)) settings.size = DEFAULT_SETTINGS.size;
+settings.size = "framed"; // "Fit to window" is no longer offered (its layout code stays, for now)
 let state = { place: null, weather: null, env: null, cur: null, ranked: [], chosen: null, lastRefresh: 0, shownAt: 0 };
 if (DEBUG) window.__state = state;
 
@@ -304,7 +304,7 @@ function layout() {
   const gapBox = LB.gap_px * scale, gap = 8 * scale;
 
   // The pills stand in for minimised boxes. The weather pill rests in the bottom left corner (its box opens from
-  // there), or above About and settings when the print's pill sits top right; the print's pill goes near the top.
+  // there), or above About when the print's pill sits top right; the print's pill goes near the top.
   // Both are placed for good once the print is.
   wPill.hidden = weatherOpen;
   tPill.hidden = labelOpen;
@@ -390,7 +390,7 @@ function layout() {
     }
   }
 
-  // with the print's pill top right, the weather pill joins the right edge too, just above About and settings
+  // with the print's pill top right, the weather pill joins the right edge too, just above About
   // (where the weather box opens in the side column)
   if (!weatherOpen && titleSpot(pr) === "right") {
     Object.assign(wPill.style, { left: "auto", right: `${inset}px`, bottom: `${inset + ctrlReserve}px` });
@@ -454,6 +454,13 @@ function fadeContents(el, keyframes, duration) {
 function showPlaceName(name) {
   $("place-name").textContent = name;
   $("mini-place").textContent = name;
+  showLocMode();
+}
+
+/** Beside the place name: a location arrow while following the device, a pin for a place picked by hand. */
+function showLocMode() {
+  const ico = settings.locmode === "fixed" ? ICON.pin : ICON.locate;
+  document.querySelectorAll(".loc-ico").forEach((el) => { el.innerHTML = ico; });
 }
 
 /**
@@ -726,7 +733,7 @@ async function refresh({ forcePick = false, newPlace = false, ifMoved = false } 
     state.lastRefresh = Date.now();
     function report() {
       const notes = [];
-      if (p.fallback) notes.push("Location unavailable — showing Tokyo. Set a place in Settings.");
+      if (p.fallback) notes.push("Location unavailable — showing Tokyo. Tap the place name to choose another.");
       if (DEV) {
         if (state.weather.providerNote) notes.push(`Weather from ${state.weather.provider} (${state.weather.providerNote}).`);
         if (!state.env) notes.push("Looking up geographic features…");
@@ -782,23 +789,22 @@ function openDialog(d) {
   d.focus();
 }
 
-function openSettings() {
-  const d = $("settings");
+/** The location picker, opened from the place name (in the weather pill or the open weather box). */
+function openPlacePicker() {
+  const d = $("place-dlg");
   d.querySelectorAll('input[name="locmode"]').forEach((r) => { r.checked = r.value === settings.locmode; });
-  d.querySelectorAll('input[name="size"]').forEach((r) => { r.checked = r.value === settings.size; });
   $("fixed-name").textContent = settings.place?.name || "none yet — search below";
   $("place-results").innerHTML = "";
   warmPlaceSearch();
   openDialog(d);
 }
 
-function wireSettings() {
-  const d = $("settings");
+function wirePlacePicker() {
+  const d = $("place-dlg");
   d.addEventListener("change", (e) => {
-    if (e.target.name === "size") { settings.size = e.target.value; saveSettings(); applySurround(); }
     if (e.target.name === "locmode") {
       if (e.target.value === "fixed" && !settings.place) { $("place-search").focus(); return; }
-      settings.locmode = e.target.value; saveSettings(); refresh({ newPlace: true });
+      settings.locmode = e.target.value; saveSettings(); showLocMode(); refresh({ newPlace: true });
     }
   });
   let timer, pending;
@@ -826,7 +832,9 @@ function wireSettings() {
         settings.locmode = "fixed"; saveSettings();
         $("fixed-name").textContent = r.name;
         d.querySelector('input[name="locmode"][value="fixed"]').checked = true;
+        showLocMode();
         refresh({ newPlace: true });
+        d.close(); // the place is chosen: back to the print
       };
     }, 300);
   });
@@ -841,9 +849,10 @@ async function init() {
   document.documentElement.style.setProperty("--layout-ms", `${cfg.layout.layout_transition_ms}ms`);
   document.documentElement.style.setProperty("--fade-ms", `${cfg.layout.print_fade_ms}ms`);
   applySurround();
-  wireSettings();
-  $("place-btn").addEventListener("click", openSettings);
-  $("settings-btn").innerHTML = ICON.gear;
+  wirePlacePicker();
+  showLocMode();
+  $("place-btn").addEventListener("click", openPlacePicker);
+  $("mini-loc").addEventListener("click", openPlacePicker);
   $("credits-btn").addEventListener("click", () => openDialog($("credits")));
   // a click or tap on the print (or the paper around it) minimises whichever boxes are open
   $("stage").addEventListener("click", (e) => {
@@ -851,7 +860,6 @@ async function init() {
     if (!settings.collapsed) collapsePanel();
     if (!settings.labelCollapsed) collapseLabel();
   });
-  $("settings-btn").addEventListener("click", openSettings);
   settings.collapsed = true;      // always start with the weather box minimised
   settings.labelCollapsed = true; // and the print's label
   $("another-btn").addEventListener("click", () => {
@@ -864,7 +872,8 @@ async function init() {
   document.querySelectorAll(".close-btn").forEach((b) => { b.innerHTML = ICON.close; });
   // a tap outside a dialog (on its backdrop) closes it
   document.querySelectorAll("dialog").forEach((d) => d.addEventListener("click", (e) => { if (e.target === d) d.close(); }));
-  $("expand-btn").addEventListener("click", expandPanel);
+  // the weather pill: its place name opens the location picker, the rest of it (the weather) opens the box
+  $("expand-btn").addEventListener("click", (e) => { if (!e.target.closest("#mini-loc")) expandPanel(); });
   let rt;
   window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(layout, 120); });
   // back on the page: look again where the device is (weather due or not), so a move across town shows at once
