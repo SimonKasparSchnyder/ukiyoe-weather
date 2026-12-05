@@ -296,7 +296,7 @@ function layout() {
   const pillH = tPill.offsetHeight || ctrlH;
   const bottomRow = wPillBottom - inset + ctrlReserve; // the pills' row along the bottom
 
-  // "below" (a tall window): the print's label above the print, the weather box below it in the bottom left
+  // "below" (a tall window): the print's label centred above the print, the weather box below it in the bottom left
   // corner, the print between them. Minimised, their pills take that room instead.
   const measure = (el, w) => {
     Object.assign(el.style, { width: `${w}px`, height: "auto", maxHeight: "none" });
@@ -318,8 +318,8 @@ function layout() {
   if (mode === "side" && side.w < vw * L.min_print_width_side) mode = "below";
   if (mode === "below" && below.h < vh * L.min_print_height_below) mode = "overlay";
 
-  // where the print's pill goes: in the room above the print if there is some, else top right if there is room
-  // beside the print, else (the print fills the window) top centre. Its box opens at the same place.
+  // where the print's pill goes: centred in the room above the print if there is some, else top right if there is
+  // room beside the print, else (the print fills the window) top centre. Its box opens at the same place.
   const titleSpot = (pr) => pr.y >= pillH + 2 * gap ? "above"
     : vw - pr.x - pr.w - inset - gap >= LB.pill_min_px * scale ? "right" : "centre";
 
@@ -329,7 +329,7 @@ function layout() {
     const f = fit(box.w, box.h);
     pr = { x: (vw - f.w) / 2, y: (vh - f.h) / 2, w: f.w, h: f.h };
     const lift = hitsControls(inset, overlayW) ? ctrlReserve : 0;
-    const labelLeft = titleSpot(pr) === "centre" ? (vw - labelW) / 2 : vw - inset - labelW;
+    const labelLeft = titleSpot(pr) === "right" ? vw - inset - labelW : (vw - labelW) / 2;
     // on narrow screens the two boxes would overlap: they share the height, the label above the weather box
     const clash = weatherOpen && labelOpen && labelLeft < inset + overlayW + gapBox;
     if (weatherOpen) {
@@ -356,7 +356,7 @@ function layout() {
   } else {
     pr = { x: (vw - below.w) / 2, y: pad + topH + (slotH - below.h) / 2, w: below.w, h: below.h };
     if (labelOpen) {
-      place(label, { right: `${Math.max(pad, vw - pr.x - pr.w)}px`, top: `${pad}px`, width: `${labelW}px`, maxHeight: `${lH}px` });
+      place(label, { left: `${pr.x + (pr.w - labelW) / 2}px`, top: `${pad}px`, width: `${labelW}px`, maxHeight: `${lH}px` });
     }
     if (weatherOpen) {
       place(panel, { left: `${pad}px`, bottom: `${pad + wLift}px`, width: `${belowW}px`, maxHeight: `${wH}px` });
@@ -367,8 +367,9 @@ function layout() {
     const spot = titleSpot(pr), maxW = LB.pill_max_px * scale;
     const st = { left: "auto", right: "auto", top: `${inset}px`, bottom: "auto" };
     if (spot === "above") {
-      // a caption over the print, flush with its right edge
-      Object.assign(tPill.style, st, { top: `${pr.y - gap - pillH}px`, right: `${Math.max(inset, vw - pr.x - pr.w)}px`, maxWidth: `${Math.min(maxW, pr.w)}px` });
+      // a caption over the print, centred on it
+      Object.assign(tPill.style, st, { top: `${pr.y - gap - pillH}px`, maxWidth: `${Math.min(maxW, pr.w)}px` });
+      tPill.style.left = `${pr.x + (pr.w - tPill.offsetWidth) / 2}px`;
     } else if (spot === "right") {
       Object.assign(tPill.style, st, { right: `${inset}px`, maxWidth: `${Math.min(maxW, vw - pr.x - pr.w - inset - gap)}px` });
     } else {
