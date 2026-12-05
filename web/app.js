@@ -297,7 +297,8 @@ function layout() {
   const bottomRow = wPillBottom - inset + ctrlReserve; // the pills' row along the bottom
 
   // "below" (a tall window): the print's label centred above the print, the weather box below it in the bottom left
-  // corner, the print between them. Minimised, their pills take that room instead.
+  // corner, the print between them. Minimised, their pills take that room instead. The label hangs just above the
+  // print, where its pill sits, so it grows upwards out of the pill into the free paper.
   const measure = (el, w) => {
     Object.assign(el.style, { width: `${w}px`, height: "auto", maxHeight: "none" });
     return el.scrollHeight || 300;
@@ -307,7 +308,7 @@ function layout() {
   let lH = labelOpen ? measure(label, labelW) : 0;
   if (wH + lH > cap) { lH = Math.min(lH, Math.max(cap * 0.4, cap - wH)); wH = Math.min(wH, cap - lH); }
   const wLift = weatherOpen && hitsControls(pad, belowW) ? ctrlReserve : 0;
-  const topH = labelOpen ? lH + pad : pillH + gap;
+  const topH = (labelOpen ? lH : pillH) + gap;
   const botH = weatherOpen ? wH + wLift + pad : bottomRow;
   const slotH = Math.max(0, vh - 2 * pad - topH - botH);
 
@@ -316,7 +317,8 @@ function layout() {
   let mode = shapeMatch || !(weatherOpen || labelOpen) || fitMode ? "overlay"
     : side.w * side.h >= below.w * below.h ? "side" : "below";
   if (mode === "side" && side.w < vw * L.min_print_width_side) mode = "below";
-  if (mode === "below" && below.h < vh * L.min_print_height_below) mode = "overlay";
+  // too little height left for the print, unless it keeps the size it has at rest (a wide print on a phone is short anyway)
+  if (mode === "below" && below.h < Math.min(vh * L.min_print_height_below, fit(box.w, box.h).h - 1)) mode = "overlay";
 
   // where the print's pill goes: centred in the room above the print if there is some, else top right if there is
   // room beside the print, else (the print fills the window) top centre. Its box opens at the same place.
@@ -354,9 +356,12 @@ function layout() {
       place(panel, { left: `${colX}px`, bottom: `${pad + ctrlReserve}px`, width: `${sideW}px`, maxHeight: `${colH - used}px` });
     }
   } else {
-    pr = { x: (vw - below.w) / 2, y: pad + topH + (slotH - below.h) / 2, w: below.w, h: below.h };
+    // the print stays where it rests (centred in the window) while the boxes fit around it, and moves only as far
+    // as it must to make room
+    const y = Math.min(Math.max((vh - below.h) / 2, pad + topH), vh - pad - botH - below.h);
+    pr = { x: (vw - below.w) / 2, y, w: below.w, h: below.h };
     if (labelOpen) {
-      place(label, { left: `${pr.x + (pr.w - labelW) / 2}px`, top: `${pad}px`, width: `${labelW}px`, maxHeight: `${lH}px` });
+      place(label, { left: `${pr.x + (pr.w - labelW) / 2}px`, bottom: `${vh - pr.y + gap}px`, width: `${labelW}px`, maxHeight: `${lH}px` });
     }
     if (weatherOpen) {
       place(panel, { left: `${pad}px`, bottom: `${pad + wLift}px`, width: `${belowW}px`, maxHeight: `${wH}px` });
