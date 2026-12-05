@@ -189,11 +189,40 @@ function choosePrint(force = false) {
 }
 
 /** Larger renditions where the museum server allows them (see PLAN.md §7). */
-function imageUrl(print) {
+// Museums whose IIIF image servers give any width: the Rijksmuseum (up to the scan's own width) and Chicago (up to
+// 1686 px, the largest size its server is known to give). Minneapolis offers only 800 px or its full scan (often
+// 7–15 MB), so its prints stay at 800 px.
+const IIIF = [{ host: "iiif.micr.io", max: Infinity }, { host: "artic.edu/iiif", max: 1686 }];
+const iiifOf = (print) => IIIF.find((x) => (print.image_url || "").includes(x.host));
+
+/** The print's image at width `w` (800 px first, for every museum, so it shows quickly). */
+function imageUrl(print, w = 800) {
   const u = print.image_url || "";
-  if (u.includes("iiif.micr.io")) return u.replace("/full/800,/", "/full/1600,/");
-  if (u.includes("artic.edu/iiif")) return u.replace("/full/843,/", "/full/1686,/");
-  return u;
+  return iiifOf(print) ? u.replace(/\/full\/\d+,\//, `/full/${w},/`) : u;
+}
+
+/**
+ * On a big or high-resolution screen, load a sharper copy of the print in the background (as wide as the print
+ * shows, in device pixels) and swap it in once it is decoded. Not on data-saver or slow connections, nor when the
+ * print fell back to its local copy.
+ */
+let sharpenTimer;
+function sharpenPrint() {
+  const img = $("printimg"), p = state.chosen?.print, iiif = p && iiifOf(p);
+  if (!iiif || img.dataset.id !== p.id || !img.classList.contains("loaded") || !img.currentSrc.includes("/full/")) return;
+  const c = navigator.connection;
+  if (c && (c.saveData || /2g|3g/.test(c.effectiveType || ""))) return;
+  const need = $("printbox").offsetWidth / (p.crop?.[2] || 1) * (window.devicePixelRatio || 1);
+  const w = Math.min(Math.ceil(need / 200) * 200, iiif.max, p.pixel_size?.[0] || Infinity);
+  if (w <= (+img.dataset.w || 800) * 1.15) return; // sharp enough already
+  const hi = new Image();
+  hi.src = imageUrl(p, w);
+  hi.decode().then(() => {
+    if (img.dataset.id !== p.id) return; // another print meanwhile
+    img.dataset.w = w;
+    img.src = hi.src;
+    mark(`sharper print image (${w} px)`);
+  }).catch(() => {});
 }
 
 // ---------------------------------------------------------------- palette and theme
@@ -448,6 +477,8 @@ function layout() {
     }
   }
   Object.assign($("printbox").style, { left: `${pr.x}px`, top: `${pr.y}px`, width: `${pr.w}px`, height: `${pr.h}px` });
+  clearTimeout(sharpenTimer); // the print may have grown: a sharper copy once it has settled
+  sharpenTimer = setTimeout(sharpenPrint, L.layout_transition_ms + 50);
   panel.classList.toggle("hidden", !weatherOpen);
   label.classList.toggle("hidden", !labelOpen);
   document.body.dataset.mode = mode;
@@ -596,9 +627,14 @@ function showPrint(r) {
     img.classList.remove("loaded");
     img.dataset.id = p.id;
     img.dataset.fallback = p.local_image || "";
+    img.dataset.w = 800;
     const a = cleanArtist(p.artist);
     img.alt = `${splitTitle(p).title}${a ? ", " + a : ""}`;
-    img.onload = () => { img.classList.add("loaded"); mark("print image loaded"); };
+    img.onload = () => {
+      if (img.classList.contains("loaded")) return; // the sharper copy swapped in
+      img.classList.add("loaded"); mark("print image loaded");
+      sharpenPrint();
+    };
     img.onerror = () => {
       if (img.dataset.fallback) { img.src = img.dataset.fallback; img.dataset.fallback = ""; return; }
       // museum server unreachable and no local copy: show the best match among the prints we host
