@@ -223,3 +223,45 @@ Searched Mia, the Rijksmuseum, AIC, Cleveland and the Met for prints of Nezu and
 - Koizumi Kishio, *Landscape of Nerima in Itabashi Ward* (1935) and *The Pond of Sanpōji Temple in Shakujii* (1933), from *One Hundred Views of Great Tokyo in the Shōwa Era* (Rijksmuseum RP-P-2022-107-302, -270; Public Domain Mark, Koizumi died 1945). Both places were in Itabashi Ward then and have been in Nerima Ward since 1947; the place tags give today's location. Era `modern`, like Koizumi's two Fuji prints already in.
 
 In the tuner (Ueno as location) each ranks at or near the top for its own conditions: *Nezu* 2nd for a snowy night in the city, Eisen 3rd for a clear dawn in a town, the Nerima daikon harvest 1st for a clear late autumn afternoon in the country, Sanpōji 1st for a summer day by a park lake → **357 prints**.
+
+## Round 8: autumn, winter, rarer weather and places
+
+Asked for about 50 more prints, favouring artistic merit, under-represented weather and places, and autumn and winter. Round 7 left autumn and winter at about 70 prints each, with few autumn rain or mist scenes, few night rain scenes, little wind, and few places north of Kantō or west of Kansai.
+
+Collected 668 unseen public-domain Minneapolis landscapes and 122 kachō-e, then filtered them by title words (snow, maple, rain, moon, province names and so on) and by artist. Downloaded 80 strong candidates, looked at them on contact sheets, and kept 54 (`harvest_round8.py` → `sample_r8.json`, `tags_r8_batch0.json`, `merge_round8.py` → `tags_v8.json`; export with `v8`). The Rijksmuseum search by season and weather words ran too but was not needed.
+
+- **Winter (20):** Hiroshige's *Clear Sky after a Snowfall at Nihonbashi*, *Bikuni Bridge in the Snow*, *Fukagawa Lumberyards* and the cranes at Minowa (Edo hyakkei winter section); *Snowy Morning on the Sumida* and *Mount Haruna in Snow* (Sixty-odd Provinces); *Twilight Snow at Uchikawa*, *Gion Shrine in Snow*, *Evening Snow at Hira*, *Clear Weather after Snow at Masaki*, *Zōjōji in Snow*. Also Hokusai's snowy pontoon bridge at Sano, Eisen's blue-printed Sumida snow, Sadanobu's Hirota Shrine, Shōtei's Sakurada, Shinsui's Katada in falling snow, Oda Kazuma's Matsue bridge, and Yoshida's Kashiwabara and Taguchi.
+- **Autumn (11):** Hokusai's Ryūkyū *Clear Autumn Weather*; Yoshida's Hakkōda marsh and *Autumn* (rice harvest under Fuji); Hasui's Lake Chūzenji maple and Kawanishi; Hiroshige's Ōtsuki plain grasses, Inume Pass, the Nihon Embankment geese and moon, and both Sarashina "moon in every paddy" designs; and Hiroshige II's moon-awaiting night at Kudanzaka.
+- **Weather (15):** rain at Suhara (Kisokaidō), Seta and Yabakei (Goyō, autumn rain), Futatsudō at Nikkō, Hasui's early summer rain on the Arakawa, Hiroshige II's night rain at Makura-bashi, and Yoshida's *Night in Kyoto*. Also wind on the Hira shore (Shinsui); Karuizawa's night bonfire; moons at Nagakubo, Ishiyama, Lake Kamo on Sado and Kōbe; and Kiyochika's hazy moonlit train at Takanawa and his moonlit sea.
+- **Places (8):** Matsushima, Noda Jewel River (Tagajō), Niigata, Tōjinbō, Noto, Shimonoseki, Sakurajima and Tomonoura.
+
+Tagging notes:
+- Yoshida's Harinoki snow valley is a summer snowfield: `snow_ground` 1.0 but the season is summer (`lingering_snow`).
+- Cranes (Minowa) and plovers (Noda) are winter cues with no marker in draft 3. The season vector carries them.
+- A hazy moon (Kiyochika) is taken as a weak spring convention.
+- Tōjinbō was photographed on a table, so its crop was set by hand; the other crops were detected automatically and checked by eye.
+- Perceptual hashes found no near-duplicates against the existing prints.
+
+Coverage after the round (share ≥ 0.3, 411 prints):
+
+| | Before | After |
+|---|---|---|
+| Autumn | 70 | 90 |
+| Winter | 71 | 92 |
+| Snowfall | 33 | 43 |
+| Snow on the ground | 42 | 61 |
+| Night | 61 | 73 |
+| Autumn maples | 8 | 14 |
+| Autumn rain | 3 | 5 |
+| Night rain | 5 | 7 |
+| Moon | 29 | 38 |
+
+Ranking checks:
+- Clear January morning with snow lying (Tokyo): three new prints in the top eight.
+- Autumn rain in Tokyo: Seta and Yabakei 3rd and 7th.
+- Clear October day in Aomori: Hokusai's Ryūkyū autumn ranks 1st, with Hakkōda and *Autumn* 7th and 8th.
+- Clear April day in Kagoshima: Sakurajima 4th.
+- Snowy January day in Tokyo: still led by the older snow prints.
+- Tokyo drizzle in December: Hasui's *Early Summer Rain* ranks 1st. Drizzle prints are rare, so the weather match outweighs the season.
+
+→ **411 prints**.
