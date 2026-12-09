@@ -190,15 +190,15 @@ function choosePrint(force = false) {
 
 /** Larger renditions where the museum server allows them (see PLAN.md §7). */
 // Museums whose IIIF image servers give any width: the Rijksmuseum (up to the scan's own width) and Chicago (up to
-// 1686 px, the largest size its server is known to give). Minneapolis offers only 800 px or its full scan (often
-// 7–15 MB), so its prints stay at 800 px.
-const IIIF = [{ host: "iiif.micr.io", max: Infinity }, { host: "artic.edu/iiif", max: 1686 }];
+// 1686 px, the largest size its server is known to give; first 843 px, the size it recommends and keeps cached).
+// Minneapolis offers only 800 px or its full scan (often 7–15 MB), so its prints stay at 800 px.
+const IIIF = [{ host: "iiif.micr.io", first: 800, max: Infinity }, { host: "artic.edu/iiif", first: 843, max: 1686 }];
 const iiifOf = (print) => IIIF.find((x) => (print.image_url || "").includes(x.host));
 
-/** The print's image at width `w` (800 px first, for every museum, so it shows quickly). */
-function imageUrl(print, w = 800) {
-  const u = print.image_url || "";
-  return iiifOf(print) ? u.replace(/\/full\/\d+,\//, `/full/${w},/`) : u;
+/** The print's image at width `w`; without one, the small first image (about 800 px), so it shows quickly. */
+function imageUrl(print, w) {
+  const u = print.image_url || "", iiif = iiifOf(print);
+  return iiif ? u.replace(/\/full\/\d+,\//, `/full/${w || iiif.first},/`) : u;
 }
 
 /**
@@ -627,7 +627,7 @@ function showPrint(r) {
     img.classList.remove("loaded");
     img.dataset.id = p.id;
     img.dataset.fallback = p.local_image || "";
-    img.dataset.w = 800;
+    img.dataset.w = iiifOf(p)?.first || 800;
     const a = cleanArtist(p.artist);
     img.alt = `${splitTitle(p).title}${a ? ", " + a : ""}`;
     img.onload = () => {
