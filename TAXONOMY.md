@@ -205,7 +205,7 @@ Dates are approximate for the Kantō region today. Use only these IDs; if someth
 
 A place can be several things at once (a coastal town in the mountains). So environment has **three groups**, each a soft vector with its own closeness table, plus **feature flags**.
 
-**Paused:** settlement, water and the feature flags come from OpenStreetMap (Overpass) and are switched off for now (`osm_features` in `config/environment.json`); only terrain is looked up. Prints keep their tags, so they can be switched back on.
+**Paused:** settlement, rivers, lakes and the feature flags come from OpenStreetMap (Overpass) and are switched off for now (`osm_features` in `config/environment.json`). Terrain and the sea come from elevation data instead: the sea reads as exactly 0 m, so 0 m points within 2 km give water `{sea: 1}`, only at 5 km `{sea: 0.5, none: 0.5}`, otherwise water stays unknown (`null`). Prints keep all their tags, so the rest can be switched back on.
 
 **Privacy:** the app looks these up for the device position rounded to 2 decimals (a ~1 km square), never the precise point, so the distances below are measured from the centre of that square and describe the neighbourhood rather than the exact spot.
 
@@ -348,7 +348,7 @@ Example `weights.json`:
   "moon": 0.2,
   "season": 0.5,
   "off_season": 0.15,
-  "environment": 0.5,
+  "environment": 0.35,
   "environment_flags": 0.15,
   "proximity": 0.2,
   "region": 0.3,

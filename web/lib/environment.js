@@ -6,7 +6,7 @@ import { storage } from "./storage.js";
 
 const OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"];
 const ELEVATION = "https://api.open-meteo.com/v1/elevation";
-const CACHE_KEY = "ukiyoe-env-cache-v3"; // v3: wider radii for the ~1 km grid
+const CACHE_KEY = "ukiyoe-env-cache-v4"; // v4: sea from elevation (v3: wider radii for the ~1 km grid)
 
 /** Round a coordinate to 2 decimals (~1.1 km north–south): the finest position that leaves this device. */
 export const coarse = (x) => Math.round(x * 100) / 100;
@@ -61,13 +61,19 @@ async function fetchCounts(lat, lon) {
   throw lastError;
 }
 
+// Elevation points: the centre, a ring at 2 km (relief) and a ring at 5 km (sea only). The elevation data gives the
+// sea exactly 0 m (lakes keep their surface height, polders go below 0), so points at 0 m mean the coast is near.
+const RINGS_KM = [2, 5];
+
 async function fetchRelief(lat, lon) {
   lat = coarse(lat); lon = coarse(lon);
   const pts = [[0, 0]];
-  const dLat = 2 / 111, dLon = 2 / (111 * Math.cos((lat * Math.PI) / 180));
-  for (let k = 0; k < 8; k++) {
-    const a = (k * Math.PI) / 4;
-    pts.push([Math.sin(a) * dLat, Math.cos(a) * dLon]);
+  for (const km of RINGS_KM) {
+    const dLat = km / 111, dLon = km / (111 * Math.cos((lat * Math.PI) / 180));
+    for (let k = 0; k < 8; k++) {
+      const a = (k * Math.PI) / 4;
+      pts.push([Math.sin(a) * dLat, Math.cos(a) * dLon]);
+    }
   }
   const q = new URLSearchParams({
     latitude: pts.map(([y]) => (lat + y).toFixed(4)).join(","),
@@ -79,7 +85,22 @@ async function fetchRelief(lat, lon) {
   try { res = await fetch(`${ELEVATION}?${q}`, { signal: c.signal }); } finally { clearTimeout(timer); }
   if (!res.ok) throw new Error(`Elevation ${res.status}`);
   const elev = (await res.json()).elevation;
-  return { elevation: elev[0], relief: Math.max(...elev) - Math.min(...elev) };
+  const near = elev.slice(0, 9), far = elev.slice(9);
+  return {
+    elevation: elev[0],
+    relief: Math.max(...near) - Math.min(...near),
+    sea_2km: near.filter((e) => e === 0).length,
+    sea_5km: far.filter((e) => e === 0).length,
+  };
+}
+
+/** Sea from elevation alone: within 2 km → sea; only at 5 km → half sea, half dry land; else unknown (null), since
+ *  rivers and lakes can't be seen this way. */
+export function seaFromRelief(relief) {
+  if (!relief || relief.sea_2km == null) return null;
+  if (relief.sea_2km > 0) return { sea: 1 };
+  if (relief.sea_5km > 0) return { sea: 0.5, none: 0.5 };
+  return null;
 }
 
 const clamp01 = (x) => Math.min(1, Math.max(0, x));
@@ -128,7 +149,7 @@ export function classify(counts, terrain) {
 
 // `osm`: whether to ask OpenStreetMap (Overpass) for settlement, water and local features. Off by default
 // (config/environment.json "osm_features"): the public servers are often slow, and matching on them can show near
-// nothing but sea views at the coast. With it off, only terrain is looked up (Open-Meteo elevation).
+// nothing but sea views at the coast. With it off, terrain and the sea are looked up from Open-Meteo elevation.
 // Cached entries remember which kind they are, so switching it back on looks places up again.
 const matches = (hit, osm) => hit && (hit.osm ?? true) === osm;
 
@@ -162,7 +183,7 @@ export async function getEnvironment(lat, lon, { osm = false } = {}) {
     try { relief = await fetchRelief(lat, lon); } catch (e) {
       return { settlement: null, water: null, terrain: null, flags: [], osm: false, error: String(e?.message || e) };
     }
-    const env = { settlement: null, water: null, terrain: classify({}, relief).terrain, flags: [], osm: false, raw: relief };
+    const env = { settlement: null, water: seaFromRelief(relief), terrain: classify({}, relief).terrain, flags: [], osm: false, raw: relief };
     cache[key] = env;
     storage.setJSON(CACHE_KEY, cache);
     return env;

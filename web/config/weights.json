@@ -6,7 +6,7 @@
   "moon": 0.2,
   "season": 0.5,
   "off_season": 0.15,
-  "environment": 0.5,
+  "environment": 0.35,
   "environment_flags": 0.15,
   "proximity": 0.2,
   "region": 0.3,

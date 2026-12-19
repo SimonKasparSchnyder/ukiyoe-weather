@@ -335,3 +335,23 @@ Ranking checks (Tokyo, top 8 over 7 weather types × 4 times of day, 3 dates per
 - Cloudy January day: Koizumi's weather station and Eitai Bridge rank 1st and 2nd. Rain at night: Koizumi's Yanagibashi ranks 2nd.
 
 → **516 prints**.
+
+## Coast from elevation (after round 9)
+
+The OpenStreetMap lookup stays paused. A retest gave the same result as before: of five Overpass queries, three timed out after 40 s and two were refused (502). Since the pause, only terrain has been matched.
+
+The elevation request now also tells whether the sea is near. The elevation data gives the sea exactly 0 m: Tokyo, Sagami and Osaka bays all read 0, Lake Biwa 84 m, and a Dutch polder −2 m. The request adds a second ring of 8 points at 5 km to the centre and the 2 km ring, so it is still a single call. Points at 0 m within 2 km give water `{sea: 1}`; points only at 5 km give `{sea: 0.5, none: 0.5}`. Otherwise water stays unknown, since rivers and lakes can't be seen this way. Results:
+- Coastal: Kamakura, Kiba, Hakodate and Lisbon (the Tagus estuary counts as sea).
+- Half sea: Nihonbashi (the bay is about 4 km away).
+- Unknown: Shinjuku, Kyoto, Matsumoto and Zurich.
+
+Simulated shows (7 weather types × 4 times of day × 12 months; share of sea prints among the candidates the rotation cycles through, and the mean weather match):
+
+| | Coast (Kamakura, Kiba, Hakodate, Lisbon) | Inland (Shinjuku, Kyoto) | Weather match, coast |
+|---|---|---|---|
+| Terrain only (before) | 9–12% | 9–10% | 0.867–0.882 |
+| Sea, environment weight 0.5 | 22–27% | 9–10% | 0.869–0.877 |
+| Sea, environment weight 0.35 | 17–22% | 9% | 0.876–0.880 |
+| Sea, 0.35, at most 4 sea prints in 8 | 16–20% | 9% | 0.876–0.880 |
+
+The environment weight went down from 0.5 to 0.35. Near the sea, about one show in five is now a sea view, against one in ten inland. The weather match rose a little everywhere. A cap on sea prints made almost no difference at 0.35, so there is none. The cache key moved to v4, so places already looked up are looked up again with the sea check.

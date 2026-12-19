@@ -671,7 +671,7 @@ function renderWhy(r) {
     <ul>${parts.map(([k, p]) => `<li>${LABELS[k] || k}: ${Math.round(p.s * 100)}% match</li>`).join("")}</ul>
     <p class="evidence">${esc(t.evidence || "")}</p>
     <div class="conds">Now: ${esc(vecText(c.weather))} · ${esc(vecText(c.time_of_day))}${c.moon ? " · moon up" : ""}
-      ${c.environment.settlement ? " · " + esc(vecText(c.environment.settlement)) + ", " + esc(vecText(c.environment.water)) : ""}
+      ${["settlement", "water", "terrain"].filter((g) => c.environment[g]).map((g) => " · " + esc(vecText(c.environment[g]))).join("")}
       <br>Print: ${esc(vecText(t.weather))} · ${esc(vecText(t.time_of_day))} · ${esc(vecText(t.season))}
       <br>Rank ${rank} of ${state.ranked.length}, score ${r.total.toFixed(2)}${DEBUG ? `<br>timing: ${state.timings.map(([l, ms]) => `${l} ${ms} ms`).join(" · ")}` : ""}${DEBUG ? `<br>sun ${c._sun.toFixed(1)}°, moon ${c._moon.altitude.toFixed(0)}° (${Math.round(c._moon.fraction * 100)}%), clouds ${c._cloud}%` : ""}</div>`;
 }
