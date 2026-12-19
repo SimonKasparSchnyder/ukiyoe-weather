@@ -1,5 +1,5 @@
 {
- "_about": "Hand corrections to museum titles, series and artist names, applied by export_index.py. Each entry replaces the museum's field. Typography and print numbers are cleaned by the app (splitTitle in web/app.js), so only what a rule can't do is here: translations of Dutch and romaji titles, typos, missing macrons, series the museum didn't give.",
+ "_about": "Hand corrections to museum titles, series, artist names and dates, applied by export_index.py. Each entry replaces the museum's field. Typography and print numbers are cleaned by the app (splitTitle in web/app.js), so only what a rule can't do is here: translations of Dutch and romaji titles, typos, missing macrons, series the museum didn't give.",
 
  "mia-63230": {"title": "Goyu: Women Stopping Travelers"},
  "mia-60815": {"title": "Fukuroi: Outdoor Tea Stall"},
@@ -58,5 +58,31 @@
  "rijks-RP-P-1968-276": {"title": "Mount Fuji from Narusawa"},
  "rijks-RP-P-1956-644": {"title": "Eagle on a Pine Branch in the Rain", "artist": "Isoda Koryūsai"},
  "rijks-5": {"title": "Evening Glow at Seta"},
- "rijks-RP-P-2022-107-270": {"title": "The Pond of Sanpōji Temple in Shakujii, Itabashi Ward, no. 40"}
+ "rijks-RP-P-2022-107-270": {"title": "The Pond of Sanpōji Temple in Shakujii, Itabashi Ward, no. 40"},
+
+ "rijks-RP-P-1988-279": {"title": "Taro Inari Shrine in the Rice Fields at Asakusa"},
+ "rijks-RP-P-1988-280": {"title": "Snow Scene at Hikifune in Koume"},
+ "rijks-RP-P-1988-282": {"title": "The Komoro River below Tennōji"},
+ "rijks-RP-P-1988-283": {"title": "Snow at Ochanomizu"},
+ "rijks-RP-P-1988-284": {"title": "View of Fuji from the Hakone Mountains"},
+ "rijks-RP-P-1988-286": {"title": "Hakone Shrine in Snow"},
+ "rijks-RP-P-1983-102": {"title": "The Moon at Shinagawa"},
+ "rijks-RP-P-1968-273": {"title": "Twilight Snow at Matsuchiyama"},
+ "rijks-RP-P-1989-217": {"title": "Heart of the Valley at Tsukigase"},
+ "rijks-RP-P-1989-308": {"title": "Saruhashi Bridge"},
+ "rijks-RP-P-1980-13": {"title": "In the Snow on Yanagibashi"},
+ "rijks-RP-P-1999-403": {"title": "Two Ducks on a Snowy Reed Bank"},
+ "rijks-RP-P-1999-407": {"title": "Crow on a Snowy Branch"},
+ "rijks-RP-P-1999-428": {"title": "Pair of Pheasants in Snow"},
+ "rijks-RP-P-1999-433": {"title": "Sparrows and Snowy Plum Tree"},
+ "rijks-RP-P-1999-458": {"title": "Geese in the Rain"},
+ "rijks-RP-P-1999-548": {"title": "Egret in the Rain"},
+ "rijks-RP-P-1999-562": {"title": "Egret in a Storm"},
+ "rijks-RP-P-2005-477": {"title": "Two Women in the Rain"},
+ "rijks-RP-P-2001-734": {"title": "Night Heron in Snow"},
+ "rijks-RP-P-2022-107-305": {"title": "Tokyo City Hall, no. 76"},
+ "rijks-RP-P-2022-107-274": {"title": "Nihon Bridge on 29 December, the Crown Prince's Naming Day, no. 44"},
+ "mia-91664": {"artist": "Unknown artist"},
+ "mia-61739": {"date": "February 1859"},
+ "mia-61336": {"date": "February 1856"}
 }

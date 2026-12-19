@@ -1,0 +1,2849 @@
+[
+ {
+  "id": "rijks-RP-P-2022-107-823",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "modern",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.6,
+   "cloudy": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "dusk": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": {
+   "settlement": {
+    "wild": 1.0
+   },
+   "water": {
+    "lake": 1.0
+   },
+   "terrain": {
+    "mountain": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Fuji Five Lakes (frozen lake)",
+   "lat": 35.45,
+   "lon": 138.85,
+   "precision_km": 10
+  },
+  "fuji": true,
+  "crop": [
+   0.004,
+   0.012,
+   0.982,
+   0.984
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#a8a19d",
+   "#59788c",
+   "#cdb89e"
+  ],
+  "confidence": {
+   "weather": 0.6,
+   "time_of_day": 0.8,
+   "season": 0.95,
+   "environment": 0.8
+  },
+  "evidence": "Ice-fishers squatting at holes on a white frozen lake below a grey-violet Fuji; deep blue sky with a yellow streak of dusk.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2022-107-818",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "modern",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.6,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "autumn": 0.6,
+   "winter": 0.4
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "rice_harvest"
+  ],
+  "environment": {
+   "settlement": {
+    "rural": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "hilly": 0.6,
+    "mountain": 0.4
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": true,
+  "crop": [
+   0.009,
+   0.01,
+   0.978,
+   0.969
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#7b8d79",
+   "#e5cda4",
+   "#78b1a5"
+  ],
+  "confidence": {
+   "weather": 0.8,
+   "time_of_day": 0.6,
+   "season": 0.6,
+   "environment": 0.8
+  },
+  "evidence": "Title 'wind'; snow blown off Fuji's summit in a white plume against a turquoise sky, bare trees, rice-straw stooks by the farmhouses.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2022-107-832",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "modern",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.6,
+   "cloudy": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 0.5,
+   "autumn": 0.5
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "rural": 1.0
+   },
+   "water": {
+    "lake": 1.0
+   },
+   "terrain": {
+    "mountain": 0.6,
+    "flat": 0.4
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Lake Kawaguchi",
+   "lat": 35.51,
+   "lon": 138.75,
+   "precision_km": 3
+  },
+  "fuji": true,
+  "crop": [
+   0.004,
+   0.004,
+   0.992,
+   0.992
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#d5c49c",
+   "#b4b29b",
+   "#e0ca9f"
+  ],
+  "confidence": {
+   "weather": 0.7,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.85
+  },
+  "evidence": "Snow-capped Fuji over the lake under streaks of thin cloud; low sun casting long shadows from stone posts; dry reeds.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2022-107-837",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "modern",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "cloudy": 0.5,
+   "clear": 0.5
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "autumn": 0.6,
+   "winter": 0.4
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "wild": 1.0
+   },
+   "water": {
+    "lake": 0.5,
+    "river": 0.5
+   },
+   "terrain": {
+    "mountain": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": true,
+  "crop": [
+   0.004,
+   0.004,
+   0.992,
+   0.992
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#736b60",
+   "#dcd2ba",
+   "#b9b5a7"
+  ],
+  "confidence": {
+   "weather": 0.6,
+   "time_of_day": 0.5,
+   "season": 0.5,
+   "environment": 0.75
+  },
+  "evidence": "Puffy white clouds drifting across snowy Fuji, golden dry grass and dark reed banks mirrored in still water.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2022-107-834",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "modern",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dawn": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "summer": 0.6,
+   "autumn": 0.4
+  },
+  "season_null_reason": null,
+  "season_source": "convention",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "wild": 1.0
+   },
+   "water": {
+    "lake": 1.0
+   },
+   "terrain": {
+    "mountain": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": true,
+  "crop": [
+   0.004,
+   0.004,
+   0.992,
+   0.992
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#a28a87",
+   "#e2d8bf",
+   "#cad0bf"
+  ],
+  "confidence": {
+   "weather": 0.8,
+   "time_of_day": 0.8,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Snowless Fuji lit red by the rising sun, pink streaks of cloud, the cone reflected in a still lake with one small boat. Red Fuji is a late-summer dawn sight.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2022-107-820",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "modern",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.6,
+   "cloudy": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "autumn": 0.6,
+   "winter": 0.4
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "autumn_grasses"
+  ],
+  "environment": {
+   "settlement": {
+    "rural": 1.0
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "flat": 0.6,
+    "hilly": 0.4
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Abe River, Shizuoka",
+   "lat": 34.98,
+   "lon": 138.38,
+   "precision_km": 5
+  },
+  "fuji": true,
+  "crop": [
+   0.004,
+   0.018,
+   0.992,
+   0.978
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#b79f78",
+   "#dcc9ac",
+   "#d2b996"
+  ],
+  "confidence": {
+   "weather": 0.6,
+   "time_of_day": 0.6,
+   "season": 0.7,
+   "environment": 0.8
+  },
+  "evidence": "Golden pampas grass and a bare tree on the bank, the wide river and a small white Fuji under a pale cloudy sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2022-107-839",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "modern",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.6,
+   "cloudy": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "summer": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "town": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "hilly": 0.6,
+    "mountain": 0.4
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Fujiyoshida",
+   "lat": 35.487,
+   "lon": 138.807,
+   "precision_km": 2
+  },
+  "fuji": true,
+  "crop": [
+   0.004,
+   0.004,
+   0.992,
+   0.992
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#8a8b76",
+   "#afbdaa",
+   "#dfcaa8"
+  ],
+  "confidence": {
+   "weather": 0.7,
+   "time_of_day": 0.6,
+   "season": 0.6,
+   "environment": 0.85
+  },
+  "evidence": "Main street with telegraph poles and flags, summer cumulus, a snowless blue Fuji behind; pilgrims and an ox cart.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2022-107-825",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "modern",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.6,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": {
+   "settlement": {
+    "wild": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "mountain": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Slopes of Mount Fuji",
+   "lat": 35.36,
+   "lon": 138.73,
+   "precision_km": 8
+  },
+  "fuji": true,
+  "crop": [
+   0.004,
+   0.004,
+   0.992,
+   0.992
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#d7cebc",
+   "#8fa6a7",
+   "#e3d2b9"
+  ],
+  "confidence": {
+   "weather": 0.8,
+   "time_of_day": 0.6,
+   "season": 0.95,
+   "environment": 0.85
+  },
+  "evidence": "Skiers on deep snow, spindrift blowing off the ridges into a deep blue sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2022-107-835",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "modern",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "autumn": 0.7,
+   "winter": 0.3
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "wild": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "mountain": 0.6,
+    "hilly": 0.4
+   },
+   "flags": [
+    "forest"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": true,
+  "crop": [
+   0.004,
+   0.004,
+   0.992,
+   0.992
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#439e9f",
+   "#eedcc1",
+   "#d0d3bf"
+  ],
+  "confidence": {
+   "weather": 0.8,
+   "time_of_day": 0.6,
+   "season": 0.7,
+   "environment": 0.8
+  },
+  "evidence": "Title 'early fresh snow'; brilliant white Fuji against a turquoise sky above yellow autumn trees and dark conifers.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2022-107-819",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "modern",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 0.5,
+   "autumn": 0.5
+  },
+  "season_null_reason": null,
+  "season_source": "convention",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "rural": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "hilly": 1.0
+   },
+   "flags": [
+    "temple_shrine"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Ryūge-ji, Shimizu",
+   "lat": 35.008,
+   "lon": 138.49,
+   "precision_km": 1
+  },
+  "fuji": true,
+  "crop": [
+   0.004,
+   0.019,
+   0.99,
+   0.971
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#8c8466",
+   "#ddcba6",
+   "#c6ba85"
+  ],
+  "confidence": {
+   "weather": 0.7,
+   "time_of_day": 0.6,
+   "season": 0.3,
+   "environment": 0.8
+  },
+  "evidence": "Thatched temple hall and pines, shrubs heavy with red fruit, a small white Fuji far off; clear pale sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2022-107-817",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "modern",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.6,
+   "cloudy": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.3,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "autumn": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "rural": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "hilly": 0.6,
+    "mountain": 0.4
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": true,
+  "crop": [
+   0.004,
+   0.004,
+   0.992,
+   0.992
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#baad87",
+   "#b3d1c7",
+   "#f1ddc1"
+  ],
+  "confidence": {
+   "weather": 0.6,
+   "time_of_day": 0.6,
+   "season": 0.9,
+   "environment": 0.75
+  },
+  "evidence": "Title 'autumn'; bare branches and orange persimmon leaves before a snowy Fuji, pink streaks of cloud in a blue sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2022-107-828",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "modern",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 0.6,
+   "spring": 0.4
+  },
+  "season_null_reason": null,
+  "season_source": "convention",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "rural": 1.0
+   },
+   "water": {
+    "sea": 1.0
+   },
+   "terrain": {
+    "hilly": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Kunōzan coast, Shizuoka",
+   "lat": 34.965,
+   "lon": 138.47,
+   "precision_km": 2
+  },
+  "fuji": true,
+  "crop": [
+   0.004,
+   0.004,
+   0.992,
+   0.992
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#848462",
+   "#c5ba88",
+   "#ddc08e"
+  ],
+  "confidence": {
+   "weather": 0.7,
+   "time_of_day": 0.6,
+   "season": 0.5,
+   "environment": 0.85
+  },
+  "evidence": "A woman picking strawberries from sloping stone walls above a calm green sea; Fuji faint in the haze. Ishigaki strawberries ripen from winter into spring.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2022-107-829",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "modern",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": {
+   "settlement": {
+    "town": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "mountain": 0.5,
+    "hilly": 0.5
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Enzan, Kōshū",
+   "lat": 35.7,
+   "lon": 138.73,
+   "precision_km": 3
+  },
+  "fuji": true,
+  "crop": [
+   0.026,
+   0.033,
+   0.951,
+   0.933
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#8b9584",
+   "#c7cbbf",
+   "#e0d8c4"
+  ],
+  "confidence": {
+   "weather": 0.7,
+   "time_of_day": 0.6,
+   "season": 0.95,
+   "environment": 0.8
+  },
+  "evidence": "Snow in the lanes between roofs, bare willows, blue mountain ranges and a small white Fuji; clear pale sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2022-107-826",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "modern",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dawn": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "summer": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "convention",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "wild": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "mountain": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Eighth station, Mount Fuji",
+   "lat": 35.37,
+   "lon": 138.73,
+   "precision_km": 2
+  },
+  "fuji": true,
+  "crop": [
+   0.035,
+   0.041,
+   0.937,
+   0.917
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#ccc4ac",
+   "#9e8a7b",
+   "#ddceb2"
+  ],
+  "confidence": {
+   "weather": 0.7,
+   "time_of_day": 0.9,
+   "season": 0.7,
+   "environment": 0.9
+  },
+  "evidence": "Climbers at a hut watch Fuji's triangular shadow cast across a sea of clouds; orange and pink dawn band. Climbing season.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2022-107-838",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "modern",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "autumn": 0.5,
+   "winter": 0.5
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "rural": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 0.6,
+    "mountain": 0.4
+   },
+   "flags": [
+    "temple_shrine"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Taiseki-ji, Fujinomiya",
+   "lat": 35.3,
+   "lon": 138.59,
+   "precision_km": 1
+  },
+  "fuji": true,
+  "crop": [
+   0.029,
+   0.042,
+   0.929,
+   0.915
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#aa7660",
+   "#b7baaa",
+   "#dac7ac"
+  ],
+  "confidence": {
+   "weather": 0.7,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Red temple pillars frame brown fields and a snow-capped Fuji above a bank of white cloud.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2022-107-305",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "modern",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.5,
+   "cloudy": 0.5
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "day": 0.6,
+   "dusk": 0.4
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": {
+   "settlement": {
+    "city": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Tokyo City Hall, Marunouchi",
+   "lat": 35.678,
+   "lon": 139.764,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.035,
+   0.03,
+   0.961,
+   0.938
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#a48f6f",
+   "#e0c491",
+   "#eed47b"
+  ],
+  "confidence": {
+   "weather": 0.5,
+   "time_of_day": 0.5,
+   "season": 0.9,
+   "environment": 0.9
+  },
+  "evidence": "Snow on the steps, roofs and bare trees before the domed city hall under a flat yellow sky; people in coats.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2022-107-287",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "modern",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "autumn": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "autumn_maples"
+  ],
+  "environment": {
+   "settlement": {
+    "city": 1.0
+   },
+   "water": {
+    "lake": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": [
+    "castle"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Hanzō Gate moat, Imperial Palace",
+   "lat": 35.6855,
+   "lon": 139.7445,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.035,
+   0.028,
+   0.926,
+   0.943
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#73816c",
+   "#95a072",
+   "#d7ba89"
+  ],
+  "confidence": {
+   "weather": 0.7,
+   "time_of_day": 0.6,
+   "season": 0.95,
+   "environment": 0.85
+  },
+  "evidence": "Blazing orange trees on the green embankment of the palace moat; deep blue sky with small clouds.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2022-107-303",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "modern",
+  "edition": "original",
+  "fragment": "none",
+  "weather": null,
+  "weather_null_reason": "no_cue",
+  "wind": null,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "city": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": [
+    "temple_shrine"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Tomioka Hachiman Shrine, Fukagawa",
+   "lat": 35.6717,
+   "lon": 139.7995,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.019,
+   0.029,
+   0.963,
+   0.942
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#915a58",
+   "#dfbf8c",
+   "#a69a7b"
+  ],
+  "confidence": {
+   "weather": null,
+   "time_of_day": 0.4,
+   "season": 0.8,
+   "environment": 0.85
+  },
+  "evidence": "December stalls hung with decorated hagoita battledores sold for New Year; shoppers in winter coats. No sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2022-107-306",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "modern",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "drizzle": 0.6,
+   "rain": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "spring": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "willow_green"
+  ],
+  "environment": {
+   "settlement": {
+    "city": 1.0
+   },
+   "water": {
+    "lake": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": [
+    "castle",
+    "bridge"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Hirakawa Gate, Imperial Palace",
+   "lat": 35.6895,
+   "lon": 139.7575,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.018,
+   0.033,
+   0.958,
+   0.942
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#d1c0a7",
+   "#aea799",
+   "#dec9ad"
+  ],
+  "confidence": {
+   "weather": 0.8,
+   "time_of_day": 0.5,
+   "season": 0.8,
+   "environment": 0.85
+  },
+  "evidence": "Grey misty rain blurring the gate, bridge and fresh willows reflected in the moat.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2022-107-298",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "modern",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "snowfall": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": {
+   "settlement": {
+    "town": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "hilly": 1.0
+   },
+   "flags": [
+    "temple_shrine"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Meguro Fudō (Ryūsen-ji)",
+   "lat": 35.6266,
+   "lon": 139.7067,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.022,
+   0.036,
+   0.951,
+   0.931
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#89756b",
+   "#cbb58f",
+   "#decaac"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.5,
+   "season": 0.95,
+   "environment": 0.85
+  },
+  "evidence": "Snow falling past the great lantern and red railings, snow on the trees; visitors with umbrellas climbing to the hall.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2022-107-294",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "modern",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "snowfall": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": {
+   "settlement": {
+    "city": 1.0
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Lumber yards, Kiba, Fukagawa",
+   "lat": 35.672,
+   "lon": 139.806,
+   "precision_km": 2
+  },
+  "fuji": false,
+  "crop": [
+   0.015,
+   0.028,
+   0.966,
+   0.952
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#c8b9a2",
+   "#989387",
+   "#dac5a7"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.5,
+   "season": 0.95,
+   "environment": 0.85
+  },
+  "evidence": "Fine snow falling on warehouses, boats and floating logs along a grey canal.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2022-107-315",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "modern",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.6,
+   "cloudy": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 0.7,
+   "spring": 0.3
+  },
+  "season_null_reason": null,
+  "season_source": "convention",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "town": 1.0
+   },
+   "water": {
+    "sea": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": [
+    "bridge"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Ōmori, Tokyo Bay",
+   "lat": 35.585,
+   "lon": 139.735,
+   "precision_km": 2
+  },
+  "fuji": false,
+  "crop": [
+   0.033,
+   0.049,
+   0.933,
+   0.913
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#7e7665",
+   "#a89c7c",
+   "#dcc8aa"
+  ],
+  "confidence": {
+   "weather": 0.4,
+   "time_of_day": 0.5,
+   "season": 0.6,
+   "environment": 0.8
+  },
+  "evidence": "Racks of nori sheets drying in the sun by a wooden bridge; seaweed is harvested and dried in winter.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2022-107-249",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "modern",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "night": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "autumn": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "city": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": [
+    "temple_shrine"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Yasukuni Shrine",
+   "lat": 35.694,
+   "lon": 139.7435,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.032,
+   0.023,
+   0.937,
+   0.96
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#48545a",
+   "#888f8b",
+   "#d1c3a3"
+  ],
+  "confidence": {
+   "weather": 0.5,
+   "time_of_day": 0.9,
+   "season": 0.8,
+   "environment": 0.85
+  },
+  "evidence": "A dark night under the great torii; fireworks above a crowd of festival-goers and stalls.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2022-107-252",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "modern",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.6,
+   "cloudy": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dusk": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 0.5,
+   "autumn": 0.5
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "city": 1.0
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": [
+    "bridge"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Edobashi, Nihonbashi",
+   "lat": 35.6845,
+   "lon": 139.775,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.018,
+   0.033,
+   0.951,
+   0.935
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#877669",
+   "#e3c38f",
+   "#b3ac8d"
+  ],
+  "confidence": {
+   "weather": 0.6,
+   "time_of_day": 0.9,
+   "season": 0.3,
+   "environment": 0.9
+  },
+  "evidence": "Warm yellow evening sky with pink cloud streaks behind office blocks and the arched bridge; dry brown reeds.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2022-107-259",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "modern",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "rain": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dusk": 0.6,
+   "night": 0.4
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "city": 1.0
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": [
+    "bridge"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Yanagibashi",
+   "lat": 35.6955,
+   "lon": 139.785,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.024,
+   0.038,
+   0.951,
+   0.932
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#565c62",
+   "#6d7576",
+   "#ada495"
+  ],
+  "confidence": {
+   "weather": 0.9,
+   "time_of_day": 0.7,
+   "season": null,
+   "environment": 0.9
+  },
+  "evidence": "Grey rain over the steel bridge, lamps lit, geisha under umbrellas and a willow at the side.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2022-107-232",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "modern",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "rain": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "spring": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "city": 1.0
+   },
+   "water": {
+    "lake": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": [
+    "temple_shrine"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Shinobazu Pond, Ueno",
+   "lat": 35.712,
+   "lon": 139.7705,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.034,
+   0.031,
+   0.962,
+   0.933
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#9e9693",
+   "#bfb5a9",
+   "#dcc9b1"
+  ],
+  "confidence": {
+   "weather": 0.9,
+   "time_of_day": 0.5,
+   "season": 0.8,
+   "environment": 0.85
+  },
+  "evidence": "Title 'spring rain'; a figure under a blue umbrella by the railing, rain streaking the pond and the Benten hall beyond.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2022-107-231",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "modern",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "cloudy": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dusk": 0.6,
+   "day": 0.4
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "city": 1.0
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": [
+    "bridge"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Eitai Bridge, Sumida River",
+   "lat": 35.6785,
+   "lon": 139.7885,
+   "precision_km": 2
+  },
+  "fuji": false,
+  "crop": [
+   0.028,
+   0.036,
+   0.951,
+   0.926
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#a09b95",
+   "#747578",
+   "#c5b6a0"
+  ],
+  "confidence": {
+   "weather": 0.7,
+   "time_of_day": 0.6,
+   "season": null,
+   "environment": 0.9
+  },
+  "evidence": "Under a steel arch on a dull grey day, the lights of Kiyosu Bridge just lit downstream.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2022-107-271",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "modern",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "cloudy": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "city": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Central Meteorological Observatory, Takebashi",
+   "lat": 35.69,
+   "lon": 139.757,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.032,
+   0.031,
+   0.965,
+   0.946
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#9c968b",
+   "#e2caa9",
+   "#b8ab96"
+  ],
+  "confidence": {
+   "weather": 0.8,
+   "time_of_day": 0.5,
+   "season": null,
+   "environment": 0.85
+  },
+  "evidence": "The weather station's masts and anemometer under a grey sky streaked with cloud; young trees.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2022-107-272",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "modern",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "cloudy": 0.5,
+   "clear": 0.5
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "autumn": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "autumn_maples"
+  ],
+  "environment": {
+   "settlement": {
+    "town": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": [
+    "temple_shrine",
+    "forest"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Gōtoku-ji, Setagaya",
+   "lat": 35.6489,
+   "lon": 139.6474,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.037,
+   0.026,
+   0.929,
+   0.944
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#918875",
+   "#bda781",
+   "#e5cfb0"
+  ],
+  "confidence": {
+   "weather": 0.3,
+   "time_of_day": 0.5,
+   "season": 0.85,
+   "environment": 0.85
+  },
+  "evidence": "Temple veranda beside pines and red-brown autumn trees; little sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2022-107-274",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "modern",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dusk": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "city": 1.0
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": [
+    "bridge"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Nihonbashi Bridge",
+   "lat": 35.6838,
+   "lon": 139.7742,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.025,
+   0.039,
+   0.951,
+   0.928
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#5e868a",
+   "#98ac98",
+   "#dfcd8d"
+  ],
+  "confidence": {
+   "weather": 0.7,
+   "time_of_day": 0.9,
+   "season": 0.8,
+   "environment": 0.9
+  },
+  "evidence": "29 December 1933: festive bunting and lamp-posts on the stone bridge under a glowing yellow-to-blue evening sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-1988-279",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "meiji",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.6,
+   "cloudy": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dusk": 0.5,
+   "night": 0.5
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": true,
+  "season": {
+   "winter": 0.5,
+   "autumn": 0.5
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "rural": 1.0
+   },
+   "water": {
+    "wetland": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": [
+    "temple_shrine"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Taro Inari, Asakusa rice fields",
+   "lat": 35.722,
+   "lon": 139.79,
+   "precision_km": 2
+  },
+  "fuji": false,
+  "crop": [
+   0.025,
+   0.028,
+   0.95,
+   0.968
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#afac98",
+   "#6d685e",
+   "#e0d3b2"
+  ],
+  "confidence": {
+   "weather": 0.6,
+   "time_of_day": 0.8,
+   "season": 0.4,
+   "environment": 0.85
+  },
+  "evidence": "A small moon over the bare rice fields at dusk, a lone torii and huts; leafless trees.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-1988-280",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "meiji",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "cloudy": 0.6,
+   "snowfall": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": {
+   "settlement": {
+    "rural": 1.0
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": [
+    "bridge"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Hikifune, Koume",
+   "lat": 35.716,
+   "lon": 139.82,
+   "precision_km": 2
+  },
+  "fuji": false,
+  "crop": [
+   0.014,
+   0.033,
+   0.968,
+   0.961
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#918d84",
+   "#f0e1c2",
+   "#bab19d"
+  ],
+  "confidence": {
+   "weather": 0.7,
+   "time_of_day": 0.5,
+   "season": 0.95,
+   "environment": 0.85
+  },
+  "evidence": "Two women walk a snowy path by the canal under a heavy grey sky, snow on the bridge and branches.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-1988-282",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "meiji",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "night": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "summer": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "fireflies"
+  ],
+  "environment": {
+   "settlement": {
+    "rural": 1.0
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": [
+    "forest"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.018,
+   0.028,
+   0.968,
+   0.968
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#413b35",
+   "#535149",
+   "#d7c9a9"
+  ],
+  "confidence": {
+   "weather": 0.5,
+   "time_of_day": 0.95,
+   "season": 0.85,
+   "environment": 0.7
+  },
+  "evidence": "Fireflies dancing over a dark river below black trees, a lit teahouse glowing through the leaves.",
+  "taxonomy_friction": "Tennōji not certain (Yanaka or Osaka); place left null."
+ },
+ {
+  "id": "rijks-RP-P-1988-283",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "meiji",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.5,
+   "cloudy": 0.5
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": {
+   "settlement": {
+    "town": 1.0
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "hilly": 1.0
+   },
+   "flags": [
+    "bridge"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Ochanomizu, Kanda River",
+   "lat": 35.7005,
+   "lon": 139.765,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.014,
+   0.024,
+   0.973,
+   0.972
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#9a9580",
+   "#f3e5c3",
+   "#d1c7aa"
+  ],
+  "confidence": {
+   "weather": 0.5,
+   "time_of_day": 0.5,
+   "season": 0.95,
+   "environment": 0.85
+  },
+  "evidence": "Snow lying on the steep wooded banks of the Kanda River, a bridge beyond, a boat below and figures on the bank; pale sky after snow.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-1988-284",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "meiji",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 0.6,
+   "autumn": 0.4
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "wild": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "mountain": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Hakone mountains",
+   "lat": 35.22,
+   "lon": 139.03,
+   "precision_km": 5
+  },
+  "fuji": true,
+  "crop": [
+   0.014,
+   0.024,
+   0.972,
+   0.972
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#ede2c3",
+   "#b7b8a7",
+   "#f8eac8"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "A telegraph pole on a bare upland road, travellers with a palanquin, a snow-white Fuji under a clear blue sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-1988-286",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "meiji",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "cloudy": 0.6,
+   "snowfall": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": {
+   "settlement": {
+    "rural": 1.0
+   },
+   "water": {
+    "lake": 1.0
+   },
+   "terrain": {
+    "mountain": 1.0
+   },
+   "flags": [
+    "temple_shrine",
+    "forest"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Hakone Shrine, Lake Ashi",
+   "lat": 35.2047,
+   "lon": 139.0254,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.015,
+   0.023,
+   0.955,
+   0.972
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#c3b59e",
+   "#e8dabc",
+   "#f6e8c9"
+  ],
+  "confidence": {
+   "weather": 0.6,
+   "time_of_day": 0.5,
+   "season": 0.95,
+   "environment": 0.8
+  },
+  "evidence": "Red torii in deep snow, a mother and child walking under a white tree, cedars heavy with snow.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-1983-102",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "meiji",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "night": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": true,
+  "season": {
+   "autumn": 0.7,
+   "summer": 0.3
+  },
+  "season_null_reason": null,
+  "season_source": "convention",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "town": 1.0
+   },
+   "water": {
+    "sea": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Shinagawa, Edo Bay",
+   "lat": 35.62,
+   "lon": 139.745,
+   "precision_km": 2
+  },
+  "fuji": false,
+  "crop": [
+   0.018,
+   0.02,
+   0.967,
+   0.96
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#65615a",
+   "#7b7d68",
+   "#c5b48c"
+  ],
+  "confidence": {
+   "weather": 0.7,
+   "time_of_day": 0.95,
+   "season": 0.5,
+   "environment": 0.8
+  },
+  "evidence": "A full moon over the bay seen past a bamboo blind and a lantern; a sail and moored boats in the moonlight.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-1968-273",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "meiji",
+  "edition": "original",
+  "fragment": true,
+  "weather": {
+   "snowfall": 0.6,
+   "cloudy": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "dusk": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": {
+   "settlement": {
+    "town": 1.0
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Matsuchiyama, Sumida River",
+   "lat": 35.714,
+   "lon": 139.802,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.029,
+   0.004,
+   0.967,
+   0.982
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#baa57c",
+   "#a99873",
+   "#c6b38b"
+  ],
+  "confidence": {
+   "weather": 0.6,
+   "time_of_day": 0.6,
+   "season": 0.9,
+   "environment": 0.7
+  },
+  "evidence": "Title 'twilight snow'; a ferryman in a straw cape poling a snow-covered boat, the far bank white in a dim brown haze. Centre sheet of a triptych.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-1989-217",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "meiji",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "cloudy": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "spring": 0.6,
+   "winter": 0.4
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "plum_blossom"
+  ],
+  "environment": {
+   "settlement": {
+    "wild": 1.0
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "mountain": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Tsukigase, Nara",
+   "lat": 34.72,
+   "lon": 136.03,
+   "precision_km": 2
+  },
+  "fuji": false,
+  "crop": [
+   0.026,
+   0.024,
+   0.965,
+   0.964
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#968b76",
+   "#c7ba99",
+   "#e2d4ac"
+  ],
+  "confidence": {
+   "weather": 0.6,
+   "time_of_day": 0.5,
+   "season": 0.85,
+   "environment": 0.85
+  },
+  "evidence": "Grey sky over a valley of white plum blossoms (Tsukigase is famous for them), a rocky stream and dry grasses in front.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-1989-308",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "meiji",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "mist": 0.5,
+   "cloudy": 0.5
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "autumn": 0.6,
+   "spring": 0.4
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "wild": 1.0
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "mountain": 1.0
+   },
+   "flags": [
+    "bridge"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Saruhashi Bridge, Ōtsuki",
+   "lat": 35.6128,
+   "lon": 138.9873,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.01,
+   0.019,
+   0.985,
+   0.97
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#7e7765",
+   "#b4b194",
+   "#e2d5ab"
+  ],
+  "confidence": {
+   "weather": 0.6,
+   "time_of_day": 0.5,
+   "season": 0.4,
+   "environment": 0.85
+  },
+  "evidence": "The Katsura River rushing through a deep gorge, the bridge high above, mist and dark foliage.",
+  "taxonomy_friction": "none"
+ }
+]

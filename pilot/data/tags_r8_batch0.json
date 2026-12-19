@@ -1615,13 +1615,13 @@
   },
   "fuji": false,
   "crop": [
-   0.019,
-   0.028,
-   0.962,
-   0.949
+   0.194,
+   0.17,
+   0.596,
+   0.657
   ],
   "crop_shape": "rect",
-  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "crop_note": "image area only: a small print on a wide sheet of plain paper, so the sheet edge would show it tiny (fixed in round 9)",
   "fading": false,
   "palette": [
    "#e8dbc6",

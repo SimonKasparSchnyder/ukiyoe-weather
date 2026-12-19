@@ -1,0 +1,3356 @@
+[
+ {
+  "id": "mia-135995",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "modern",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "snowfall": 0.8,
+   "cloudy": 0.2
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "day": 0.6,
+   "dusk": 0.4
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": {
+   "settlement": {
+    "wild": 0.6,
+    "rural": 0.4
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "hilly": 0.6,
+    "mountain": 0.4
+   },
+   "flags": [
+    "bridge"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Saruhashi Bridge, Ōtsuki",
+   "lat": 35.6128,
+   "lon": 138.9873,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.05,
+   0.065,
+   0.94,
+   0.905
+  ],
+  "crop_shape": "rect",
+  "crop_note": "manual: sheet photographed on a wooden table",
+  "fading": false,
+  "palette": [
+   "#545960",
+   "#748187",
+   "#9d9d9a"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.5,
+   "season": 0.95,
+   "environment": 0.85
+  },
+  "evidence": "Title 'in winter'; big flakes falling into the deep blue gorge, snow on the rocks and the bridge above.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-62482",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "snowfall": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "night": 0.7,
+   "dusk": 0.3
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": {
+   "settlement": {
+    "rural": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "mountain": 1.0
+   },
+   "flags": [
+    "onsen"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Hataori, Shiobara hot springs",
+   "lat": 36.97,
+   "lon": 139.82,
+   "precision_km": 3
+  },
+  "fuji": false,
+  "crop": [
+   0.028,
+   0.004,
+   0.944,
+   0.98
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#305d71",
+   "#4d8793",
+   "#b9bdac"
+  ],
+  "confidence": {
+   "weather": 0.9,
+   "time_of_day": 0.7,
+   "season": 0.95,
+   "environment": 0.8
+  },
+  "evidence": "Dense slanting snow in deep blue darkness over snow-covered roofs; one lit window. Shiobara is a hot-spring valley.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-80119",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "snowfall": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "day": 0.6,
+   "dusk": 0.4
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": {
+   "settlement": {
+    "rural": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "hilly": 0.6,
+    "mountain": 0.4
+   },
+   "flags": [
+    "temple_shrine",
+    "forest"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Five-storied pagoda, Tōshōgū, Nikkō",
+   "lat": 36.7575,
+   "lon": 139.598,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.015,
+   0.007,
+   0.981,
+   0.99
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#6e7a7a",
+   "#d8ccb7",
+   "#b0ad9d"
+  ],
+  "confidence": {
+   "weather": 0.95,
+   "time_of_day": 0.5,
+   "season": 0.95,
+   "environment": 0.85
+  },
+  "evidence": "Falling flakes against a dark grey sky (gloom), the red pagoda half hidden by snow-laden cedars.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-62574",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "snowfall": 0.8,
+   "cloudy": 0.2
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "day": 0.6,
+   "dusk": 0.4
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": {
+   "settlement": {
+    "city": 1.0
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "flat": 0.6,
+    "hilly": 0.4
+   },
+   "flags": [
+    "bridge"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Sanjō Ōhashi, Kyoto",
+   "lat": 35.0094,
+   "lon": 135.7722,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.004,
+   0.012,
+   0.987,
+   0.98
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#d7c9ad",
+   "#9d9d8e",
+   "#e7dac0"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.5,
+   "season": 0.95,
+   "environment": 0.85
+  },
+  "evidence": "Fine snow under a dark band of sky; white Higashiyama hills, roofs and the long bridge over the blue Kamo River.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-83116",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 0.7,
+   "autumn": 0.3
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "rural": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Musashino plain",
+   "lat": 35.7,
+   "lon": 139.45,
+   "precision_km": 15
+  },
+  "fuji": true,
+  "crop": [
+   0.02,
+   0.025,
+   0.961,
+   0.945
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#9dae9e",
+   "#76746c",
+   "#d9d0bc"
+  ],
+  "confidence": {
+   "weather": 0.8,
+   "time_of_day": 0.6,
+   "season": 0.5,
+   "environment": 0.85
+  },
+  "evidence": "Clear pale sky over bare fallow fields and leafless trees, a small white Fuji on the horizon: the dry, clear winter weather of the Kantō plain.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-117483",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.7,
+   "cloudy": 0.3
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "spring": 0.5,
+   "winter": 0.5
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "rural": 1.0
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "mountain": 0.6,
+    "hilly": 0.4
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.023,
+   0.02,
+   0.973,
+   0.976
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#9a9283",
+   "#ded1b7",
+   "#ece0c8"
+  ],
+  "confidence": {
+   "weather": 0.7,
+   "time_of_day": 0.6,
+   "season": 0.3,
+   "environment": 0.8
+  },
+  "evidence": "Snow-streaked peak above a stony riverbed and dark woods; clear pale sky.",
+  "taxonomy_friction": "Place 'Kajiyashiki' not located; place left null."
+ },
+ {
+  "id": "mia-62036",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "cloudy": 0.6,
+   "snowfall": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "dusk": 0.6,
+   "day": 0.4
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": {
+   "settlement": {
+    "rural": 0.5,
+    "wild": 0.5
+   },
+   "water": {
+    "lake": 1.0
+   },
+   "terrain": {
+    "mountain": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Hira mountains above Lake Biwa",
+   "lat": 35.25,
+   "lon": 135.95,
+   "precision_km": 8
+  },
+  "fuji": false,
+  "crop": [
+   0.008,
+   0.019,
+   0.986,
+   0.971
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#8b857b",
+   "#bdbba8",
+   "#ded4bc"
+  ],
+  "confidence": {
+   "weather": 0.7,
+   "time_of_day": 0.6,
+   "season": 0.95,
+   "environment": 0.8
+  },
+  "evidence": "Title 'evening snow'; heavy snow on the pines and slopes under a flat grey sky, the lake shore below.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-64228",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "snowfall": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "dusk": 0.6,
+   "night": 0.4
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": {
+   "settlement": {
+    "town": 0.5,
+    "rural": 0.5
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Hashiba ferry, Sumida River, Edo",
+   "lat": 35.722,
+   "lon": 139.804,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.013,
+   0.008,
+   0.979,
+   0.985
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#43555f",
+   "#e9dfc2",
+   "#839f99"
+  ],
+  "confidence": {
+   "weather": 0.95,
+   "time_of_day": 0.6,
+   "season": 0.95,
+   "environment": 0.85
+  },
+  "evidence": "Title 'evening snow'; dense flakes on a dark sky, snow-covered banks and trees, ferry passengers under hats.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-61636",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "cloudy": 0.6,
+   "snowfall": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": {
+   "settlement": {
+    "town": 0.5,
+    "rural": 0.5
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": [
+    "temple_shrine"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Sumida River near Mimeguri, Edo",
+   "lat": 35.715,
+   "lon": 139.8,
+   "precision_km": 2
+  },
+  "fuji": false,
+  "crop": [
+   0.015,
+   0.004,
+   0.981,
+   0.983
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#dbc7a1",
+   "#878173",
+   "#f1e0be"
+  ],
+  "confidence": {
+   "weather": 0.6,
+   "time_of_day": 0.6,
+   "season": 0.95,
+   "environment": 0.8
+  },
+  "evidence": "Snow-covered banks, torii and trees by the blue river under a grey sky; figures with umbrellas.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-63551",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.7,
+   "cloudy": 0.3
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "dawn": 0.6,
+   "day": 0.4
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": {
+   "settlement": {
+    "city": 1.0
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": [
+    "bridge"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Nihonbashi Bridge, Edo",
+   "lat": 35.684,
+   "lon": 139.774,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.004,
+   0.004,
+   0.992,
+   0.992
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#5e554e",
+   "#a98d78",
+   "#d2bc9b"
+  ],
+  "confidence": {
+   "weather": 0.7,
+   "time_of_day": 0.7,
+   "season": 0.95,
+   "environment": 0.85
+  },
+  "evidence": "Title 'snowy morning'; pink dawn sky, snow on the roofs and boats, early traffic on the bridge.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-22790",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "snowfall": 0.7,
+   "cloudy": 0.3
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": {
+   "settlement": {
+    "town": 1.0
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "hilly": 0.5,
+    "flat": 0.5
+   },
+   "flags": [
+    "temple_shrine"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Matsuchiyama Shōten, Asakusa, Edo",
+   "lat": 35.714,
+   "lon": 139.802,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.017,
+   0.015,
+   0.971,
+   0.971
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#a9a797",
+   "#77817f",
+   "#e1d5ba"
+  ],
+  "confidence": {
+   "weather": 0.8,
+   "time_of_day": 0.6,
+   "season": 0.95,
+   "environment": 0.85
+  },
+  "evidence": "Light flakes on a grey sky, snow on the shrine hill, steps and trees; walkers under umbrellas.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-61056",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.7,
+   "cloudy": 0.3
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "rural": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Hamamatsu (Tōkaidō)",
+   "lat": 34.71,
+   "lon": 137.73,
+   "precision_km": 3
+  },
+  "fuji": false,
+  "crop": [
+   0.011,
+   0.004,
+   0.98,
+   0.98
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#636e61",
+   "#dfcda9",
+   "#b6ad8e"
+  ],
+  "confidence": {
+   "weather": 0.6,
+   "time_of_day": 0.6,
+   "season": 0.9,
+   "environment": 0.8
+  },
+  "evidence": "Title 'winter scene'; porters warming themselves at a bonfire under a bare tree, smoke rising into a pale sky; no snow.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-93464",
+  "genre": "flora_fauna",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": null,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 0.6,
+   "spring": 0.4
+  },
+  "season_null_reason": null,
+  "season_source": "convention",
+  "seasonal_markers": [],
+  "environment": null,
+  "environment_null_reason": "not_applicable",
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.021,
+   0.014,
+   0.96,
+   0.981
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#827f74",
+   "#ddd0b4",
+   "#e6d7bc"
+  ],
+  "confidence": {
+   "weather": 0.4,
+   "time_of_day": 0.4,
+   "season": 0.5,
+   "environment": null
+  },
+  "evidence": "Grey starling on a flowering red camellia branch under a blue sky band. Camellias flower from winter into early spring.",
+  "taxonomy_friction": "Camellia has no marker in draft 3."
+ },
+ {
+  "id": "mia-22758",
+  "genre": "flora_fauna",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": null,
+  "weather_null_reason": "no_cue",
+  "wind": null,
+  "snow_ground": null,
+  "time_of_day": null,
+  "time_null_reason": "no_cue",
+  "time_source": null,
+  "moon": false,
+  "season": {
+   "winter": 0.6,
+   "spring": 0.4
+  },
+  "season_null_reason": null,
+  "season_source": "convention",
+  "seasonal_markers": [],
+  "environment": null,
+  "environment_null_reason": "not_applicable",
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.013,
+   0.004,
+   0.981,
+   0.989
+  ],
+  "crop_shape": "fan",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#e5bf9f",
+   "#e1d2b3",
+   "#d1ac8b"
+  ],
+  "confidence": {
+   "weather": null,
+   "time_of_day": null,
+   "season": 0.5,
+   "environment": null
+  },
+  "evidence": "Fan print of a single white camellia on a pink ground; camellia flowers winter to early spring.",
+  "taxonomy_friction": "Camellia has no marker in draft 3."
+ },
+ {
+  "id": "mia-62353",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "rain": 0.6,
+   "drizzle": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "summer": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "willow_green"
+  ],
+  "environment": {
+   "settlement": {
+    "rural": 1.0
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.02,
+   0.031,
+   0.961,
+   0.939
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#538367",
+   "#7f9f7a",
+   "#bbb490"
+  ],
+  "confidence": {
+   "weather": 0.8,
+   "time_of_day": 0.6,
+   "season": 0.9,
+   "environment": 0.8
+  },
+  "evidence": "Title 'rainy season' (tsuyu); fine vertical rain over green willows and a river bank.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-62360",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "storm": 0.6,
+   "cloudy": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.5,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "summer": 0.5,
+   "autumn": 0.5
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "rural": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.009,
+   0.017,
+   0.975,
+   0.963
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#6f7359",
+   "#a5a27c",
+   "#d0c6ad"
+  ],
+  "confidence": {
+   "weather": 0.8,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.7
+  },
+  "evidence": "Title 'before a thunderstorm'; dark grey clouds, wind bending millet and cockscomb.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-136744",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.6,
+   "cloudy": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.3,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "night": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "rural": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.008,
+   0.016,
+   0.986,
+   0.977
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#3d4e64",
+   "#53728a",
+   "#a1aaa4"
+  ],
+  "confidence": {
+   "weather": 0.4,
+   "time_of_day": 0.9,
+   "season": null,
+   "environment": 0.6
+  },
+  "evidence": "Blue night; two men haul a lantern-lit cart past a windblown palm. No moon or season cue.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-32486",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.6,
+   "cloudy": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "night": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": true,
+  "season": {
+   "autumn": 0.6,
+   "summer": 0.4
+  },
+  "season_null_reason": null,
+  "season_source": "convention",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": null,
+   "water": {
+    "sea": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Morigasaki coast, Ōta, Tokyo",
+   "lat": 35.565,
+   "lon": 139.75,
+   "precision_km": 2
+  },
+  "fuji": false,
+  "crop": [
+   0.004,
+   0.004,
+   0.962,
+   0.985
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#618081",
+   "#314f57",
+   "#cdc7b4"
+  ],
+  "confidence": {
+   "weather": 0.6,
+   "time_of_day": 0.9,
+   "season": 0.3,
+   "environment": 0.75
+  },
+  "evidence": "Half moon behind thin cloud over a calm bay; fishermen with a lamp on a net boat.",
+  "taxonomy_friction": "Only boat and sea: settlement left null."
+ },
+ {
+  "id": "mia-117502",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "mist": 0.6,
+   "cloudy": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "spring": 0.6,
+   "summer": 0.4
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [
+   "willow_green"
+  ],
+  "environment": {
+   "settlement": {
+    "town": 1.0
+   },
+   "water": {
+    "lake": 1.0
+   },
+   "terrain": {
+    "flat": 0.6,
+    "hilly": 0.4
+   },
+   "flags": [
+    "temple_shrine"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Sarusawa Pond, Nara",
+   "lat": 34.682,
+   "lon": 135.831,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.02,
+   0.01,
+   0.953,
+   0.98
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#84857e",
+   "#c1b2a0",
+   "#e7dccd"
+  ],
+  "confidence": {
+   "weather": 0.7,
+   "time_of_day": 0.6,
+   "season": 0.6,
+   "environment": 0.85
+  },
+  "evidence": "Soft grey haze, the Kōfuku-ji pagoda and willows mirrored in the still pond.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-83092",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.6,
+   "cloudy": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dawn": 0.6,
+   "day": 0.4
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "summer": 0.7,
+   "autumn": 0.3
+  },
+  "season_null_reason": null,
+  "season_source": "convention",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "wild": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "mountain": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Summit of Kai-Komagatake",
+   "lat": 35.758,
+   "lon": 138.237,
+   "precision_km": 1
+  },
+  "fuji": true,
+  "crop": [
+   0.02,
+   0.004,
+   0.962,
+   0.971
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#8b8b82",
+   "#bcbaa1",
+   "#e7dbc8"
+  ],
+  "confidence": {
+   "weather": 0.7,
+   "time_of_day": 0.5,
+   "season": 0.4,
+   "environment": 0.9
+  },
+  "evidence": "Sea of clouds below the summit, pale morning sky, Fuji just above the clouds. Season from the climbing season only.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-63283",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.6,
+   "cloudy": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dusk": 0.6,
+   "day": 0.4
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "rural": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 0.6,
+    "hilly": 0.4
+   },
+   "flags": [
+    "forest"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Nikkō cedar avenue",
+   "lat": 36.72,
+   "lon": 139.66,
+   "precision_km": 5
+  },
+  "fuji": false,
+  "crop": [
+   0.024,
+   0.02,
+   0.949,
+   0.962
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#5b544f",
+   "#807364",
+   "#d1bfa7"
+  ],
+  "confidence": {
+   "weather": 0.6,
+   "time_of_day": 0.6,
+   "season": null,
+   "environment": 0.85
+  },
+  "evidence": "Warm low light at the end of the tall cedar avenue, a horse cart in the shade.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-117493",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "mist": 0.6,
+   "clear": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dusk": 0.5,
+   "night": 0.5
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": null,
+   "water": {
+    "sea": 1.0
+   },
+   "terrain": {
+    "flat": 0.6,
+    "hilly": 0.4
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Kōnoshima, Inland Sea",
+   "lat": 34.49,
+   "lon": 133.53,
+   "precision_km": 5
+  },
+  "fuji": false,
+  "crop": [
+   0.02,
+   0.036,
+   0.976,
+   0.96
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#706a6c",
+   "#947f7a",
+   "#dfd3c5"
+  ],
+  "confidence": {
+   "weather": 0.7,
+   "time_of_day": 0.8,
+   "season": null,
+   "environment": 0.75
+  },
+  "evidence": "Purple haze over the still sea, the island dim behind a junk; lights of a steamer and the shore reflected.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-25580",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.7,
+   "cloudy": 0.3
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dusk": 0.5,
+   "night": 0.5
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "town": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "hilly": 1.0
+   },
+   "flags": [
+    "temple_shrine"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Nigatsu-dō, Tōdai-ji, Nara",
+   "lat": 34.689,
+   "lon": 135.844,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.024,
+   0.004,
+   0.947,
+   0.975
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#56443b",
+   "#5f5247",
+   "#c4c1b5"
+  ],
+  "confidence": {
+   "weather": 0.5,
+   "time_of_day": 0.8,
+   "season": null,
+   "environment": 0.8
+  },
+  "evidence": "Hanging lanterns lit in the dark gallery, a deep blue evening sky beyond; pilgrims resting.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-117520",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.5,
+   "cloudy": 0.5
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "night": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "city": 1.0
+   },
+   "water": {
+    "sea": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.02,
+   0.027,
+   0.961,
+   0.947
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#5d5045",
+   "#766f5d",
+   "#cabfac"
+  ],
+  "confidence": {
+   "weather": 0.5,
+   "time_of_day": 0.95,
+   "season": null,
+   "environment": 0.75
+  },
+  "evidence": "A liner lit up at night in the harbour, lights reflected in dark water.",
+  "taxonomy_friction": "Harbour not named; place left null."
+ },
+ {
+  "id": "mia-59041",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.7,
+   "cloudy": 0.3
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dusk": 0.6,
+   "dawn": 0.4
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "rural": 0.6,
+    "town": 0.4
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "hilly": 0.6,
+    "flat": 0.4
+   },
+   "flags": [
+    "castle"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Kiso River at Inuyama",
+   "lat": 35.388,
+   "lon": 136.94,
+   "precision_km": 2
+  },
+  "fuji": false,
+  "crop": [
+   0.019,
+   0.027,
+   0.962,
+   0.948
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#545865",
+   "#af9c8a",
+   "#e2d1bc"
+  ],
+  "confidence": {
+   "weather": 0.7,
+   "time_of_day": 0.7,
+   "season": null,
+   "environment": 0.85
+  },
+  "evidence": "Inuyama castle on its wooded hill in violet twilight, cormorant boats drawn up on the sandbank.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-63341",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "night": 0.6,
+   "dusk": 0.4
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": true,
+  "season": {
+   "autumn": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "convention",
+  "seasonal_markers": [
+   "wild_geese"
+  ],
+  "environment": {
+   "settlement": {
+    "town": 1.0
+   },
+   "water": {
+    "sea": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Takanawa, Edo Bay",
+   "lat": 35.636,
+   "lon": 139.74,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.007,
+   0.011,
+   0.987,
+   0.983
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#d8ceb5",
+   "#8f9088",
+   "#ded4bc"
+  ],
+  "confidence": {
+   "weather": 0.8,
+   "time_of_day": 0.7,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "Full moon and a skein of geese over the curving bay, pink streaks of evening cloud.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-61638",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "night": 0.5,
+   "dusk": 0.5
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": true,
+  "season": {
+   "autumn": 0.6,
+   "summer": 0.4
+  },
+  "season_null_reason": null,
+  "season_source": "convention",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "town": 1.0
+   },
+   "water": {
+    "sea": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Takanawa, Edo Bay",
+   "lat": 35.636,
+   "lon": 139.74,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.004,
+   0.004,
+   0.985,
+   0.992
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#7c817d",
+   "#f8eac7",
+   "#dfd1af"
+  ],
+  "confidence": {
+   "weather": 0.7,
+   "time_of_day": 0.6,
+   "season": 0.3,
+   "environment": 0.8
+  },
+  "evidence": "Moon rising behind moored ships, lanterns lit at the teahouses along the shore road.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-117485",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.6,
+   "cloudy": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dusk": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 0.5,
+   "spring": 0.5
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "town": 1.0
+   },
+   "water": {
+    "lake": 1.0
+   },
+   "terrain": {
+    "flat": 0.6,
+    "mountain": 0.4
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Itoigawa, Niigata",
+   "lat": 37.04,
+   "lon": 137.86,
+   "precision_km": 3
+  },
+  "fuji": false,
+  "crop": [
+   0.194,
+   0.154,
+   0.608,
+   0.682
+  ],
+  "crop_shape": "rect",
+  "crop_note": "image area only: a small print on a wide sheet of plain paper, so the sheet edge would show it tiny",
+  "fading": false,
+  "palette": [
+   "#e7dac7",
+   "#9b8d85",
+   "#ece0ce"
+  ],
+  "confidence": {
+   "weather": 0.6,
+   "time_of_day": 0.9,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Snow-covered peaks in violet evening light, reflected with the town in still water.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-117508",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.5,
+   "cloudy": 0.5
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dusk": 0.6,
+   "day": 0.4
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "spring": 0.6,
+   "winter": 0.4
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "rural": 1.0
+   },
+   "water": {
+    "wetland": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Yoshikawa, Saitama",
+   "lat": 35.89,
+   "lon": 139.84,
+   "precision_km": 5
+  },
+  "fuji": false,
+  "crop": [
+   0.019,
+   0.026,
+   0.962,
+   0.946
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#886f61",
+   "#b9a28c",
+   "#dbccb6"
+  ],
+  "confidence": {
+   "weather": 0.5,
+   "time_of_day": 0.6,
+   "season": 0.5,
+   "environment": 0.85
+  },
+  "evidence": "Bare trees with reddish buds reflected in flooded fields in soft evening light.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-117481",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dusk": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "rural": 1.0
+   },
+   "water": {
+    "wetland": 0.6,
+    "river": 0.4
+   },
+   "terrain": {
+    "flat": 0.7,
+    "mountain": 0.3
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Suzukawa, Fuji",
+   "lat": 35.15,
+   "lon": 138.7,
+   "precision_km": 3
+  },
+  "fuji": true,
+  "crop": [
+   0.271,
+   0.311,
+   0.463,
+   0.413
+  ],
+  "crop_shape": "rect",
+  "crop_note": "image area only: a small print on a wide sheet of plain paper, so the sheet edge would show it tiny",
+  "fading": false,
+  "palette": [
+   "#dac9af",
+   "#b2a492",
+   "#e0d2bb"
+  ],
+  "confidence": {
+   "weather": 0.7,
+   "time_of_day": 0.8,
+   "season": null,
+   "environment": 0.8
+  },
+  "evidence": "Snow-capped Fuji in evening light reflected in wet fields.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-117522",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "cloudy": 0.6,
+   "clear": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "rural": 1.0
+   },
+   "water": {
+    "sea": 0.5,
+    "river": 0.5
+   },
+   "terrain": {
+    "hilly": 1.0
+   },
+   "flags": [
+    "temple_shrine"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Benten torii, Nezugaseki",
+   "lat": 38.565,
+   "lon": 139.55,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.028,
+   0.011,
+   0.968,
+   0.985
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#a39687",
+   "#d4c6b1",
+   "#e6dccc"
+  ],
+  "confidence": {
+   "weather": 0.6,
+   "time_of_day": 0.6,
+   "season": null,
+   "environment": 0.75
+  },
+  "evidence": "Great torii over a rocky stream mouth, women crossing the stepping stones under a soft grey sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-117486",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "spring": 0.7,
+   "winter": 0.3
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "wild": 0.6,
+    "rural": 0.4
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "mountain": 1.0
+   },
+   "flags": [
+    "forest"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Hakuba, Nagano",
+   "lat": 36.7,
+   "lon": 137.86,
+   "precision_km": 5
+  },
+  "fuji": false,
+  "crop": [
+   0.225,
+   0.252,
+   0.53,
+   0.489
+  ],
+  "crop_shape": "rect",
+  "crop_note": "image area only: a small print on a wide sheet of plain paper, so the sheet edge would show it tiny",
+  "fading": false,
+  "palette": [
+   "#d7c8b1",
+   "#ab9e8b",
+   "#ddcfbc"
+  ],
+  "confidence": {
+   "weather": 0.8,
+   "time_of_day": 0.6,
+   "season": 0.5,
+   "environment": 0.85
+  },
+  "evidence": "Snowy Hakuba range behind dark cedars, white blossoming shrubs in the foreground; clear sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-117466",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.6,
+   "cloudy": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "spring": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [
+   "cherry_blossom"
+  ],
+  "environment": {
+   "settlement": {
+    "town": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "mountain": 0.6,
+    "hilly": 0.4
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Funatsu, Lake Kawaguchi",
+   "lat": 35.5,
+   "lon": 138.76,
+   "precision_km": 2
+  },
+  "fuji": true,
+  "crop": [
+   0.028,
+   0.018,
+   0.946,
+   0.967
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#827268",
+   "#c7b9a8",
+   "#ded6c7"
+  ],
+  "confidence": {
+   "weather": 0.7,
+   "time_of_day": 0.6,
+   "season": 0.9,
+   "environment": 0.85
+  },
+  "evidence": "Snowy Fuji over village houses, cherry blossoms in the foreground.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-83099",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "cloudy": 0.6,
+   "clear": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dusk": 0.6,
+   "day": 0.4
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "summer": 0.8,
+   "autumn": 0.2
+  },
+  "season_null_reason": null,
+  "season_source": "convention",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "wild": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "mountain": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Umagaeshi, Mount Fuji",
+   "lat": 35.4,
+   "lon": 138.76,
+   "precision_km": 3
+  },
+  "fuji": true,
+  "crop": [
+   0.029,
+   0.013,
+   0.944,
+   0.971
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#584f4e",
+   "#dccfbc",
+   "#907f74"
+  ],
+  "confidence": {
+   "weather": 0.6,
+   "time_of_day": 0.5,
+   "season": 0.4,
+   "environment": 0.85
+  },
+  "evidence": "Pilgrims and horses resting at the horse turn-back; dark Fuji under towering pink evening clouds. Climbing season.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-58314",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.6,
+   "cloudy": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dawn": 0.8,
+   "day": 0.2
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "summer": 0.8,
+   "autumn": 0.2
+  },
+  "season_null_reason": null,
+  "season_source": "convention",
+  "seasonal_markers": [
+   "lingering_snow"
+  ],
+  "environment": {
+   "settlement": {
+    "wild": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "mountain": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Tsurugi-dake, Northern Alps",
+   "lat": 36.62,
+   "lon": 137.62,
+   "precision_km": 3
+  },
+  "fuji": false,
+  "crop": [
+   0.03,
+   0.004,
+   0.946,
+   0.987
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#6b5e66",
+   "#d0b69f",
+   "#e6d9c3"
+  ],
+  "confidence": {
+   "weather": 0.7,
+   "time_of_day": 0.9,
+   "season": 0.6,
+   "environment": 0.9
+  },
+  "evidence": "Red alpenglow on Tsurugi's snow gullies at dawn, a tent below; billowing clouds.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-83119",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "cloudy": 0.5,
+   "clear": 0.5
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dusk": 0.6,
+   "day": 0.4
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "summer": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "lingering_snow"
+  ],
+  "environment": {
+   "settlement": {
+    "wild": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "mountain": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Goshikigahara, Tateyama",
+   "lat": 36.55,
+   "lon": 137.62,
+   "precision_km": 3
+  },
+  "fuji": false,
+  "crop": [
+   0.029,
+   0.027,
+   0.955,
+   0.949
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#b5a59f",
+   "#7e737b",
+   "#e8decf"
+  ],
+  "confidence": {
+   "weather": 0.6,
+   "time_of_day": 0.6,
+   "season": 0.7,
+   "environment": 0.9
+  },
+  "evidence": "Pink and gold clouds over a dark blue peak, snow patches on the green plateau.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-117509",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.6,
+   "cloudy": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "city": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": [
+    "temple_shrine"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Yasaka Shrine gate, Kyoto",
+   "lat": 35.0037,
+   "lon": 135.7785,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.026,
+   0.02,
+   0.953,
+   0.961
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#876b57",
+   "#b2977e",
+   "#d1c6b2"
+  ],
+  "confidence": {
+   "weather": 0.5,
+   "time_of_day": 0.6,
+   "season": null,
+   "environment": 0.85
+  },
+  "evidence": "Vermilion gate and pines, a mother with a child on her back feeding pigeons; soft pale sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-82371",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.7,
+   "cloudy": 0.3
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 0.6,
+   "dusk": 0.4
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": null,
+   "water": {
+    "sea": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.028,
+   0.019,
+   0.947,
+   0.962
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#beae90",
+   "#727b73",
+   "#ded2bd"
+  ],
+  "confidence": {
+   "weather": 0.7,
+   "time_of_day": 0.5,
+   "season": null,
+   "environment": 0.7
+  },
+  "evidence": "Sun glinting on the sea through haze behind three sailing boats.",
+  "taxonomy_friction": "Inland Sea, no exact place."
+ },
+ {
+  "id": "mia-117480",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "mist": 0.5,
+   "clear": 0.5
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "wild": 1.0
+   },
+   "water": {
+    "sea": 1.0
+   },
+   "terrain": {
+    "flat": 0.6,
+    "hilly": 0.4
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Ōhara beach, Bōsō",
+   "lat": 35.25,
+   "lon": 140.39,
+   "precision_km": 3
+  },
+  "fuji": false,
+  "crop": [
+   0.012,
+   0.007,
+   0.97,
+   0.982
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#d9bfa3",
+   "#bca48c",
+   "#e6cdb1"
+  ],
+  "confidence": {
+   "weather": 0.6,
+   "time_of_day": 0.5,
+   "season": null,
+   "environment": 0.8
+  },
+  "evidence": "Silvery haze over a glittering sea and rocks; monochrome light.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-117495",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.8,
+   "cloudy": 0.2
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "rural": 0.6,
+    "town": 0.4
+   },
+   "water": {
+    "sea": 1.0
+   },
+   "terrain": {
+    "hilly": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.022,
+   0.029,
+   0.968,
+   0.944
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#656e6b",
+   "#dcceb5",
+   "#97998c"
+  ],
+  "confidence": {
+   "weather": 0.8,
+   "time_of_day": 0.6,
+   "season": null,
+   "environment": 0.8
+  },
+  "evidence": "Calm blue bay among hills and islands, a village and boats in the foreground; clear sky.",
+  "taxonomy_friction": "Inland Sea, no exact place."
+ },
+ {
+  "id": "mia-62370",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "cloudy": 0.6,
+   "clear": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 0.6,
+   "dusk": 0.4
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "town": 1.0
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "flat": 0.6,
+    "hilly": 0.4
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.022,
+   0.03,
+   0.961,
+   0.946
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#756b58",
+   "#a49985",
+   "#ddd4c3"
+  ],
+  "confidence": {
+   "weather": 0.6,
+   "time_of_day": 0.5,
+   "season": null,
+   "environment": 0.8
+  },
+  "evidence": "White-walled houses by a quiet inlet under a soft grey sky.",
+  "taxonomy_friction": "Chūgoku district, no exact place."
+ },
+ {
+  "id": "mia-61739",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.7,
+   "cloudy": 0.3
+  },
+  "weather_null_reason": null,
+  "wind": 0.4,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "rural": 1.0
+   },
+   "water": {
+    "lake": 1.0
+   },
+   "terrain": {
+    "flat": 0.6,
+    "hilly": 0.4
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Awazu, Lake Biwa",
+   "lat": 34.98,
+   "lon": 135.9,
+   "precision_km": 2
+  },
+  "fuji": false,
+  "crop": [
+   0.007,
+   0.008,
+   0.987,
+   0.988
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#688166",
+   "#9fb5a2",
+   "#e9dfc3"
+  ],
+  "confidence": {
+   "weather": 0.7,
+   "time_of_day": 0.6,
+   "season": null,
+   "environment": 0.8
+  },
+  "evidence": "Title 'clearing weather'; pines leaning in the wind along the shore, sails on the lake, clear sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-64344",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.7,
+   "cloudy": 0.3
+  },
+  "weather_null_reason": null,
+  "wind": 0.2,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 0.7,
+   "dusk": 0.3
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "summer": 0.6,
+   "spring": 0.4
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "rural": 1.0
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": [
+    "bridge"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Sekiya village, Senju",
+   "lat": 35.76,
+   "lon": 139.81,
+   "precision_km": 2
+  },
+  "fuji": false,
+  "crop": [
+   0.008,
+   0.009,
+   0.988,
+   0.986
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#5a6058",
+   "#d3d7c4",
+   "#8ba08c"
+  ],
+  "confidence": {
+   "weather": 0.7,
+   "time_of_day": 0.5,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Title 'clearing weather'; woman and child on a bridge, swallows over green fields, a lone pine.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-91660",
+  "genre": "flora_fauna",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.6,
+   "cloudy": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": null,
+  "time_of_day": {
+   "night": 0.8,
+   "dusk": 0.2
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": true,
+  "season": {
+   "autumn": 0.6,
+   "summer": 0.4
+  },
+  "season_null_reason": null,
+  "season_source": "convention",
+  "seasonal_markers": [],
+  "environment": null,
+  "environment_null_reason": "not_applicable",
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.011,
+   0.011,
+   0.978,
+   0.977
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#dfded5",
+   "#e3e2da",
+   "#adb0a7"
+  ],
+  "confidence": {
+   "weather": 0.4,
+   "time_of_day": 0.8,
+   "season": 0.3,
+   "environment": null
+  },
+  "evidence": "Scops owl on a branch with ivy in front of a pale full moon.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-91657",
+  "genre": "flora_fauna",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": null,
+  "time_of_day": {
+   "night": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": true,
+  "season": {
+   "autumn": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "wild_geese"
+  ],
+  "environment": null,
+  "environment_null_reason": "not_applicable",
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.01,
+   0.007,
+   0.982,
+   0.987
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#e2e0d7",
+   "#eae6db",
+   "#aab0a9"
+  ],
+  "confidence": {
+   "weather": 0.5,
+   "time_of_day": 0.8,
+   "season": 0.8,
+   "environment": null
+  },
+  "evidence": "Two geese in flight across a large pale moon.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-81091",
+  "genre": "flora_fauna",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.7,
+   "mist": 0.3
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": null,
+  "time_of_day": {
+   "dusk": 0.6,
+   "night": 0.4
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": true,
+  "season": {
+   "autumn": 0.6,
+   "summer": 0.4
+  },
+  "season_null_reason": null,
+  "season_source": "convention",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": null,
+   "water": {
+    "wetland": 1.0
+   },
+   "terrain": null,
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.007,
+   0.021,
+   0.985,
+   0.959
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#777463",
+   "#b0b396",
+   "#cfceac"
+  ],
+  "confidence": {
+   "weather": 0.6,
+   "time_of_day": 0.8,
+   "season": 0.3,
+   "environment": 0.5
+  },
+  "evidence": "Fox stepping through reeds at the water's edge under a crescent moon; misty dusk light.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-91654",
+  "genre": "flora_fauna",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": null,
+  "weather_null_reason": "no_cue",
+  "wind": null,
+  "snow_ground": null,
+  "time_of_day": null,
+  "time_null_reason": "no_cue",
+  "time_source": null,
+  "moon": false,
+  "season": {
+   "winter": 0.6,
+   "spring": 0.4
+  },
+  "season_null_reason": null,
+  "season_source": "convention",
+  "seasonal_markers": [],
+  "environment": null,
+  "environment_null_reason": "not_applicable",
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.013,
+   0.012,
+   0.977,
+   0.98
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#dcd6c8",
+   "#bbb6aa",
+   "#e0dbcc"
+  ],
+  "confidence": {
+   "weather": null,
+   "time_of_day": null,
+   "season": 0.4,
+   "environment": null
+  },
+  "evidence": "Two bullfinches on dry reeds against a plain grey ground; bullfinches are winter to early-spring birds.",
+  "taxonomy_friction": "No marker for winter birds."
+ },
+ {
+  "id": "mia-91650",
+  "genre": "flora_fauna",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "cloudy": 0.6,
+   "drizzle": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": null,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 0.7,
+   "autumn": 0.3
+  },
+  "season_null_reason": null,
+  "season_source": "convention",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": null,
+   "water": {
+    "wetland": 0.5,
+    "river": 0.5
+   },
+   "terrain": null,
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.019,
+   0.013,
+   0.964,
+   0.977
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#bacbc6",
+   "#a1a79e",
+   "#d9d9d0"
+  ],
+  "confidence": {
+   "weather": 0.4,
+   "time_of_day": 0.5,
+   "season": 0.4,
+   "environment": 0.5
+  },
+  "evidence": "Mallards swimming under drooping reeds, fine grey lines in the sky; mallards are winter visitors.",
+  "taxonomy_friction": "Winter birds have no marker."
+ },
+ {
+  "id": "mia-91664",
+  "genre": "flora_fauna",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.6,
+   "cloudy": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": null,
+  "time_of_day": {
+   "night": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": true,
+  "season": {
+   "autumn": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "autumn_grasses"
+  ],
+  "environment": null,
+  "environment_null_reason": "not_applicable",
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.015,
+   0.008,
+   0.975,
+   0.983
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#6b7370",
+   "#979994",
+   "#dad4c6"
+  ],
+  "confidence": {
+   "weather": 0.4,
+   "time_of_day": 0.8,
+   "season": 0.6,
+   "environment": null
+  },
+  "evidence": "Quails among dry grasses on a bank under a dim full moon.",
+  "taxonomy_friction": "none"
+ }
+]

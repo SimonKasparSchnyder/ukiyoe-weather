@@ -36,7 +36,10 @@ DUPLICATE_OF = {
     "mia-64061": "rijks-RP-P-1956-751",  # Hotohoto Festival, Izumo (Sixty-odd Provinces)
     "mia-64489": "aic-18278",            # Hodogaya (Reisho Tōkaidō)
 }
-# hand corrections to titles, series and artist names (translations, typos, macrons); the app tidies the rest
+# Prints the museum itself marks "In Copyright" (rightsstatements.org InC, no Public Domain Mark): left out.
+# Kawase Hasui died in 1957, so his work is still in copyright in Japan; found by a rights audit in round 9.
+IN_COPYRIGHT = {"rijks-RP-P-1968-276"}  # Hasui, Mount Fuji from Narusawa
+# hand corrections to titles, series, artist names and dates (translations, typos, macrons); the app tidies the rest
 TITLE_FIXES = {k: v for k, v in json.loads((PROJECT / "pilot" / "data" / "title_fixes.json").read_text()).items()
                if not k.startswith("_")}
 # scans that need turning (degrees, clockwise), found during tagging
@@ -78,7 +81,7 @@ assert not unknown, f"title_fixes.json names prints not in {SRC.name}: {sorted(u
 index = []
 for rec in json.loads(SRC.read_text()):
     m, t = rec["meta"], rec["tags"]
-    if not t.get("include") or m["id"] in DUPLICATE_OF:
+    if not t.get("include") or m["id"] in DUPLICATE_OF or m["id"] in IN_COPYRIGHT:
         continue
     t = dict(t)
     t["seasonal_markers"] = sorted({ALIASES.get(x, x) for x in t.get("seasonal_markers") or []})
@@ -88,7 +91,7 @@ for rec in json.loads(SRC.read_text()):
         "design_id": slug(f"{(m.get('artist') or '').split(';')[0]} {m.get('title', '')}"),
         "title": fix.get("title", m.get("title")),
         "artist": fix.get("artist", m.get("artist")),
-        "date": m.get("date"),
+        "date": fix.get("date", m.get("date")),
         "series": fix.get("series", m.get("series")),
         "source": m.get("source"),
         "rights": m.get("rights"),

@@ -1,0 +1,1018 @@
+[
+ {
+  "id": "rijks-RP-P-1980-13",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "snowfall": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "day": 0.6,
+   "dusk": 0.4
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": {
+   "settlement": {
+    "town": 0.6,
+    "city": 0.4
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": [
+    "bridge"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Yanagibashi, Sumida River",
+   "lat": 35.6955,
+   "lon": 139.785,
+   "precision_km": 2
+  },
+  "fuji": false,
+  "crop": [
+   0.005,
+   0.011,
+   0.982,
+   0.985
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#aba89b",
+   "#d8d4bf",
+   "#f6f0d8"
+  ],
+  "confidence": {
+   "weather": 0.9,
+   "time_of_day": 0.5,
+   "season": 0.95,
+   "environment": 0.8
+  },
+  "evidence": "Snow falling through a white willow; a woman under a snow-laden umbrella crosses the bridge, the far bank white across blue water.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-1999-370",
+  "genre": "flora_fauna",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "cloudy": 0.6,
+   "snowfall": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "snow",
+   "wild_geese"
+  ],
+  "environment": null,
+  "environment_null_reason": "not_applicable",
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.048,
+   0.028,
+   0.902,
+   0.935
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#b1a895",
+   "#8f8779",
+   "#d5c9b0"
+  ],
+  "confidence": {
+   "weather": 0.5,
+   "time_of_day": 0.4,
+   "season": 0.9,
+   "environment": null
+  },
+  "evidence": "A white-fronted goose stepping over a snowy bank under snow-laden reeds; flat grey sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-1999-403",
+  "genre": "flora_fauna",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "cloudy": 0.6,
+   "snowfall": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": {
+   "settlement": null,
+   "water": {
+    "wetland": 0.5,
+    "river": 0.5
+   },
+   "terrain": null,
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.091,
+   0.082,
+   0.816,
+   0.876
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#c2bdab",
+   "#a8a295",
+   "#d6cfbc"
+  ],
+  "confidence": {
+   "weather": 0.5,
+   "time_of_day": 0.4,
+   "season": 0.9,
+   "environment": 0.5
+  },
+  "evidence": "Two mallards resting on a snow-covered bank among snowy reeds; grey winter sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-1999-407",
+  "genre": "flora_fauna",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "cloudy": 0.6,
+   "snowfall": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": null,
+  "environment_null_reason": "not_applicable",
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.038,
+   0.045,
+   0.882,
+   0.921
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#bcb09d",
+   "#dfd3b9",
+   "#9d9585"
+  ],
+  "confidence": {
+   "weather": 0.5,
+   "time_of_day": 0.4,
+   "season": 0.9,
+   "environment": null
+  },
+  "evidence": "A crow on a snow-covered bough, three more crows flying below in the grey air.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-1999-428",
+  "genre": "flora_fauna",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.6,
+   "cloudy": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "dusk": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": null,
+  "environment_null_reason": "not_applicable",
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.037,
+   0.02,
+   0.926,
+   0.955
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#ede2c6",
+   "#f1e6ca",
+   "#cfbea5"
+  ],
+  "confidence": {
+   "weather": 0.5,
+   "time_of_day": 0.7,
+   "season": 0.9,
+   "environment": null
+  },
+  "evidence": "A cock pheasant leaving tracks across deep snow, a hen on the ridge against a rose evening sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-1999-433",
+  "genre": "flora_fauna",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "snowfall": 0.5,
+   "cloudy": 0.5
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 0.6,
+   "spring": 0.4
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "snow",
+   "plum_blossom"
+  ],
+  "environment": null,
+  "environment_null_reason": "not_applicable",
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.023,
+   0.024,
+   0.973,
+   0.955
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#c1bba8",
+   "#a7a091",
+   "#d3ccb8"
+  ],
+  "confidence": {
+   "weather": 0.5,
+   "time_of_day": 0.4,
+   "season": 0.8,
+   "environment": null
+  },
+  "evidence": "Two sparrows tumbling in the air above a snowy plum branch with pink buds; grey sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-1999-450",
+  "genre": "flora_fauna",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "snowfall": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": null,
+  "environment_null_reason": "not_applicable",
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.083,
+   0.064,
+   0.889,
+   0.901
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#c9c2af",
+   "#b1ab9a",
+   "#d3cdba"
+  ],
+  "confidence": {
+   "weather": 0.8,
+   "time_of_day": 0.4,
+   "season": 0.9,
+   "environment": null
+  },
+  "evidence": "A waxwing on a snow-covered branch, fine flakes falling against a grey sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-1999-458",
+  "genre": "flora_fauna",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "rain": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": null,
+  "environment_null_reason": "not_applicable",
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.038,
+   0.019,
+   0.941,
+   0.968
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#a09a8a",
+   "#bfbaa6",
+   "#cfcab5"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.4,
+   "season": null,
+   "environment": null
+  },
+  "evidence": "Two white geese under palm trunks in fine falling rain.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-1999-548",
+  "genre": "flora_fauna",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "rain": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "night": 0.7,
+   "dusk": 0.3
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": null,
+   "water": {
+    "wetland": 1.0
+   },
+   "terrain": null,
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.004,
+   0.004,
+   0.992,
+   0.992
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#141a21",
+   "#e8e3cc",
+   "#74746c"
+  ],
+  "confidence": {
+   "weather": 0.95,
+   "time_of_day": 0.7,
+   "season": null,
+   "environment": 0.4
+  },
+  "evidence": "A white egret standing on one leg in heavy rain against a black night sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-1999-550",
+  "genre": "flora_fauna",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "snowfall": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dusk": 0.5,
+   "night": 0.5
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": {
+   "settlement": null,
+   "water": {
+    "wetland": 1.0
+   },
+   "terrain": null,
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.02,
+   0.004,
+   0.976,
+   0.983
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#434d47",
+   "#898675",
+   "#bfb9a3"
+  ],
+  "confidence": {
+   "weather": 0.95,
+   "time_of_day": 0.6,
+   "season": 0.9,
+   "environment": 0.5
+  },
+  "evidence": "Five egrets huddled in shallow water while snow falls from a darkening blue-grey sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-1999-552",
+  "genre": "flora_fauna",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "snowfall": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": null,
+  "environment_null_reason": "not_applicable",
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.014,
+   0.019,
+   0.963,
+   0.977
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#d7d2b2",
+   "#a89a88",
+   "#eee6c7"
+  ],
+  "confidence": {
+   "weather": 0.8,
+   "time_of_day": 0.4,
+   "season": 0.95,
+   "environment": null
+  },
+  "evidence": "Two blue flycatchers on a nandina bush heavy with snow and red berries; snow falling.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-1999-562",
+  "genre": "flora_fauna",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "storm": 0.6,
+   "rain": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.9,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": null,
+  "environment_null_reason": "not_applicable",
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.004,
+   0.025,
+   0.967,
+   0.967
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#6a6356",
+   "#8d846d",
+   "#c1b7a2"
+  ],
+  "confidence": {
+   "weather": 0.9,
+   "time_of_day": 0.4,
+   "season": null,
+   "environment": null
+  },
+  "evidence": "An egret dropping through driving rain, willow branches whipped by the gale.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2000-348",
+  "genre": "flora_fauna",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.6,
+   "cloudy": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "day": 0.5,
+   "dusk": 0.5
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": {
+   "settlement": null,
+   "water": {
+    "wetland": 0.5,
+    "river": 0.5
+   },
+   "terrain": null,
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.072,
+   0.04,
+   0.884,
+   0.93
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#bbb098",
+   "#decda9",
+   "#e9dbbc"
+  ],
+  "confidence": {
+   "weather": 0.5,
+   "time_of_day": 0.5,
+   "season": 0.95,
+   "environment": 0.5
+  },
+  "evidence": "A kingfisher on a snow-capped stump among snowy reeds and red berries; warm yellow sky fading to blue.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2005-477",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "rain": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.4,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "spring": 0.6,
+   "summer": 0.4
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "willow_green"
+  ],
+  "environment": {
+   "settlement": {
+    "town": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.026,
+   0.011,
+   0.97,
+   0.978
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#dacca9",
+   "#97917b",
+   "#e8dcbd"
+  ],
+  "confidence": {
+   "weather": 0.95,
+   "time_of_day": 0.5,
+   "season": 0.7,
+   "environment": 0.5
+  },
+  "evidence": "Two women under red and green umbrellas walk through slanting rain; swallows and a fresh green willow, a town faint behind.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2001-731",
+  "genre": "flora_fauna",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "snowfall": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "night": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": null,
+  "environment_null_reason": "not_applicable",
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.055,
+   0.043,
+   0.941,
+   0.942
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#564a46",
+   "#e8e1ca",
+   "#b7ad98"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.7,
+   "season": 0.9,
+   "environment": null
+  },
+  "evidence": "A small bird on a snow-capped straw shelter over a pink winter peony (kan-botan), snow falling in a black night.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2001-734",
+  "genre": "flora_fauna",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "cloudy": 0.6,
+   "snowfall": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": {
+   "settlement": null,
+   "water": {
+    "wetland": 0.5,
+    "river": 0.5
+   },
+   "terrain": null,
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.024,
+   0.021,
+   0.951,
+   0.972
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#c6c0a9",
+   "#929388",
+   "#eee7cf"
+  ],
+  "confidence": {
+   "weather": 0.5,
+   "time_of_day": 0.4,
+   "season": 0.95,
+   "environment": 0.5
+  },
+  "evidence": "A night heron on a snow-capped post among snowy reeds, blue water behind; grey sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-1999-378",
+  "genre": "flora_fauna",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "cloudy": 0.6,
+   "snowfall": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "both",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": {
+   "settlement": null,
+   "water": {
+    "lake": 0.5,
+    "wetland": 0.5
+   },
+   "terrain": null,
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.026,
+   0.035,
+   0.958,
+   0.961
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#c9c9bd",
+   "#a4a399",
+   "#e1ddcc"
+  ],
+  "confidence": {
+   "weather": 0.5,
+   "time_of_day": 0.4,
+   "season": 0.9,
+   "environment": 0.5
+  },
+  "evidence": "Two mallards swimming past withered lotus pods capped with snow; grey water and sky.",
+  "taxonomy_friction": "none"
+ }
+]

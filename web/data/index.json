@@ -19447,7 +19447,7 @@
   "design_id": "utagawa-hiroshige-gokanosho-village-in-higo-province",
   "title": "Gokanosho_ Village in Higo Province",
   "artist": "Utagawa Hiroshige; Publisher: Koshimuraya Heisuke",
-  "date": "Feburary 1856",
+  "date": "February 1856",
   "series": "Famous Places in the Sixty-odd Provinces (Rokujūyoshū meisho zue 六十余州名所図絵)",
   "source": "Minneapolis Institute of Art",
   "rights": "Public Domain",
@@ -21238,91 +21238,6 @@
    },
    "fuji": true,
    "evidence": "Pale unprinted sky and calm sea around Enoshima with faint Fuji; no time cue, so day by default. New Year straw-and-fern (urajiro) decoration on the surimono sets the season."
-  }
- },
- {
-  "id": "rijks-RP-P-1968-276",
-  "design_id": "kawase-hasui-mentioned-on-object-fuji-vanaf-het-dorp-narusaw",
-  "title": "Mount Fuji from Narusawa",
-  "artist": "Kawase Hasui (mentioned on object); Kawase Hasui (vermeld op object)",
-  "date": null,
-  "series": null,
-  "source": "Rijksmuseum",
-  "rights": "Public Domain Mark 1.0",
-  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1968-276",
-  "image_url": "https://iiif.micr.io/RTVlx/full/800,/0/default.jpg",
-  "local_image": null,
-  "pixel_size": [
-   6506,
-   4342
-  ],
-  "crop": [
-   0.02,
-   0.03,
-   0.96,
-   0.95
-  ],
-  "rotation": 0,
-  "crop_shape": "rect",
-  "palette": [
-   "#d6d2c6",
-   "#8a7a6a",
-   "#c89a8a",
-   "#4a5a3a"
-  ],
-  "colors": {
-   "paper": "#c9b9a0",
-   "accent_light": "#4a5a3a",
-   "accent_dark": "#c89a8a",
-   "palette": [
-    "#c9b9a0",
-    "#dbcbae",
-    "#ebdfc8",
-    "#d0c0a5",
-    "#a7987c",
-    "#ccbca3"
-   ]
-  },
-  "era": "shin_hanga",
-  "group": "random",
-  "tags": {
-   "genre": "landscape",
-   "weather": {
-    "clear": 0.6,
-    "cloudy": 0.4
-   },
-   "wind": 0.0,
-   "snow_ground": 0.0,
-   "time_of_day": {
-    "day": 1.0
-   },
-   "moon": false,
-   "season": {
-    "autumn": 0.8,
-    "winter": 0.2
-   },
-   "seasonal_markers": [],
-   "environment": {
-    "settlement": {
-     "rural": 1.0
-    },
-    "water": {
-     "none": 1.0
-    },
-    "terrain": {
-     "mountain": 0.6,
-     "flat": 0.4
-    },
-    "flags": []
-   },
-   "place": {
-    "name": "Narusawa village",
-    "lat": 35.48,
-    "lon": 138.69,
-    "precision_km": 3
-   },
-   "fuji": true,
-   "evidence": "Soft pale sky with banks of white cloud across Fuji's flank, even daylight. Russet-pink wooded slopes, bare pruned bushes in the field and orange produce drying on the house wall point to autumn (dated 10th month in the margin)."
   }
  },
  {
@@ -32040,10 +31955,10 @@
    4609
   ],
   "crop": [
-   0.019,
-   0.028,
-   0.962,
-   0.949
+   0.194,
+   0.17,
+   0.596,
+   0.657
   ],
   "rotation": 0,
   "crop_shape": "rect",
@@ -32053,16 +31968,16 @@
    "#ede2cc"
   ],
   "colors": {
-   "paper": "#d6c4b0",
-   "accent_light": "#5d4e41",
-   "accent_dark": "#b2955e",
+   "paper": "#d8c5b2",
+   "accent_light": "#b18849",
+   "accent_dark": "#c9a456",
    "palette": [
-    "#d6c4b0",
-    "#ebdec8",
-    "#e9dcc7",
-    "#ede1ca",
-    "#e7d9c4",
-    "#967855"
+    "#d8c5b2",
+    "#c9a456",
+    "#b18849",
+    "#877156",
+    "#7c6245",
+    "#d2c0ae"
    ]
   },
   "era": "shin_hanga",
@@ -34827,6 +34742,8495 @@
    },
    "fuji": false,
    "evidence": "White godowns and moored boats reflected in the calm harbour under a soft sky."
+  }
+ },
+ {
+  "id": "mia-135995",
+  "design_id": "koizumi-kishio-saruhashi-bridge-in-winter",
+  "title": "Saruhashi Bridge in Winter",
+  "artist": "Koizumi Kishio",
+  "date": "1939",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/135995",
+  "image_url": "https://img.artsmia.org/web_objects_cache/135000/900/90/135995/mia_201909200158_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2848,
+   4288
+  ],
+  "crop": [
+   0.05,
+   0.065,
+   0.94,
+   0.905
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#545960",
+   "#748187",
+   "#9d9d9a"
+  ],
+  "colors": {
+   "paper": "#ada9a0",
+   "accent_light": "#3a546d",
+   "accent_dark": "#4c6b80",
+   "palette": [
+    "#3a546d",
+    "#ada9a0",
+    "#9c9993",
+    "#627a86",
+    "#5a6d78",
+    "#696e71"
+   ]
+  },
+  "era": "modern",
+  "group": "r9-winter",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "snowfall": 0.8,
+    "cloudy": 0.2
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 0.6,
+    "dusk": 0.4
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "wild": 0.6,
+     "rural": 0.4
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "hilly": 0.6,
+     "mountain": 0.4
+    },
+    "flags": [
+     "bridge"
+    ]
+   },
+   "place": {
+    "name": "Saruhashi Bridge, Ōtsuki",
+    "lat": 35.6128,
+    "lon": 138.9873,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Title 'in winter'; big flakes falling into the deep blue gorge, snow on the rocks and the bridge above."
+  }
+ },
+ {
+  "id": "mia-62482",
+  "design_id": "kawase-hasui-hataori-in-shiobara",
+  "title": "Hataori in Shiobara",
+  "artist": "Kawase Hasui; Publisher: Watanabe Shōzaburō",
+  "date": "1946",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/62482",
+  "image_url": "https://img.artsmia.org/web_objects_cache/062000/400/80/62482/mia_607949_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   5475,
+   8028
+  ],
+  "crop": [
+   0.028,
+   0.004,
+   0.944,
+   0.98
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#305d71",
+   "#4d8793",
+   "#b9bdac"
+  ],
+  "colors": {
+   "paper": "#d1c3ab",
+   "accent_light": "#3c798d",
+   "accent_dark": "#408496",
+   "palette": [
+    "#d1c3ab",
+    "#3c798d",
+    "#2b6079",
+    "#4b8895",
+    "#235772",
+    "#69a1a1"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-winter",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "snowfall": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "night": 0.7,
+    "dusk": 0.3
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "rural": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": [
+     "onsen"
+    ]
+   },
+   "place": {
+    "name": "Hataori, Shiobara hot springs",
+    "lat": 36.97,
+    "lon": 139.82,
+    "precision_km": 3
+   },
+   "fuji": false,
+   "evidence": "Dense slanting snow in deep blue darkness over snow-covered roofs; one lit window. Shiobara is a hot-spring valley."
+  }
+ },
+ {
+  "id": "mia-80119",
+  "design_id": "tsuchiya-k-itsu-five-storied-pagoda-at-nikk-dark-sky",
+  "title": "Five-storied Pagoda at Nikkō [dark sky]",
+  "artist": "Tsuchiya Kōitsu; Publisher: Kawaguchi Jirō; Carver: Maeda Kentarō; Printer: Komatsu Wasankichi",
+  "date": "c. 1928–1930",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/80119",
+  "image_url": "https://img.artsmia.org/web_objects_cache/080000/100/10/80119/mia_47968a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   3494,
+   5000
+  ],
+  "crop": [
+   0.015,
+   0.007,
+   0.981,
+   0.99
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#6e7a7a",
+   "#d8ccb7",
+   "#b0ad9d"
+  ],
+  "colors": {
+   "paper": "#d8cab4",
+   "accent_light": "#587379",
+   "accent_dark": "#587379",
+   "palette": [
+    "#d8cab4",
+    "#76736d",
+    "#587379",
+    "#d5c7af",
+    "#7b8986",
+    "#a1a497"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-winter",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "snowfall": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 0.6,
+    "dusk": 0.4
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "rural": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "hilly": 0.6,
+     "mountain": 0.4
+    },
+    "flags": [
+     "temple_shrine",
+     "forest"
+    ]
+   },
+   "place": {
+    "name": "Five-storied pagoda, Tōshōgū, Nikkō",
+    "lat": 36.7575,
+    "lon": 139.598,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Falling flakes against a dark grey sky (gloom), the red pagoda half hidden by snow-laden cedars."
+  }
+ },
+ {
+  "id": "mia-62574",
+  "design_id": "hashiguchi-goy-self-published-the-great-bridge-of-sanj-in-ky",
+  "title": "The Great Bridge of Sanjō in Kyoto",
+  "artist": "Hashiguchi Goyō (self-published); Carver: Takano Shichinosuke; Printer: Somekawa Kanzō",
+  "date": "January 1920",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/62574",
+  "image_url": "https://img.artsmia.org/web_objects_cache/062000/500/70/62574/mia_44586a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2971,
+   1885
+  ],
+  "crop": [
+   0.004,
+   0.012,
+   0.987,
+   0.98
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#d7c9ad",
+   "#9d9d8e",
+   "#e7dac0"
+  ],
+  "colors": {
+   "paper": "#e4d5b8",
+   "accent_light": "#3d474b",
+   "accent_dark": "#889e97",
+   "palette": [
+    "#e4d5b8",
+    "#cdbca2",
+    "#a0b2a5",
+    "#c8b69b",
+    "#ece0ca",
+    "#b0a189"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-winter",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "snowfall": 0.8,
+    "cloudy": 0.2
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 0.6,
+    "dusk": 0.4
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "city": 1.0
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "flat": 0.6,
+     "hilly": 0.4
+    },
+    "flags": [
+     "bridge"
+    ]
+   },
+   "place": {
+    "name": "Sanjō Ōhashi, Kyoto",
+    "lat": 35.0094,
+    "lon": 135.7722,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Fine snow under a dark band of sky; white Higashiyama hills, roofs and the long bridge over the blue Kamo River."
+  }
+ },
+ {
+  "id": "mia-83116",
+  "design_id": "yoshida-hiroshi-self-published-musashino",
+  "title": "Musashino",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1928",
+  "series": "Ten Views of Fuji (Fuji jukkei 富士十景)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/83116",
+  "image_url": "https://img.artsmia.org/web_objects_cache/083000/100/10/83116/mia_7007132_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   7357,
+   4739
+  ],
+  "crop": [
+   0.02,
+   0.025,
+   0.961,
+   0.945
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#9dae9e",
+   "#76746c",
+   "#d9d0bc"
+  ],
+  "colors": {
+   "paper": "#e1d3bf",
+   "accent_light": "#7b695e",
+   "accent_dark": "#7b9a97",
+   "palette": [
+    "#e1d3bf",
+    "#7b9a97",
+    "#7f6f67",
+    "#b6baa5",
+    "#8aa69c",
+    "#a3b19f"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-winter",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 0.7,
+    "autumn": 0.3
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Musashino plain",
+    "lat": 35.7,
+    "lon": 139.45,
+    "precision_km": 15
+   },
+   "fuji": true,
+   "evidence": "Clear pale sky over bare fallow fields and leafless trees, a small white Fuji on the horizon: the dry, clear winter weather of the Kantō plain."
+  }
+ },
+ {
+  "id": "mia-117483",
+  "design_id": "yoshida-hiroshi-self-published-kajiyashiki",
+  "title": "Kajiyashiki",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1929",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/117483",
+  "image_url": "https://img.artsmia.org/web_objects_cache/117000/400/80/117483/mia_7007178_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   5614,
+   4377
+  ],
+  "crop": [
+   0.023,
+   0.02,
+   0.973,
+   0.976
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#9a9283",
+   "#ded1b7",
+   "#ece0c8"
+  ],
+  "colors": {
+   "paper": "#ebddc3",
+   "accent_light": "#524e4c",
+   "accent_dark": "#524e4c",
+   "palette": [
+    "#ebddc3",
+    "#a69e8d",
+    "#e5d7be",
+    "#cec5ac",
+    "#bdac95",
+    "#524e4c"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-winter",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.7,
+    "cloudy": 0.3
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "spring": 0.5,
+    "winter": 0.5
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 1.0
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "mountain": 0.6,
+     "hilly": 0.4
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Snow-streaked peak above a stony riverbed and dark woods; clear pale sky."
+  }
+ },
+ {
+  "id": "mia-62036",
+  "design_id": "utagawa-hiroshige-ii-evening-snow-on-mount-hira",
+  "title": "Evening Snow on Mount Hira",
+  "artist": "Utagawa Hiroshige II; Publisher: Fujiokaya Keijirō; Carver: Koizumi Kanegorō",
+  "date": "1859, 1st month",
+  "series": "Eight Views of Ōmi (Ōmi hakkei 近江八景)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/62036",
+  "image_url": "https://img.artsmia.org/web_objects_cache/062000/000/30/62036/20030611_mia341_3636_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2860,
+   1863
+  ],
+  "crop": [
+   0.008,
+   0.019,
+   0.986,
+   0.971
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#8b857b",
+   "#bdbba8",
+   "#ded4bc"
+  ],
+  "colors": {
+   "paper": "#cbc2ac",
+   "accent_light": "#51524f",
+   "accent_dark": "#a88171",
+   "palette": [
+    "#8c8b82",
+    "#919085",
+    "#949489",
+    "#cbc2ac",
+    "#e3d9c0",
+    "#e9dfc6"
+   ]
+  },
+  "era": "edo",
+  "group": "r9-winter",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "cloudy": 0.6,
+    "snowfall": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "dusk": 0.6,
+    "day": 0.4
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "rural": 0.5,
+     "wild": 0.5
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Hira mountains above Lake Biwa",
+    "lat": 35.25,
+    "lon": 135.95,
+    "precision_km": 8
+   },
+   "fuji": false,
+   "evidence": "Title 'evening snow'; heavy snow on the pines and slopes under a flat grey sky, the lake shore below."
+  }
+ },
+ {
+  "id": "mia-64228",
+  "design_id": "utagawa-hiroshige-ii-evening-snow-at-hashiba",
+  "title": "Evening Snow at Hashiba",
+  "artist": "Utagawa Hiroshige II; Publisher: Hiranoya Shinzō",
+  "date": "1861, 11th lunar month",
+  "series": "Eight Views of the Sumida River (Sumidagawa hakkei)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/64228",
+  "image_url": "https://img.artsmia.org/web_objects_cache/064000/200/20/64228/mia_35414a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1790,
+   2636
+  ],
+  "crop": [
+   0.013,
+   0.008,
+   0.979,
+   0.985
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#43555f",
+   "#e9dfc2",
+   "#839f99"
+  ],
+  "colors": {
+   "paper": "#f7edcf",
+   "accent_light": "#368798",
+   "accent_dark": "#368798",
+   "palette": [
+    "#576a6c",
+    "#4e5d5f",
+    "#368798",
+    "#f7edcf",
+    "#dad1b4",
+    "#2e798d"
+   ]
+  },
+  "era": "edo",
+  "group": "r9-winter",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "snowfall": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "dusk": 0.6,
+    "night": 0.4
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "town": 0.5,
+     "rural": 0.5
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Hashiba ferry, Sumida River, Edo",
+    "lat": 35.722,
+    "lon": 139.804,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Title 'evening snow'; dense flakes on a dark sky, snow-covered banks and trees, ferry passengers under hats."
+  }
+ },
+ {
+  "id": "mia-61636",
+  "design_id": "utagawa-hiroshige-view-of-the-sumida-river-in-snow",
+  "title": "View of the Sumida River in Snow",
+  "artist": "Utagawa Hiroshige; Publisher: Izumiya Ichibei",
+  "date": "c. 1835–38",
+  "series": "Famous Places in Edo (Kōto meisho 江都名所)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/61636",
+  "image_url": "https://img.artsmia.org/web_objects_cache/061000/600/30/61636/20021016_mia341_2151_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2954,
+   1947
+  ],
+  "crop": [
+   0.015,
+   0.004,
+   0.981,
+   0.983
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#dbc7a1",
+   "#878173",
+   "#f1e0be"
+  ],
+  "colors": {
+   "paper": "#f0dcb3",
+   "accent_light": "#4b5c63",
+   "accent_dark": "#4b5c63",
+   "palette": [
+    "#f0dcb3",
+    "#bba689",
+    "#8d8c7e",
+    "#34373c",
+    "#e5cfa7",
+    "#c7b493"
+   ]
+  },
+  "era": "edo",
+  "group": "r9-winter",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "cloudy": 0.6,
+    "snowfall": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "town": 0.5,
+     "rural": 0.5
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": [
+     "temple_shrine"
+    ]
+   },
+   "place": {
+    "name": "Sumida River near Mimeguri, Edo",
+    "lat": 35.715,
+    "lon": 139.8,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "Snow-covered banks, torii and trees by the blue river under a grey sky; figures with umbrellas."
+  }
+ },
+ {
+  "id": "mia-63551",
+  "design_id": "utagawa-hiroshige-snowy-morning-at-nihonbashi-bridge",
+  "title": "Snowy Morning at Nihonbashi Bridge",
+  "artist": "Utagawa Hiroshige; Publisher: Sanoya Kihei",
+  "date": "c. 1835–38",
+  "series": "Famous Places in Edo (Kōto meisho 江都名所)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/63551",
+  "image_url": "https://img.artsmia.org/web_objects_cache/063000/500/50/63551/mia_33974a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2572,
+   1797
+  ],
+  "crop": [
+   0.004,
+   0.004,
+   0.992,
+   0.992
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#5e554e",
+   "#a98d78",
+   "#d2bc9b"
+  ],
+  "colors": {
+   "paper": "#d7bf9d",
+   "accent_light": "#98715d",
+   "accent_dark": "#e08e6f",
+   "palette": [
+    "#d7bf9d",
+    "#5e5248",
+    "#6e6d63",
+    "#e08e6f",
+    "#828174",
+    "#3a3937"
+   ]
+  },
+  "era": "edo",
+  "group": "r9-winter",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 0.7,
+    "cloudy": 0.3
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "dawn": 0.6,
+    "day": 0.4
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "city": 1.0
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": [
+     "bridge"
+    ]
+   },
+   "place": {
+    "name": "Nihonbashi Bridge, Edo",
+    "lat": 35.684,
+    "lon": 139.774,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Title 'snowy morning'; pink dawn sky, snow on the roofs and boats, early traffic on the bridge."
+  }
+ },
+ {
+  "id": "mia-22790",
+  "design_id": "utagawa-kunikazu-snow-at-matsuchiyama",
+  "title": "Snow at Matsuchiyama",
+  "artist": "Utagawa Kunikazu; Publisher: Wakamatsuya Gensuke",
+  "date": "1847–51",
+  "series": "Famous Places in the Eastern Capital (Tōto meisho 東都名所)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/22790",
+  "image_url": "https://img.artsmia.org/web_objects_cache/022000/700/90/22790/mia_37624a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2869,
+   1894
+  ],
+  "crop": [
+   0.017,
+   0.015,
+   0.971,
+   0.971
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#a9a797",
+   "#77817f",
+   "#e1d5ba"
+  ],
+  "colors": {
+   "paper": "#9ca094",
+   "accent_light": "#508da4",
+   "accent_dark": "#508da4",
+   "palette": [
+    "#508da4",
+    "#9ca094",
+    "#91958c",
+    "#969d93",
+    "#847d72",
+    "#e9ddc1"
+   ]
+  },
+  "era": "edo",
+  "group": "r9-winter",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "snowfall": 0.7,
+    "cloudy": 0.3
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "town": 1.0
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "hilly": 0.5,
+     "flat": 0.5
+    },
+    "flags": [
+     "temple_shrine"
+    ]
+   },
+   "place": {
+    "name": "Matsuchiyama Shōten, Asakusa, Edo",
+    "lat": 35.714,
+    "lon": 139.802,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Light flakes on a grey sky, snow on the shrine hill, steps and trees; walkers under umbrellas."
+  }
+ },
+ {
+  "id": "mia-61056",
+  "design_id": "utagawa-hiroshige-hamamatsu-winter-scene",
+  "title": "Hamamatsu, Winter Scene",
+  "artist": "Utagawa Hiroshige; Publisher: Takenouchi Magohachi",
+  "date": "c. 1832–33",
+  "series": "The Fifty-three Stations along the Tōkaidō (Tōkaidō gojūsan tsugi no uchi 東海道五十三次之内), also known as the First Tōkaidō or Hōeidō Tōkaidō",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/61056",
+  "image_url": "https://img.artsmia.org/web_objects_cache/061000/000/50/61056/20020611_mia341_1720_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2749,
+   1775
+  ],
+  "crop": [
+   0.011,
+   0.004,
+   0.98,
+   0.98
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#636e61",
+   "#dfcda9",
+   "#b6ad8e"
+  ],
+  "colors": {
+   "paper": "#dfcaa3",
+   "accent_light": "#55887a",
+   "accent_dark": "#55887a",
+   "palette": [
+    "#dfcaa3",
+    "#668c78",
+    "#68695c",
+    "#cebd97",
+    "#dcc69e",
+    "#b2a78a"
+   ]
+  },
+  "era": "edo",
+  "group": "r9-winter",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 0.7,
+    "cloudy": 0.3
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Hamamatsu (Tōkaidō)",
+    "lat": 34.71,
+    "lon": 137.73,
+    "precision_km": 3
+   },
+   "fuji": false,
+   "evidence": "Title 'winter scene'; porters warming themselves at a bonfire under a bare tree, smoke rising into a pale sky; no snow."
+  }
+ },
+ {
+  "id": "mia-93464",
+  "design_id": "utagawa-hiroshige-bird-on-camellia-branch",
+  "title": "Bird on Camellia Branch",
+  "artist": "Utagawa Hiroshige; Publisher: Sanoya Kihei",
+  "date": "1849–50",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/93464",
+  "image_url": "https://img.artsmia.org/web_objects_cache/093000/400/60/93464/mia_48004a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   3173,
+   4289
+  ],
+  "crop": [
+   0.021,
+   0.014,
+   0.96,
+   0.981
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#827f74",
+   "#ddd0b4",
+   "#e6d7bc"
+  ],
+  "colors": {
+   "paper": "#e6d7bd",
+   "accent_light": "#5a868a",
+   "accent_dark": "#c06553",
+   "palette": [
+    "#e6d7bd",
+    "#383935",
+    "#d0c2a6",
+    "#5a868a",
+    "#e1d4b9",
+    "#6b6457"
+   ]
+  },
+  "era": "edo",
+  "group": "r9-winter",
+  "tags": {
+   "genre": "flora_fauna",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": null,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 0.6,
+    "spring": 0.4
+   },
+   "seasonal_markers": [],
+   "environment": null,
+   "place": null,
+   "fuji": false,
+   "evidence": "Grey starling on a flowering red camellia branch under a blue sky band. Camellias flower from winter into early spring."
+  }
+ },
+ {
+  "id": "mia-22758",
+  "design_id": "yamada-h-gyoku-white-camellia",
+  "title": "White Camellia",
+  "artist": "Yamada Hōgyoku",
+  "date": "1830s",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/22758",
+  "image_url": "https://img.artsmia.org/web_objects_cache/022000/700/50/22758/mia_46104a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2467,
+   1975
+  ],
+  "crop": [
+   0.013,
+   0.004,
+   0.981,
+   0.989
+  ],
+  "rotation": 0,
+  "crop_shape": "fan",
+  "palette": [
+   "#e5bf9f",
+   "#e1d2b3",
+   "#d1ac8b"
+  ],
+  "colors": {
+   "paper": "#e2d4b6",
+   "accent_light": "#88775e",
+   "accent_dark": "#e5b291",
+   "palette": [
+    "#e5b291",
+    "#e2d4b6",
+    "#e9c2a3",
+    "#e5b998",
+    "#e8bb9b",
+    "#e6c09f"
+   ]
+  },
+  "era": "edo",
+  "group": "r9-winter",
+  "tags": {
+   "genre": "flora_fauna",
+   "weather": null,
+   "wind": null,
+   "snow_ground": null,
+   "time_of_day": null,
+   "moon": false,
+   "season": {
+    "winter": 0.6,
+    "spring": 0.4
+   },
+   "seasonal_markers": [],
+   "environment": null,
+   "place": null,
+   "fuji": false,
+   "evidence": "Fan print of a single white camellia on a pink ground; camellia flowers winter to early spring."
+  }
+ },
+ {
+  "id": "mia-62353",
+  "design_id": "it-shinsui-rainy-season",
+  "title": "Rainy Season",
+  "artist": "Itō Shinsui; Publisher: Watanabe Shōzaburō",
+  "date": "November 1919",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/62353",
+  "image_url": "https://img.artsmia.org/web_objects_cache/062000/300/50/62353/mia_607954_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   7128,
+   5222
+  ],
+  "crop": [
+   0.02,
+   0.031,
+   0.961,
+   0.939
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#538367",
+   "#7f9f7a",
+   "#bbb490"
+  ],
+  "colors": {
+   "paper": "#c1b395",
+   "accent_light": "#347b67",
+   "accent_dark": "#498a77",
+   "palette": [
+    "#c1b395",
+    "#a2a777",
+    "#347b67",
+    "#60987f",
+    "#69835c",
+    "#768f67"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-weather",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "rain": 0.6,
+    "drizzle": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "summer": 1.0
+   },
+   "seasonal_markers": [
+    "willow_green"
+   ],
+   "environment": {
+    "settlement": {
+     "rural": 1.0
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Title 'rainy season' (tsuyu); fine vertical rain over green willows and a river bank."
+  }
+ },
+ {
+  "id": "mia-62360",
+  "design_id": "it-shinsui-before-a-thunderstorm",
+  "title": "Before a Thunderstorm",
+  "artist": "Itō Shinsui; Publisher: Watanabe Shōzaburō",
+  "date": "March 1920",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/62360",
+  "image_url": "https://img.artsmia.org/web_objects_cache/062000/300/60/62360/mia_44776a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1981,
+   2708
+  ],
+  "crop": [
+   0.009,
+   0.017,
+   0.975,
+   0.963
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#6f7359",
+   "#a5a27c",
+   "#d0c6ad"
+  ],
+  "colors": {
+   "paper": "#d8cab0",
+   "accent_light": "#7a8855",
+   "accent_dark": "#7a8855",
+   "palette": [
+    "#d8cab0",
+    "#7a8855",
+    "#968b71",
+    "#aea386",
+    "#b9b696",
+    "#b3ae8f"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-weather",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "storm": 0.6,
+    "cloudy": 0.4
+   },
+   "wind": 0.5,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "summer": 0.5,
+    "autumn": 0.5
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Title 'before a thunderstorm'; dark grey clouds, wind bending millet and cockscomb."
+  }
+ },
+ {
+  "id": "mia-136744",
+  "design_id": "takahashi-sh-tei-men-moving-a-cart-at-night",
+  "title": "Men moving a cart at night",
+  "artist": "Takahashi Shōtei; Publisher: Shōbidō",
+  "date": "1930s",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/136744",
+  "image_url": "https://img.artsmia.org/web_objects_cache/136000/700/40/136744/mia_202008100307_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2000,
+   1457
+  ],
+  "crop": [
+   0.008,
+   0.016,
+   0.986,
+   0.977
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#3d4e64",
+   "#53728a",
+   "#a1aaa4"
+  ],
+  "colors": {
+   "paper": "#dfc9ac",
+   "accent_light": "#4a7496",
+   "accent_dark": "#4a7496",
+   "palette": [
+    "#4d5e70",
+    "#7c969d",
+    "#dfc9ac",
+    "#405269",
+    "#6b8f9f",
+    "#4a7496"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-weather",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 0.6,
+    "cloudy": 0.4
+   },
+   "wind": 0.3,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "night": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Blue night; two men haul a lantern-lit cart past a windblown palm. No moon or season cue."
+  }
+ },
+ {
+  "id": "mia-32486",
+  "design_id": "tsuchiya-k-itsu-morigasaki-coast",
+  "title": "Morigasaki Coast",
+  "artist": "Tsuchiya Kōitsu; Publisher: Kawaguchi Jirō; Carver: Maeda Kentarō; Printer: Komatsu Wasankichi",
+  "date": "c. 1928–1930",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/32486",
+  "image_url": "https://img.artsmia.org/web_objects_cache/032000/400/80/32486/mia_47972a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4915,
+   3561
+  ],
+  "crop": [
+   0.004,
+   0.004,
+   0.962,
+   0.985
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#618081",
+   "#314f57",
+   "#cdc7b4"
+  ],
+  "colors": {
+   "paper": "#ded0ba",
+   "accent_light": "#18404f",
+   "accent_dark": "#54767a",
+   "palette": [
+    "#ded0ba",
+    "#54767a",
+    "#607e7f",
+    "#18404f",
+    "#202d31",
+    "#2d5560"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-weather",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.6,
+    "cloudy": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "night": 1.0
+   },
+   "moon": true,
+   "season": {
+    "autumn": 0.6,
+    "summer": 0.4
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": null,
+    "water": {
+     "sea": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Morigasaki coast, Ōta, Tokyo",
+    "lat": 35.565,
+    "lon": 139.75,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "Half moon behind thin cloud over a calm bay; fishermen with a lamp on a net boat."
+  }
+ },
+ {
+  "id": "mia-117502",
+  "design_id": "yoshida-hiroshi-self-published-sarusawa-pond",
+  "title": "Sarusawa Pond",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1933",
+  "series": "Untitled series known as Kansai District",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/117502",
+  "image_url": "https://img.artsmia.org/web_objects_cache/117000/500/00/117502/mia_7007167_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4957,
+   7092
+  ],
+  "crop": [
+   0.02,
+   0.01,
+   0.953,
+   0.98
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#84857e",
+   "#c1b2a0",
+   "#e7dccd"
+  ],
+  "colors": {
+   "paper": "#e1d5c1",
+   "accent_light": "#626566",
+   "accent_dark": "#626566",
+   "palette": [
+    "#e1d5c1",
+    "#8e9590",
+    "#6b7170",
+    "#c7b6a3",
+    "#94958d",
+    "#f7f1e8"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-weather",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "mist": 0.6,
+    "cloudy": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "spring": 0.6,
+    "summer": 0.4
+   },
+   "seasonal_markers": [
+    "willow_green"
+   ],
+   "environment": {
+    "settlement": {
+     "town": 1.0
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "flat": 0.6,
+     "hilly": 0.4
+    },
+    "flags": [
+     "temple_shrine"
+    ]
+   },
+   "place": {
+    "name": "Sarusawa Pond, Nara",
+    "lat": 34.682,
+    "lon": 135.831,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Soft grey haze, the Kōfuku-ji pagoda and willows mirrored in the still pond."
+  }
+ },
+ {
+  "id": "mia-83092",
+  "design_id": "yoshida-hiroshi-self-published-from-the-summit-of-komagatake",
+  "title": "From the Summit of Komagatake",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1928",
+  "series": "The Southern Japan Alps Series (Nihon minami Arupusu shū 日本南アルプス集)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/83092",
+  "image_url": "https://img.artsmia.org/web_objects_cache/083000/000/90/83092/mia_7007108_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   7255,
+   4824
+  ],
+  "crop": [
+   0.02,
+   0.004,
+   0.962,
+   0.971
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#8b8b82",
+   "#bcbaa1",
+   "#e7dbc8"
+  ],
+  "colors": {
+   "paper": "#e6dac4",
+   "accent_light": "#625b56",
+   "accent_dark": "#b2b69a",
+   "palette": [
+    "#e6dac4",
+    "#b2b69a",
+    "#90918b",
+    "#e1d3be",
+    "#6e6c6a",
+    "#dacdb9"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-weather",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.6,
+    "cloudy": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dawn": 0.6,
+    "day": 0.4
+   },
+   "moon": false,
+   "season": {
+    "summer": 0.7,
+    "autumn": 0.3
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Summit of Kai-Komagatake",
+    "lat": 35.758,
+    "lon": 138.237,
+    "precision_km": 1
+   },
+   "fuji": true,
+   "evidence": "Sea of clouds below the summit, pale morning sky, Fuji just above the clouds. Season from the climbing season only."
+  }
+ },
+ {
+  "id": "mia-63283",
+  "design_id": "yoshida-hiroshi-self-published-cryptomeria-avenue",
+  "title": "Cryptomeria Avenue",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1937",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/63283",
+  "image_url": "https://img.artsmia.org/web_objects_cache/063000/200/80/63283/mia_7007079_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4824,
+   7160
+  ],
+  "crop": [
+   0.024,
+   0.02,
+   0.949,
+   0.962
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#5b544f",
+   "#807364",
+   "#d1bfa7"
+  ],
+  "colors": {
+   "paper": "#d4c3a9",
+   "accent_light": "#6c5d53",
+   "accent_dark": "#6c5d53",
+   "palette": [
+    "#d4c3a9",
+    "#977e69",
+    "#5d514b",
+    "#6c645b",
+    "#5e5a55",
+    "#645a52"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-weather",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.6,
+    "cloudy": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 0.6,
+    "day": 0.4
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 0.6,
+     "hilly": 0.4
+    },
+    "flags": [
+     "forest"
+    ]
+   },
+   "place": {
+    "name": "Nikkō cedar avenue",
+    "lat": 36.72,
+    "lon": 139.66,
+    "precision_km": 5
+   },
+   "fuji": false,
+   "evidence": "Warm low light at the end of the tall cedar avenue, a horse cart in the shade."
+  }
+ },
+ {
+  "id": "mia-117493",
+  "design_id": "yoshida-hiroshi-self-published-k-noshima",
+  "title": "Kōnoshima",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1930",
+  "series": "The Inland Sea (Seto naikai 瀬戸内海) [second series]",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/117493",
+  "image_url": "https://img.artsmia.org/web_objects_cache/117000/400/90/117493/mia_7007147_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   7088,
+   4961
+  ],
+  "crop": [
+   0.02,
+   0.036,
+   0.976,
+   0.96
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#706a6c",
+   "#947f7a",
+   "#dfd3c5"
+  ],
+  "colors": {
+   "paper": "#ebe0ce",
+   "accent_light": "#947f7a",
+   "accent_dark": "#9d847c",
+   "palette": [
+    "#9d847c",
+    "#ebe0ce",
+    "#7c7172",
+    "#e4d8c6",
+    "#615f64",
+    "#706b6e"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-weather",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "mist": 0.6,
+    "clear": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 0.5,
+    "night": 0.5
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": null,
+    "water": {
+     "sea": 1.0
+    },
+    "terrain": {
+     "flat": 0.6,
+     "hilly": 0.4
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Kōnoshima, Inland Sea",
+    "lat": 34.49,
+    "lon": 133.53,
+    "precision_km": 5
+   },
+   "fuji": false,
+   "evidence": "Purple haze over the still sea, the island dim behind a junk; lights of a steamer and the shore reflected."
+  }
+ },
+ {
+  "id": "mia-25580",
+  "design_id": "yoshida-hiroshi-self-published-nigatsudo-temple",
+  "title": "Nigatsudo Temple",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1926",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/25580",
+  "image_url": "https://img.artsmia.org/web_objects_cache/025000/500/80/25580/mia_7007099_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4849,
+   7052
+  ],
+  "crop": [
+   0.024,
+   0.004,
+   0.947,
+   0.975
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#56443b",
+   "#5f5247",
+   "#c4c1b5"
+  ],
+  "colors": {
+   "paper": "#e6dbca",
+   "accent_light": "#6d5646",
+   "accent_dark": "#6d5646",
+   "palette": [
+    "#e6dbca",
+    "#5e4d40",
+    "#523f38",
+    "#55433a",
+    "#747c7a",
+    "#5b483c"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-weather",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 0.7,
+    "cloudy": 0.3
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 0.5,
+    "night": 0.5
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "hilly": 1.0
+    },
+    "flags": [
+     "temple_shrine"
+    ]
+   },
+   "place": {
+    "name": "Nigatsu-dō, Tōdai-ji, Nara",
+    "lat": 34.689,
+    "lon": 135.844,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Hanging lanterns lit in the dark gallery, a deep blue evening sky beyond; pilgrims resting."
+  }
+ },
+ {
+  "id": "mia-117520",
+  "design_id": "yoshida-hiroshi-self-published-night-in-the-harbor",
+  "title": "Night in the Harbor",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1938",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/117520",
+  "image_url": "https://img.artsmia.org/web_objects_cache/117000/500/20/117520/mia_7007090_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   7176,
+   4776
+  ],
+  "crop": [
+   0.02,
+   0.027,
+   0.961,
+   0.947
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#5d5045",
+   "#766f5d",
+   "#cabfac"
+  ],
+  "colors": {
+   "paper": "#e0d3bd",
+   "accent_light": "#5d4d45",
+   "accent_dark": "#5d4d45",
+   "palette": [
+    "#e0d3bd",
+    "#857f6b",
+    "#695b4b",
+    "#6c7268",
+    "#5e5447",
+    "#584f44"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-weather",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.5,
+    "cloudy": 0.5
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "night": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "city": 1.0
+    },
+    "water": {
+     "sea": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "A liner lit up at night in the harbour, lights reflected in dark water."
+  }
+ },
+ {
+  "id": "mia-59041",
+  "design_id": "yoshida-hiroshi-self-published-kiso-river",
+  "title": "Kiso River",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1927",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/59041",
+  "image_url": "https://img.artsmia.org/web_objects_cache/059000/000/40/59041/mia_7007102_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   7340,
+   4790
+  ],
+  "crop": [
+   0.019,
+   0.027,
+   0.962,
+   0.948
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#545865",
+   "#af9c8a",
+   "#e2d1bc"
+  ],
+  "colors": {
+   "paper": "#e4d6c2",
+   "accent_light": "#555e6c",
+   "accent_dark": "#555e6c",
+   "palette": [
+    "#e4d6c2",
+    "#535867",
+    "#5d5e68",
+    "#c1a388",
+    "#464c5a",
+    "#d3b69b"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-weather",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.7,
+    "cloudy": 0.3
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 0.6,
+    "dawn": 0.4
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 0.6,
+     "town": 0.4
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "hilly": 0.6,
+     "flat": 0.4
+    },
+    "flags": [
+     "castle"
+    ]
+   },
+   "place": {
+    "name": "Kiso River at Inuyama",
+    "lat": 35.388,
+    "lon": 136.94,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "Inuyama castle on its wooded hill in violet twilight, cormorant boats drawn up on the sandbank."
+  }
+ },
+ {
+  "id": "mia-63341",
+  "design_id": "utagawa-hiroshige-full-moon-over-takanawa",
+  "title": "Full Moon over Takanawa",
+  "artist": "Utagawa Hiroshige",
+  "date": "mid 19th century",
+  "series": "Famous Places in the Eastern Capital (Tōto meisho 東都名所)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/63341",
+  "image_url": "https://img.artsmia.org/web_objects_cache/063000/300/40/63341/mia_41092a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2845,
+   1922
+  ],
+  "crop": [
+   0.007,
+   0.011,
+   0.987,
+   0.983
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#d8ceb5",
+   "#8f9088",
+   "#ded4bc"
+  ],
+  "colors": {
+   "paper": "#d2c7af",
+   "accent_light": "#446b7c",
+   "accent_dark": "#446b7c",
+   "palette": [
+    "#d2c7af",
+    "#dad2ba",
+    "#ded4bc",
+    "#446b7c",
+    "#ded3ba",
+    "#dfd6be"
+   ]
+  },
+  "era": "edo",
+  "group": "r9-weather",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "night": 0.6,
+    "dusk": 0.4
+   },
+   "moon": true,
+   "season": {
+    "autumn": 1.0
+   },
+   "seasonal_markers": [
+    "wild_geese"
+   ],
+   "environment": {
+    "settlement": {
+     "town": 1.0
+    },
+    "water": {
+     "sea": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Takanawa, Edo Bay",
+    "lat": 35.636,
+    "lon": 139.74,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Full moon and a skein of geese over the curving bay, pink streaks of evening cloud."
+  }
+ },
+ {
+  "id": "mia-61638",
+  "design_id": "utagawa-hiroshige-view-of-takanawa-in-moonlight",
+  "title": "View of Takanawa in Moonlight",
+  "artist": "Utagawa Hiroshige; Publisher: Yamamoto Kyūbei",
+  "date": "c. 1844–45",
+  "series": "Famous Places in the Eastern Capital (Tōto meisho 東都名所)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/61638",
+  "image_url": "https://img.artsmia.org/web_objects_cache/061000/600/30/61638/20021016_mia341_2150_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2855,
+   1914
+  ],
+  "crop": [
+   0.004,
+   0.004,
+   0.985,
+   0.992
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#7c817d",
+   "#f8eac7",
+   "#dfd1af"
+  ],
+  "colors": {
+   "paper": "#f8e6be",
+   "accent_light": "#805e59",
+   "accent_dark": "#79a3a9",
+   "palette": [
+    "#f8e6be",
+    "#575e60",
+    "#79a3a9",
+    "#f7e4ba",
+    "#7f7a74",
+    "#bebca9"
+   ]
+  },
+  "era": "edo",
+  "group": "r9-weather",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "night": 0.5,
+    "dusk": 0.5
+   },
+   "moon": true,
+   "season": {
+    "autumn": 0.6,
+    "summer": 0.4
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 1.0
+    },
+    "water": {
+     "sea": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Takanawa, Edo Bay",
+    "lat": 35.636,
+    "lon": 139.74,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Moon rising behind moored ships, lanterns lit at the teahouses along the shore road."
+  }
+ },
+ {
+  "id": "mia-117485",
+  "design_id": "yoshida-hiroshi-self-published-itoigawa-in-the-evening",
+  "title": "Itoigawa in the Evening",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1929",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/117485",
+  "image_url": "https://img.artsmia.org/web_objects_cache/117000/400/80/117485/mia_7007180_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6807,
+   4526
+  ],
+  "crop": [
+   0.194,
+   0.154,
+   0.608,
+   0.682
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#e7dac7",
+   "#9b8d85",
+   "#ece0ce"
+  ],
+  "colors": {
+   "paper": "#b8a998",
+   "accent_light": "#887473",
+   "accent_dark": "#b19f94",
+   "palette": [
+    "#b8a998",
+    "#ddcbb8",
+    "#686060",
+    "#554b4c",
+    "#6f6767",
+    "#96827e"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-weather",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.6,
+    "cloudy": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 0.5,
+    "spring": 0.5
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 1.0
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "flat": 0.6,
+     "mountain": 0.4
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Itoigawa, Niigata",
+    "lat": 37.04,
+    "lon": 137.86,
+    "precision_km": 3
+   },
+   "fuji": false,
+   "evidence": "Snow-covered peaks in violet evening light, reflected with the town in still water."
+  }
+ },
+ {
+  "id": "mia-117508",
+  "design_id": "yoshida-hiroshi-self-published-yoshikawa",
+  "title": "Yoshikawa",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1935",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/117508",
+  "image_url": "https://img.artsmia.org/web_objects_cache/117000/500/00/117508/mia_7007174_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   7034,
+   4790
+  ],
+  "crop": [
+   0.019,
+   0.026,
+   0.962,
+   0.946
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#886f61",
+   "#b9a28c",
+   "#dbccb6"
+  ],
+  "colors": {
+   "paper": "#cdb598",
+   "accent_light": "#897061",
+   "accent_dark": "#977a6b",
+   "palette": [
+    "#cdb598",
+    "#ded1be",
+    "#977a6b",
+    "#c9b196",
+    "#a18572",
+    "#7b6658"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-weather",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.5,
+    "cloudy": 0.5
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 0.6,
+    "day": 0.4
+   },
+   "moon": false,
+   "season": {
+    "spring": 0.6,
+    "winter": 0.4
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 1.0
+    },
+    "water": {
+     "wetland": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Yoshikawa, Saitama",
+    "lat": 35.89,
+    "lon": 139.84,
+    "precision_km": 5
+   },
+   "fuji": false,
+   "evidence": "Bare trees with reddish buds reflected in flooded fields in soft evening light."
+  }
+ },
+ {
+  "id": "mia-117481",
+  "design_id": "yoshida-hiroshi-self-published-fuji-in-the-evening",
+  "title": "Fuji in the Evening",
+  "artist": "Yoshida Hiroshi (self-published); Carver: Maeda Yūjirō",
+  "date": "1928",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/117481",
+  "image_url": "https://img.artsmia.org/web_objects_cache/117000/400/80/117481/mia_7007192_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4518,
+   3264
+  ],
+  "crop": [
+   0.271,
+   0.311,
+   0.463,
+   0.413
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#dac9af",
+   "#b2a492",
+   "#e0d2bb"
+  ],
+  "colors": {
+   "paper": "#c4b39c",
+   "accent_light": "#6e5f56",
+   "accent_dark": "#a39289",
+   "palette": [
+    "#a39289",
+    "#c4b39c",
+    "#877d78",
+    "#6e5f56",
+    "#70635b",
+    "#4f4d4d"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-weather",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 1.0
+    },
+    "water": {
+     "wetland": 0.6,
+     "river": 0.4
+    },
+    "terrain": {
+     "flat": 0.7,
+     "mountain": 0.3
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Suzukawa, Fuji",
+    "lat": 35.15,
+    "lon": 138.7,
+    "precision_km": 3
+   },
+   "fuji": true,
+   "evidence": "Snow-capped Fuji in evening light reflected in wet fields."
+  }
+ },
+ {
+  "id": "mia-117522",
+  "design_id": "yoshida-hiroshi-self-published-benten-torii-at-nezugaseki",
+  "title": "Benten Torii at Nezugaseki",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1939",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/117522",
+  "image_url": "https://img.artsmia.org/web_objects_cache/117000/500/20/117522/mia_7007089_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4764,
+   7050
+  ],
+  "crop": [
+   0.028,
+   0.011,
+   0.968,
+   0.985
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#a39687",
+   "#d4c6b1",
+   "#e6dccc"
+  ],
+  "colors": {
+   "paper": "#e5dac6",
+   "accent_light": "#857d71",
+   "accent_dark": "#998272",
+   "palette": [
+    "#8d8e82",
+    "#e5dac6",
+    "#a9a69c",
+    "#ded3c0",
+    "#beaf9c",
+    "#decfb8"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-weather",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "cloudy": 0.6,
+    "clear": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 1.0
+    },
+    "water": {
+     "sea": 0.5,
+     "river": 0.5
+    },
+    "terrain": {
+     "hilly": 1.0
+    },
+    "flags": [
+     "temple_shrine"
+    ]
+   },
+   "place": {
+    "name": "Benten torii, Nezugaseki",
+    "lat": 38.565,
+    "lon": 139.55,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Great torii over a rocky stream mouth, women crossing the stepping stones under a soft grey sky."
+  }
+ },
+ {
+  "id": "mia-117486",
+  "design_id": "yoshida-hiroshi-self-published-hakuba-and-yarigadake",
+  "title": "Hakuba and Yarigadake",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1929",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/117486",
+  "image_url": "https://img.artsmia.org/web_objects_cache/117000/400/80/117486/mia_7007186_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   5576,
+   4264
+  ],
+  "crop": [
+   0.225,
+   0.252,
+   0.53,
+   0.489
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#d7c8b1",
+   "#ab9e8b",
+   "#ddcfbc"
+  ],
+  "colors": {
+   "paper": "#b5b6a5",
+   "accent_light": "#695547",
+   "accent_dark": "#695547",
+   "palette": [
+    "#b5b6a5",
+    "#695547",
+    "#bdbaa8",
+    "#a8a191",
+    "#928e89",
+    "#7c7776"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-weather",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "spring": 0.7,
+    "winter": 0.3
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 0.6,
+     "rural": 0.4
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": [
+     "forest"
+    ]
+   },
+   "place": {
+    "name": "Hakuba, Nagano",
+    "lat": 36.7,
+    "lon": 137.86,
+    "precision_km": 5
+   },
+   "fuji": false,
+   "evidence": "Snowy Hakuba range behind dark cedars, white blossoming shrubs in the foreground; clear sky."
+  }
+ },
+ {
+  "id": "mia-117466",
+  "design_id": "yoshida-hiroshi-self-published-funatsu",
+  "title": "Funatsu",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1928",
+  "series": "Ten Views of Fuji (Fuji jukkei 富士十景)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/117466",
+  "image_url": "https://img.artsmia.org/web_objects_cache/117000/400/60/117466/mia_7007125_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4722,
+   6966
+  ],
+  "crop": [
+   0.028,
+   0.018,
+   0.946,
+   0.967
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#827268",
+   "#c7b9a8",
+   "#ded6c7"
+  ],
+  "colors": {
+   "paper": "#e2d9ca",
+   "accent_light": "#79665a",
+   "accent_dark": "#a2816a",
+   "palette": [
+    "#e2d9ca",
+    "#cfc7b8",
+    "#848993",
+    "#79665a",
+    "#c8c1b4",
+    "#584b47"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-weather",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.6,
+    "cloudy": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "spring": 1.0
+   },
+   "seasonal_markers": [
+    "cherry_blossom"
+   ],
+   "environment": {
+    "settlement": {
+     "town": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "mountain": 0.6,
+     "hilly": 0.4
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Funatsu, Lake Kawaguchi",
+    "lat": 35.5,
+    "lon": 138.76,
+    "precision_km": 2
+   },
+   "fuji": true,
+   "evidence": "Snowy Fuji over village houses, cherry blossoms in the foreground."
+  }
+ },
+ {
+  "id": "mia-83099",
+  "design_id": "yoshida-hiroshi-self-published-the-horse-turn-back",
+  "title": "The Horse Turn-Back",
+  "artist": "Yoshida Hiroshi (self-published); Carver: Maeda Yūjirō",
+  "date": "1928",
+  "series": "Ten Views of Fuji (Fuji jukkei 富士十景)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/83099",
+  "image_url": "https://img.artsmia.org/web_objects_cache/083000/000/90/83099/mia_7007127_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4773,
+   7255
+  ],
+  "crop": [
+   0.029,
+   0.013,
+   0.944,
+   0.971
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#584f4e",
+   "#dccfbc",
+   "#907f74"
+  ],
+  "colors": {
+   "paper": "#e1d4c1",
+   "accent_light": "#634b43",
+   "accent_dark": "#be9d87",
+   "palette": [
+    "#e1d4c1",
+    "#5a5250",
+    "#be9d87",
+    "#524b4a",
+    "#51515e",
+    "#574d4a"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-weather",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "cloudy": 0.6,
+    "clear": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 0.6,
+    "day": 0.4
+   },
+   "moon": false,
+   "season": {
+    "summer": 0.8,
+    "autumn": 0.2
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Umagaeshi, Mount Fuji",
+    "lat": 35.4,
+    "lon": 138.76,
+    "precision_km": 3
+   },
+   "fuji": true,
+   "evidence": "Pilgrims and horses resting at the horse turn-back; dark Fuji under towering pink evening clouds. Climbing season."
+  }
+ },
+ {
+  "id": "mia-58314",
+  "design_id": "yoshida-hiroshi-self-published-morning-on-tsurugisan",
+  "title": "Morning on Tsurugisan",
+  "artist": "Yoshida Hiroshi (self-published); Carver: Maeda Yūjirō",
+  "date": "1926",
+  "series": "Twelve Scenes in the Japan Alps (Nihon Arupusu jūnidai no uchi 日本アルプス十二題の内)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/58314",
+  "image_url": "https://img.artsmia.org/web_objects_cache/058000/300/10/58314/mia_7007113_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4824,
+   7157
+  ],
+  "crop": [
+   0.03,
+   0.004,
+   0.946,
+   0.987
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#6b5e66",
+   "#d0b69f",
+   "#e6d9c3"
+  ],
+  "colors": {
+   "paper": "#e6d7c0",
+   "accent_light": "#856366",
+   "accent_dark": "#ba8e89",
+   "palette": [
+    "#e6d7c0",
+    "#584c4e",
+    "#c9aa8e",
+    "#3d3c4c",
+    "#595968",
+    "#d6bea7"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-weather",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.6,
+    "cloudy": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dawn": 0.8,
+    "day": 0.2
+   },
+   "moon": false,
+   "season": {
+    "summer": 0.8,
+    "autumn": 0.2
+   },
+   "seasonal_markers": [
+    "lingering_snow"
+   ],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Tsurugi-dake, Northern Alps",
+    "lat": 36.62,
+    "lon": 137.62,
+    "precision_km": 3
+   },
+   "fuji": false,
+   "evidence": "Red alpenglow on Tsurugi's snow gullies at dawn, a tent below; billowing clouds."
+  }
+ },
+ {
+  "id": "mia-83119",
+  "design_id": "yoshida-hiroshi-self-published-goshikigahara",
+  "title": "Goshikigahara",
+  "artist": "Yoshida Hiroshi (self-published); Carver: Murakami 村上",
+  "date": "1926",
+  "series": "Twelve Scenes in the Japan Alps (Nihon Arupusu jūnidai no uchi 日本アルプス十二題の内)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/83119",
+  "image_url": "https://img.artsmia.org/web_objects_cache/083000/100/10/83119/mia_7007117_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   7527,
+   4839
+  ],
+  "crop": [
+   0.029,
+   0.027,
+   0.955,
+   0.949
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#b5a59f",
+   "#7e737b",
+   "#e8decf"
+  ],
+  "colors": {
+   "paper": "#a2989c",
+   "accent_light": "#48496a",
+   "accent_dark": "#b58c88",
+   "palette": [
+    "#a2989c",
+    "#b58c88",
+    "#cab1a0",
+    "#8c878c",
+    "#e8ddcd",
+    "#f1e8d7"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-weather",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "cloudy": 0.5,
+    "clear": 0.5
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 0.6,
+    "day": 0.4
+   },
+   "moon": false,
+   "season": {
+    "summer": 1.0
+   },
+   "seasonal_markers": [
+    "lingering_snow"
+   ],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Goshikigahara, Tateyama",
+    "lat": 36.55,
+    "lon": 137.62,
+    "precision_km": 3
+   },
+   "fuji": false,
+   "evidence": "Pink and gold clouds over a dark blue peak, snow patches on the green plateau."
+  }
+ },
+ {
+  "id": "mia-117509",
+  "design_id": "yoshida-hiroshi-self-published-gion-shrine",
+  "title": "Gion Shrine",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1935",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/117509",
+  "image_url": "https://img.artsmia.org/web_objects_cache/117000/500/00/117509/mia_7007175_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4824,
+   7080
+  ],
+  "crop": [
+   0.026,
+   0.02,
+   0.953,
+   0.961
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#876b57",
+   "#b2977e",
+   "#d1c6b2"
+  ],
+  "colors": {
+   "paper": "#d5c7b1",
+   "accent_light": "#89654f",
+   "accent_dark": "#af7f61",
+   "palette": [
+    "#d5c7b1",
+    "#ba9a7f",
+    "#ab8e74",
+    "#b2ac9b",
+    "#b99578",
+    "#6a5e50"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-weather",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 0.6,
+    "cloudy": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "city": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": [
+     "temple_shrine"
+    ]
+   },
+   "place": {
+    "name": "Yasaka Shrine gate, Kyoto",
+    "lat": 35.0037,
+    "lon": 135.7785,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Vermilion gate and pines, a mother with a child on her back feeding pigeons; soft pale sky."
+  }
+ },
+ {
+  "id": "mia-82371",
+  "design_id": "yoshida-hiroshi-self-published-glittering-sea",
+  "title": "Glittering Sea",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1926",
+  "series": "The Inland Sea Series (Seto naikai shū 瀬戸内海集)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/82371",
+  "image_url": "https://img.artsmia.org/web_objects_cache/082000/300/70/82371/mia_7007120_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4790,
+   7170
+  ],
+  "crop": [
+   0.028,
+   0.019,
+   0.947,
+   0.962
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#beae90",
+   "#727b73",
+   "#ded2bd"
+  ],
+  "colors": {
+   "paper": "#e1d6c4",
+   "accent_light": "#385e6f",
+   "accent_dark": "#385e6f",
+   "palette": [
+    "#e1d6c4",
+    "#385e6f",
+    "#929986",
+    "#cfbb9c",
+    "#b8ad8f",
+    "#735f51"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-weather",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.7,
+    "cloudy": 0.3
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.6,
+    "dusk": 0.4
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": null,
+    "water": {
+     "sea": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Sun glinting on the sea through haze behind three sailing boats."
+  }
+ },
+ {
+  "id": "mia-117480",
+  "design_id": "yoshida-hiroshi-self-published-ohara-beach",
+  "title": "Ohara Beach",
+  "artist": "Yoshida Hiroshi (self-published); Carver: Maeda Yūjirō",
+  "date": "1928",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/117480",
+  "image_url": "https://img.artsmia.org/web_objects_cache/117000/400/80/117480/clark_20151023001532_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   5142,
+   6853
+  ],
+  "crop": [
+   0.012,
+   0.007,
+   0.97,
+   0.982
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#d9bfa3",
+   "#bca48c",
+   "#e6cdb1"
+  ],
+  "colors": {
+   "paper": "#dbc1a5",
+   "accent_light": "#8b7767",
+   "accent_dark": "#8b7767",
+   "palette": [
+    "#dbc1a5",
+    "#e5cbaf",
+    "#d3ba9d",
+    "#a48d7b",
+    "#d8bea2",
+    "#c6ae94"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-weather",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "mist": 0.5,
+    "clear": 0.5
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "sea": 1.0
+    },
+    "terrain": {
+     "flat": 0.6,
+     "hilly": 0.4
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Ōhara beach, Bōsō",
+    "lat": 35.25,
+    "lon": 140.39,
+    "precision_km": 3
+   },
+   "fuji": false,
+   "evidence": "Silvery haze over a glittering sea and rocks; monochrome light."
+  }
+ },
+ {
+  "id": "mia-117495",
+  "design_id": "yoshida-hiroshi-self-published-a-calm-day",
+  "title": "A Calm Day",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1930",
+  "series": "The Inland Sea (Seto naikai 瀬戸内海) [second series]",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/117495",
+  "image_url": "https://img.artsmia.org/web_objects_cache/117000/400/90/117495/mia_7007150_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6983,
+   4858
+  ],
+  "crop": [
+   0.022,
+   0.029,
+   0.968,
+   0.944
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#656e6b",
+   "#dcceb5",
+   "#97998c"
+  ],
+  "colors": {
+   "paper": "#ddceb5",
+   "accent_light": "#4c6572",
+   "accent_dark": "#677d7f",
+   "palette": [
+    "#748784",
+    "#ddceb5",
+    "#ccc2a8",
+    "#4c6572",
+    "#8b9287",
+    "#817c6b"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-weather",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.8,
+    "cloudy": 0.2
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 0.6,
+     "town": 0.4
+    },
+    "water": {
+     "sea": 1.0
+    },
+    "terrain": {
+     "hilly": 1.0
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Calm blue bay among hills and islands, a village and boats in the foreground; clear sky."
+  }
+ },
+ {
+  "id": "mia-62370",
+  "design_id": "yoshida-hiroshi-self-published-small-town-in-ch-goku-distric",
+  "title": "Small Town in Chūgoku District",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1933",
+  "series": "Untitled series known as Kansai District",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/62370",
+  "image_url": "https://img.artsmia.org/web_objects_cache/062000/300/70/62370/mia_7007164_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   7051,
+   4841
+  ],
+  "crop": [
+   0.022,
+   0.03,
+   0.961,
+   0.946
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#756b58",
+   "#a49985",
+   "#ddd4c3"
+  ],
+  "colors": {
+   "paper": "#e2d6c2",
+   "accent_light": "#5f5646",
+   "accent_dark": "#5f5646",
+   "palette": [
+    "#e2d6c2",
+    "#bdb9ab",
+    "#81745e",
+    "#736651",
+    "#a38c72",
+    "#5f5646"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-weather",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "cloudy": 0.6,
+    "clear": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.6,
+    "dusk": 0.4
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 1.0
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "flat": 0.6,
+     "hilly": 0.4
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "White-walled houses by a quiet inlet under a soft grey sky."
+  }
+ },
+ {
+  "id": "mia-61739",
+  "design_id": "utagawa-hiroshige-ii-clearing-weather-at-awazu",
+  "title": "Clearing Weather at Awazu",
+  "artist": "Utagawa Hiroshige II",
+  "date": "February 1859",
+  "series": "Eight Views of Ōmi (Ōmi hakkei)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/61739",
+  "image_url": "https://img.artsmia.org/web_objects_cache/061000/700/30/61739/mia_34666a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2699,
+   1732
+  ],
+  "crop": [
+   0.007,
+   0.008,
+   0.987,
+   0.988
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#688166",
+   "#9fb5a2",
+   "#e9dfc3"
+  ],
+  "colors": {
+   "paper": "#ede4c8",
+   "accent_light": "#589275",
+   "accent_dark": "#589275",
+   "palette": [
+    "#ede4c8",
+    "#79b1ac",
+    "#7e9469",
+    "#627153",
+    "#589275",
+    "#9a9977"
+   ]
+  },
+  "era": "edo",
+  "group": "r9-weather",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.7,
+    "cloudy": 0.3
+   },
+   "wind": 0.4,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 1.0
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "flat": 0.6,
+     "hilly": 0.4
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Awazu, Lake Biwa",
+    "lat": 34.98,
+    "lon": 135.9,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "Title 'clearing weather'; pines leaning in the wind along the shore, sails on the lake, clear sky."
+  }
+ },
+ {
+  "id": "mia-64344",
+  "design_id": "utagawa-hiroshige-ii-weather-clearing-at-sekiya-village",
+  "title": "Weather Clearing at Sekiya Village",
+  "artist": "Utagawa Hiroshige II; Publisher: Hiranoya Shinzō",
+  "date": "1861, 11th lunar month",
+  "series": "Eight Views of the Sumida River (Sumidagawa hakkei)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/64344",
+  "image_url": "https://img.artsmia.org/web_objects_cache/064000/300/40/64344/mia_35426a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1796,
+   2651
+  ],
+  "crop": [
+   0.008,
+   0.009,
+   0.988,
+   0.986
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#5a6058",
+   "#d3d7c4",
+   "#8ba08c"
+  ],
+  "colors": {
+   "paper": "#efe6c6",
+   "accent_light": "#091837",
+   "accent_dark": "#6ea489",
+   "palette": [
+    "#4d574b",
+    "#efe6c6",
+    "#8b786b",
+    "#cad1c2",
+    "#5c7260",
+    "#747367"
+   ]
+  },
+  "era": "edo",
+  "group": "r9-weather",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 0.7,
+    "cloudy": 0.3
+   },
+   "wind": 0.2,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.7,
+    "dusk": 0.3
+   },
+   "moon": false,
+   "season": {
+    "summer": 0.6,
+    "spring": 0.4
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 1.0
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": [
+     "bridge"
+    ]
+   },
+   "place": {
+    "name": "Sekiya village, Senju",
+    "lat": 35.76,
+    "lon": 139.81,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "Title 'clearing weather'; woman and child on a bridge, swallows over green fields, a lone pine."
+  }
+ },
+ {
+  "id": "mia-91660",
+  "design_id": "ohara-sh-son-owl",
+  "title": "Owl",
+  "artist": "Ohara Shōson",
+  "date": "c. 1928–1930",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/91660",
+  "image_url": "https://img.artsmia.org/web_objects_cache/091000/600/60/91660/mia_49076a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   3636,
+   3444
+  ],
+  "crop": [
+   0.011,
+   0.011,
+   0.978,
+   0.977
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#dfded5",
+   "#e3e2da",
+   "#adb0a7"
+  ],
+  "colors": {
+   "paper": "#dedcd2",
+   "accent_light": "#496e68",
+   "accent_dark": "#496e68",
+   "palette": [
+    "#dedcd2",
+    "#e1e1d8",
+    "#e2e2da",
+    "#c7c9c2",
+    "#e3e3db",
+    "#496e68"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-weather",
+  "tags": {
+   "genre": "flora_fauna",
+   "weather": {
+    "clear": 0.6,
+    "cloudy": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": null,
+   "time_of_day": {
+    "night": 0.8,
+    "dusk": 0.2
+   },
+   "moon": true,
+   "season": {
+    "autumn": 0.6,
+    "summer": 0.4
+   },
+   "seasonal_markers": [],
+   "environment": null,
+   "place": null,
+   "fuji": false,
+   "evidence": "Scops owl on a branch with ivy in front of a pale full moon."
+  }
+ },
+ {
+  "id": "mia-91657",
+  "design_id": "ohara-sh-son-geese-in-flight",
+  "title": "Geese in Flight",
+  "artist": "Ohara Shōson",
+  "date": "c. 1928–1930",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/91657",
+  "image_url": "https://img.artsmia.org/web_objects_cache/091000/600/50/91657/mia_49070a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   3586,
+   3432
+  ],
+  "crop": [
+   0.01,
+   0.007,
+   0.982,
+   0.987
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#e2e0d7",
+   "#eae6db",
+   "#aab0a9"
+  ],
+  "colors": {
+   "paper": "#e7e4da",
+   "accent_light": "#4d4942",
+   "accent_dark": "#4d4942",
+   "palette": [
+    "#e7e4da",
+    "#e6e1d6",
+    "#a7b8b5",
+    "#d7dad2",
+    "#4d4942",
+    "#d2d5cc"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-weather",
+  "tags": {
+   "genre": "flora_fauna",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": null,
+   "time_of_day": {
+    "night": 1.0
+   },
+   "moon": true,
+   "season": {
+    "autumn": 1.0
+   },
+   "seasonal_markers": [
+    "wild_geese"
+   ],
+   "environment": null,
+   "place": null,
+   "fuji": false,
+   "evidence": "Two geese in flight across a large pale moon."
+  }
+ },
+ {
+  "id": "mia-81091",
+  "design_id": "ohara-sh-son-fox-by-the-moonlit-water",
+  "title": "Fox by the Moonlit Water",
+  "artist": "Ohara Shōson; Publisher: Kawaguchi Jirō",
+  "date": "c. 1928–1930",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/81091",
+  "image_url": "https://img.artsmia.org/web_objects_cache/081000/000/90/81091/mia_40396a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2544,
+   1830
+  ],
+  "crop": [
+   0.007,
+   0.021,
+   0.985,
+   0.959
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#777463",
+   "#b0b396",
+   "#cfceac"
+  ],
+  "colors": {
+   "paper": "#97a492",
+   "accent_light": "#718b87",
+   "accent_dark": "#bd8e5b",
+   "palette": [
+    "#bcc0a3",
+    "#6e7a72",
+    "#d3d0ad",
+    "#626358",
+    "#bec5a8",
+    "#97a492"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-weather",
+  "tags": {
+   "genre": "flora_fauna",
+   "weather": {
+    "clear": 0.7,
+    "mist": 0.3
+   },
+   "wind": 0.0,
+   "snow_ground": null,
+   "time_of_day": {
+    "dusk": 0.6,
+    "night": 0.4
+   },
+   "moon": true,
+   "season": {
+    "autumn": 0.6,
+    "summer": 0.4
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": null,
+    "water": {
+     "wetland": 1.0
+    },
+    "terrain": null,
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Fox stepping through reeds at the water's edge under a crescent moon; misty dusk light."
+  }
+ },
+ {
+  "id": "mia-91654",
+  "design_id": "ohara-sh-son-two-birds-on-reeds",
+  "title": "Two Birds on Reeds",
+  "artist": "Ohara Shōson",
+  "date": "c. 1928–1930",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/91654",
+  "image_url": "https://img.artsmia.org/web_objects_cache/091000/600/50/91654/mia_49064a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   3615,
+   3440
+  ],
+  "crop": [
+   0.013,
+   0.012,
+   0.977,
+   0.98
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#dcd6c8",
+   "#bbb6aa",
+   "#e0dbcc"
+  ],
+  "colors": {
+   "paper": "#dfd9cb",
+   "accent_light": "#787268",
+   "accent_dark": "#787268",
+   "palette": [
+    "#dfd9cb",
+    "#dad3c4",
+    "#e0dbcd",
+    "#e2ddcf",
+    "#c0bdb1",
+    "#b8b7ae"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-winter",
+  "tags": {
+   "genre": "flora_fauna",
+   "weather": null,
+   "wind": null,
+   "snow_ground": null,
+   "time_of_day": null,
+   "moon": false,
+   "season": {
+    "winter": 0.6,
+    "spring": 0.4
+   },
+   "seasonal_markers": [],
+   "environment": null,
+   "place": null,
+   "fuji": false,
+   "evidence": "Two bullfinches on dry reeds against a plain grey ground; bullfinches are winter to early-spring birds."
+  }
+ },
+ {
+  "id": "mia-91650",
+  "design_id": "komori-soseki-ducks-in-water",
+  "title": "Ducks in Water",
+  "artist": "Komori Soseki; Publisher: Kawaguchi Jirō; Carver: Maeda Kentarō; Printer: Komatsu Wasankichi",
+  "date": "c. 1928–1930",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/91650",
+  "image_url": "https://img.artsmia.org/web_objects_cache/091000/600/50/91650/mia_49056a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2937,
+   5118
+  ],
+  "crop": [
+   0.019,
+   0.013,
+   0.964,
+   0.977
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#bacbc6",
+   "#a1a79e",
+   "#d9d9d0"
+  ],
+  "colors": {
+   "paper": "#b8cbc7",
+   "accent_light": "#5b574c",
+   "accent_dark": "#a0c2c0",
+   "palette": [
+    "#b8cbc7",
+    "#b8b9ad",
+    "#d8d8ce",
+    "#b0cac7",
+    "#e2e1d8",
+    "#b3b3a6"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-winter",
+  "tags": {
+   "genre": "flora_fauna",
+   "weather": {
+    "cloudy": 0.6,
+    "drizzle": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": null,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 0.7,
+    "autumn": 0.3
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": null,
+    "water": {
+     "wetland": 0.5,
+     "river": 0.5
+    },
+    "terrain": null,
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Mallards swimming under drooping reeds, fine grey lines in the sky; mallards are winter visitors."
+  }
+ },
+ {
+  "id": "mia-91664",
+  "design_id": "japan-partridges-in-field",
+  "title": "Partridges in Field",
+  "artist": "Unknown artist",
+  "date": "c. 1928–1930",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/91664",
+  "image_url": "https://img.artsmia.org/web_objects_cache/091000/600/60/91664/mia_49084a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   3619,
+   3453
+  ],
+  "crop": [
+   0.015,
+   0.008,
+   0.975,
+   0.983
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#6b7370",
+   "#979994",
+   "#dad4c6"
+  ],
+  "colors": {
+   "paper": "#dcd5c6",
+   "accent_light": "#3f3c38",
+   "accent_dark": "#3f3c38",
+   "palette": [
+    "#6c7d7d",
+    "#dcd5c6",
+    "#ded8c9",
+    "#9b9b96",
+    "#9fa09b",
+    "#8d918d"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-weather",
+  "tags": {
+   "genre": "flora_fauna",
+   "weather": {
+    "clear": 0.6,
+    "cloudy": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": null,
+   "time_of_day": {
+    "night": 1.0
+   },
+   "moon": true,
+   "season": {
+    "autumn": 1.0
+   },
+   "seasonal_markers": [
+    "autumn_grasses"
+   ],
+   "environment": null,
+   "place": null,
+   "fuji": false,
+   "evidence": "Quails among dry grasses on a bank under a dim full moon."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2022-107-823",
+  "design_id": "koizumi-kishio-mentioned-on-object-white-dusk-at-a-mountain-",
+  "title": "White dusk at a mountain lake, ice-fishing for wakasagi fish",
+  "artist": "Koizumi Kishio (mentioned on object); Koizumi Kishio (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-823",
+  "image_url": "https://iiif.micr.io/PBcjQ/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6429,
+   4965
+  ],
+  "crop": [
+   0.004,
+   0.012,
+   0.982,
+   0.984
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#a8a19d",
+   "#59788c",
+   "#cdb89e"
+  ],
+  "colors": {
+   "paper": "#e0c49b",
+   "accent_light": "#1b6081",
+   "accent_dark": "#59788c",
+   "palette": [
+    "#1b6081",
+    "#e0c49b",
+    "#145c7f",
+    "#91919b",
+    "#c1af9d",
+    "#8d8c97"
+   ]
+  },
+  "era": "modern",
+  "group": "r9-koizumi-fuji",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 0.6,
+    "cloudy": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "dusk": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Fuji Five Lakes (frozen lake)",
+    "lat": 35.45,
+    "lon": 138.85,
+    "precision_km": 10
+   },
+   "fuji": true,
+   "evidence": "Ice-fishers squatting at holes on a white frozen lake below a grey-violet Fuji; deep blue sky with a yellow streak of dusk."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2022-107-818",
+  "design_id": "koizumi-kishio-mentioned-on-object-wind-on-mount-fuji",
+  "title": "Wind on Mount Fuji",
+  "artist": "Koizumi Kishio (mentioned on object); Koizumi Kishio (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-818",
+  "image_url": "https://iiif.micr.io/QorMU/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6480,
+   4988
+  ],
+  "crop": [
+   0.009,
+   0.01,
+   0.978,
+   0.969
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#7b8d79",
+   "#e5cda4",
+   "#78b1a5"
+  ],
+  "colors": {
+   "paper": "#e8d5b8",
+   "accent_light": "#2fa7af",
+   "accent_dark": "#2fa7af",
+   "palette": [
+    "#2fa7af",
+    "#e8d5b8",
+    "#bb9a6b",
+    "#e4d4b7",
+    "#e0b676",
+    "#92967a"
+   ]
+  },
+  "era": "modern",
+  "group": "r9-koizumi-fuji",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.6,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "autumn": 0.6,
+    "winter": 0.4
+   },
+   "seasonal_markers": [
+    "rice_harvest"
+   ],
+   "environment": {
+    "settlement": {
+     "rural": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "hilly": 0.6,
+     "mountain": 0.4
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": true,
+   "evidence": "Title 'wind'; snow blown off Fuji's summit in a white plume against a turquoise sky, bare trees, rice-straw stooks by the farmhouses."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2022-107-832",
+  "design_id": "koizumi-kishio-mentioned-on-object-fuji-from-lake-kawaguchi",
+  "title": "Fuji from Lake Kawaguchi",
+  "artist": "Koizumi Kishio (mentioned on object); Koizumi Kishio (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-832",
+  "image_url": "https://iiif.micr.io/vzpBb/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6332,
+   4907
+  ],
+  "crop": [
+   0.004,
+   0.004,
+   0.992,
+   0.992
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#d5c49c",
+   "#b4b29b",
+   "#e0ca9f"
+  ],
+  "colors": {
+   "paper": "#cbbd96",
+   "accent_light": "#778e98",
+   "accent_dark": "#e4c897",
+   "palette": [
+    "#e4c897",
+    "#cbbd96",
+    "#dccba4",
+    "#b8bcac",
+    "#d6c397",
+    "#ccc4a6"
+   ]
+  },
+  "era": "modern",
+  "group": "r9-koizumi-fuji",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.6,
+    "cloudy": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 0.5,
+    "autumn": 0.5
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 1.0
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "mountain": 0.6,
+     "flat": 0.4
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Lake Kawaguchi",
+    "lat": 35.51,
+    "lon": 138.75,
+    "precision_km": 3
+   },
+   "fuji": true,
+   "evidence": "Snow-capped Fuji over the lake under streaks of thin cloud; low sun casting long shadows from stone posts; dry reeds."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2022-107-837",
+  "design_id": "koizumi-kishio-mentioned-on-object-the-coming-and-going-of-w",
+  "title": "The coming and going of white clouds (Devoted Fuji)",
+  "artist": "Koizumi Kishio (mentioned on object); Koizumi Kishio (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-837",
+  "image_url": "https://iiif.micr.io/NQczo/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6285,
+   4885
+  ],
+  "crop": [
+   0.004,
+   0.004,
+   0.992,
+   0.992
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#736b60",
+   "#dcd2ba",
+   "#b9b5a7"
+  ],
+  "colors": {
+   "paper": "#d1cbb5",
+   "accent_light": "#9f7a44",
+   "accent_dark": "#9f7a44",
+   "palette": [
+    "#d1cbb5",
+    "#9f7a44",
+    "#657c9c",
+    "#d6d0ba",
+    "#836944",
+    "#7b5e3e"
+   ]
+  },
+  "era": "modern",
+  "group": "r9-koizumi-fuji",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "cloudy": 0.5,
+    "clear": 0.5
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "autumn": 0.6,
+    "winter": 0.4
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "lake": 0.5,
+     "river": 0.5
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": true,
+   "evidence": "Puffy white clouds drifting across snowy Fuji, golden dry grass and dark reed banks mirrored in still water."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2022-107-834",
+  "design_id": "koizumi-kishio-mentioned-on-object-red-fuji",
+  "title": "Red Fuji",
+  "artist": "Koizumi Kishio (mentioned on object); Koizumi Kishio (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-834",
+  "image_url": "https://iiif.micr.io/oOwQb/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6390,
+   4964
+  ],
+  "crop": [
+   0.004,
+   0.004,
+   0.992,
+   0.992
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#a28a87",
+   "#e2d8bf",
+   "#cad0bf"
+  ],
+  "colors": {
+   "paper": "#d5d5c1",
+   "accent_light": "#80645d",
+   "accent_dark": "#c08a80",
+   "palette": [
+    "#d5d5c1",
+    "#eddabe",
+    "#a17e7b",
+    "#97a1a3",
+    "#80645d",
+    "#b7c8bd"
+   ]
+  },
+  "era": "modern",
+  "group": "r9-koizumi-fuji",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dawn": 1.0
+   },
+   "moon": false,
+   "season": {
+    "summer": 0.6,
+    "autumn": 0.4
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": true,
+   "evidence": "Snowless Fuji lit red by the rising sun, pink streaks of cloud, the cone reflected in a still lake with one small boat. Red Fuji is a late-summer dawn sight."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2022-107-820",
+  "design_id": "koizumi-kishio-mentioned-on-object-fuji-from-abe-river",
+  "title": "Fuji from Abe River",
+  "artist": "Koizumi Kishio (mentioned on object); Koizumi Kishio (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-820",
+  "image_url": "https://iiif.micr.io/UFncm/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6394,
+   4967
+  ],
+  "crop": [
+   0.004,
+   0.018,
+   0.992,
+   0.978
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#b79f78",
+   "#dcc9ac",
+   "#d2b996"
+  ],
+  "colors": {
+   "paper": "#cfbfa9",
+   "accent_light": "#7b8a8b",
+   "accent_dark": "#e3ab64",
+   "palette": [
+    "#cfbfa9",
+    "#d9a765",
+    "#d4c6ae",
+    "#decaab",
+    "#d0a569",
+    "#e2cfb0"
+   ]
+  },
+  "era": "modern",
+  "group": "r9-koizumi-fuji",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.6,
+    "cloudy": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "autumn": 0.6,
+    "winter": 0.4
+   },
+   "seasonal_markers": [
+    "autumn_grasses"
+   ],
+   "environment": {
+    "settlement": {
+     "rural": 1.0
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "flat": 0.6,
+     "hilly": 0.4
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Abe River, Shizuoka",
+    "lat": 34.98,
+    "lon": 138.38,
+    "precision_km": 5
+   },
+   "fuji": true,
+   "evidence": "Golden pampas grass and a bare tree on the bank, the wide river and a small white Fuji under a pale cloudy sky."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2022-107-839",
+  "design_id": "koizumi-kishio-mentioned-on-object-fuji-from-the-town-of-yos",
+  "title": "Fuji from the town of Yoshida",
+  "artist": "Koizumi Kishio (mentioned on object); Koizumi Kishio (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-839",
+  "image_url": "https://iiif.micr.io/mJUQC/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6340,
+   4910
+  ],
+  "crop": [
+   0.004,
+   0.004,
+   0.992,
+   0.992
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#8a8b76",
+   "#afbdaa",
+   "#dfcaa8"
+  ],
+  "colors": {
+   "paper": "#e6d2b2",
+   "accent_light": "#8a8b76",
+   "accent_dark": "#aac0b1",
+   "palette": [
+    "#b7ad7a",
+    "#aac0b1",
+    "#e6d2b2",
+    "#b8c3b2",
+    "#5a6265",
+    "#6f7369"
+   ]
+  },
+  "era": "modern",
+  "group": "r9-koizumi-fuji",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 0.6,
+    "cloudy": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "summer": 1.0
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "hilly": 0.6,
+     "mountain": 0.4
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Fujiyoshida",
+    "lat": 35.487,
+    "lon": 138.807,
+    "precision_km": 2
+   },
+   "fuji": true,
+   "evidence": "Main street with telegraph poles and flags, summer cumulus, a snowless blue Fuji behind; pilgrims and an ox cart."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2022-107-825",
+  "design_id": "koizumi-kishio-mentioned-on-object-skiing-on-mount-fuji",
+  "title": "Skiing on Mount Fuji",
+  "artist": "Koizumi Kishio (mentioned on object); Koizumi Kishio (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-825",
+  "image_url": "https://iiif.micr.io/joJXg/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6379,
+   4885
+  ],
+  "crop": [
+   0.004,
+   0.004,
+   0.992,
+   0.992
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#d7cebc",
+   "#8fa6a7",
+   "#e3d2b9"
+  ],
+  "colors": {
+   "paper": "#dad0bd",
+   "accent_light": "#237596",
+   "accent_dark": "#42889e",
+   "palette": [
+    "#dad0bd",
+    "#d7cab6",
+    "#237596",
+    "#e2d0b5",
+    "#cdc5b5",
+    "#2c7796"
+   ]
+  },
+  "era": "modern",
+  "group": "r9-koizumi-fuji",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.6,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Slopes of Mount Fuji",
+    "lat": 35.36,
+    "lon": 138.73,
+    "precision_km": 8
+   },
+   "fuji": true,
+   "evidence": "Skiers on deep snow, spindrift blowing off the ridges into a deep blue sky."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2022-107-835",
+  "design_id": "koizumi-kishio-mentioned-on-object-fuji-in-early-fresh-snow",
+  "title": "Fuji in early fresh snow",
+  "artist": "Koizumi Kishio (mentioned on object); Koizumi Kishio (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-835",
+  "image_url": "https://iiif.micr.io/POFQJ/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6349,
+   4938
+  ],
+  "crop": [
+   0.004,
+   0.004,
+   0.992,
+   0.992
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#439e9f",
+   "#eedcc1",
+   "#d0d3bf"
+  ],
+  "colors": {
+   "paper": "#eddcc3",
+   "accent_light": "#06a7b3",
+   "accent_dark": "#46989c",
+   "palette": [
+    "#eddcc3",
+    "#6a7579",
+    "#06a7b3",
+    "#c9d4c2",
+    "#eedfc5",
+    "#04a4b0"
+   ]
+  },
+  "era": "modern",
+  "group": "r9-koizumi-fuji",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "autumn": 0.7,
+    "winter": 0.3
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "mountain": 0.6,
+     "hilly": 0.4
+    },
+    "flags": [
+     "forest"
+    ]
+   },
+   "place": null,
+   "fuji": true,
+   "evidence": "Title 'early fresh snow'; brilliant white Fuji against a turquoise sky above yellow autumn trees and dark conifers."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2022-107-819",
+  "design_id": "koizumi-kishio-mentioned-on-object-fuji-from-the-ry-ge-templ",
+  "title": "Fuji from the Ryūge Temple",
+  "artist": "Koizumi Kishio (mentioned on object); Koizumi Kishio (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-819",
+  "image_url": "https://iiif.micr.io/vZBEH/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6447,
+   4990
+  ],
+  "crop": [
+   0.004,
+   0.019,
+   0.99,
+   0.971
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#8c8466",
+   "#ddcba6",
+   "#c6ba85"
+  ],
+  "colors": {
+   "paper": "#dfcaa8",
+   "accent_light": "#8b613d",
+   "accent_dark": "#e8c88f",
+   "palette": [
+    "#c2c7ac",
+    "#8b613d",
+    "#6d7d7b",
+    "#dfcaa8",
+    "#9b996d",
+    "#e7d0ae"
+   ]
+  },
+  "era": "modern",
+  "group": "r9-koizumi-fuji",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 0.5,
+    "autumn": 0.5
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "hilly": 1.0
+    },
+    "flags": [
+     "temple_shrine"
+    ]
+   },
+   "place": {
+    "name": "Ryūge-ji, Shimizu",
+    "lat": 35.008,
+    "lon": 138.49,
+    "precision_km": 1
+   },
+   "fuji": true,
+   "evidence": "Thatched temple hall and pines, shrubs heavy with red fruit, a small white Fuji far off; clear pale sky."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2022-107-817",
+  "design_id": "koizumi-kishio-mentioned-on-object-fuji-in-autumn",
+  "title": "Fuji in Autumn",
+  "artist": "Koizumi Kishio (mentioned on object); Koizumi Kishio (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-817",
+  "image_url": "https://iiif.micr.io/znEqE/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6392,
+   4941
+  ],
+  "crop": [
+   0.004,
+   0.004,
+   0.992,
+   0.992
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#baad87",
+   "#b3d1c7",
+   "#f1ddc1"
+  ],
+  "colors": {
+   "paper": "#efddc1",
+   "accent_light": "#888575",
+   "accent_dark": "#eebc72",
+   "palette": [
+    "#a3d2cc",
+    "#efddc1",
+    "#ccaa69",
+    "#f5e4ca",
+    "#a2b6a2",
+    "#eebc72"
+   ]
+  },
+  "era": "modern",
+  "group": "r9-koizumi-fuji",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.6,
+    "cloudy": 0.4
+   },
+   "wind": 0.3,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "autumn": 1.0
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "hilly": 0.6,
+     "mountain": 0.4
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": true,
+   "evidence": "Title 'autumn'; bare branches and orange persimmon leaves before a snowy Fuji, pink streaks of cloud in a blue sky."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2022-107-828",
+  "design_id": "koizumi-kishio-mentioned-on-object-fuji-and-strawberries-on-",
+  "title": "Fuji and strawberries on stone walls",
+  "artist": "Koizumi Kishio (mentioned on object); Koizumi Kishio (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-828",
+  "image_url": "https://iiif.micr.io/AdEMB/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6321,
+   4893
+  ],
+  "crop": [
+   0.004,
+   0.004,
+   0.992,
+   0.992
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#848462",
+   "#c5ba88",
+   "#ddc08e"
+  ],
+  "colors": {
+   "paper": "#ddc6a1",
+   "accent_light": "#969262",
+   "accent_dark": "#c5a461",
+   "palette": [
+    "#ddc6a1",
+    "#c5a461",
+    "#969262",
+    "#c3c6b0",
+    "#cfb66e",
+    "#4a605a"
+   ]
+  },
+  "era": "modern",
+  "group": "r9-koizumi-fuji",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 0.6,
+    "spring": 0.4
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 1.0
+    },
+    "water": {
+     "sea": 1.0
+    },
+    "terrain": {
+     "hilly": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Kunōzan coast, Shizuoka",
+    "lat": 34.965,
+    "lon": 138.47,
+    "precision_km": 2
+   },
+   "fuji": true,
+   "evidence": "A woman picking strawberries from sloping stone walls above a calm green sea; Fuji faint in the haze. Ishigaki strawberries ripen from winter into spring."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2022-107-829",
+  "design_id": "koizumi-kishio-mentioned-on-object-fuji-from-enzan",
+  "title": "Fuji from Enzan",
+  "artist": "Koizumi Kishio (mentioned on object); Koizumi Kishio (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-829",
+  "image_url": "https://iiif.micr.io/rPkaN/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6853,
+   5261
+  ],
+  "crop": [
+   0.026,
+   0.033,
+   0.951,
+   0.933
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#8b9584",
+   "#c7cbbf",
+   "#e0d8c4"
+  ],
+  "colors": {
+   "paper": "#d0d4c5",
+   "accent_light": "#8c8c6a",
+   "accent_dark": "#93afb4",
+   "palette": [
+    "#d0d4c5",
+    "#737d67",
+    "#d1d2c1",
+    "#ead8bf",
+    "#b2a06d",
+    "#aec1be"
+   ]
+  },
+  "era": "modern",
+  "group": "r9-koizumi-fuji",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "town": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "mountain": 0.5,
+     "hilly": 0.5
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Enzan, Kōshū",
+    "lat": 35.7,
+    "lon": 138.73,
+    "precision_km": 3
+   },
+   "fuji": true,
+   "evidence": "Snow in the lanes between roofs, bare willows, blue mountain ranges and a small white Fuji; clear pale sky."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2022-107-826",
+  "design_id": "koizumi-kishio-mentioned-on-object-shadow-of-fuji-at-the-eig",
+  "title": "Shadow of Fuji, at the eighth station",
+  "artist": "Koizumi Kishio (mentioned on object); Koizumi Kishio (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-826",
+  "image_url": "https://iiif.micr.io/ezrQQ/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6853,
+   5271
+  ],
+  "crop": [
+   0.035,
+   0.041,
+   0.937,
+   0.917
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#ccc4ac",
+   "#9e8a7b",
+   "#ddceb2"
+  ],
+  "colors": {
+   "paper": "#cac2b2",
+   "accent_light": "#69524d",
+   "accent_dark": "#ddac86",
+   "palette": [
+    "#cac2b2",
+    "#d9c9b7",
+    "#d0c2b4",
+    "#ddac86",
+    "#decdb2",
+    "#69524d"
+   ]
+  },
+  "era": "modern",
+  "group": "r9-koizumi-fuji",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dawn": 1.0
+   },
+   "moon": false,
+   "season": {
+    "summer": 1.0
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Eighth station, Mount Fuji",
+    "lat": 35.37,
+    "lon": 138.73,
+    "precision_km": 2
+   },
+   "fuji": true,
+   "evidence": "Climbers at a hut watch Fuji's triangular shadow cast across a sea of clouds; orange and pink dawn band. Climbing season."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2022-107-838",
+  "design_id": "koizumi-kishio-mentioned-on-object-fuji-seen-from-the-taisek",
+  "title": "Fuji seen from the Taiseki Temple",
+  "artist": "Koizumi Kishio (mentioned on object); Koizumi Kishio (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-838",
+  "image_url": "https://iiif.micr.io/ESBYh/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6862,
+   5261
+  ],
+  "crop": [
+   0.029,
+   0.042,
+   0.929,
+   0.915
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#aa7660",
+   "#b7baaa",
+   "#dac7ac"
+  ],
+  "colors": {
+   "paper": "#c3b6a4",
+   "accent_light": "#ac4e3e",
+   "accent_dark": "#ac4e3e",
+   "palette": [
+    "#ac4e3e",
+    "#c3b6a4",
+    "#dbc8ad",
+    "#c7bba8",
+    "#d0c1ab",
+    "#ba8a56"
+   ]
+  },
+  "era": "modern",
+  "group": "r9-koizumi-fuji",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "autumn": 0.5,
+    "winter": 0.5
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 0.6,
+     "mountain": 0.4
+    },
+    "flags": [
+     "temple_shrine"
+    ]
+   },
+   "place": {
+    "name": "Taiseki-ji, Fujinomiya",
+    "lat": 35.3,
+    "lon": 138.59,
+    "precision_km": 1
+   },
+   "fuji": true,
+   "evidence": "Red temple pillars frame brown fields and a snow-capped Fuji above a bank of white cloud."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2022-107-305",
+  "design_id": "koizumi-kishio-mentioned-on-object-gemeentehuis-van-tokyo-no",
+  "title": "Tokyo City Hall, no. 76",
+  "artist": "Koizumi Kishio (mentioned on object); Koizumi Kishio (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-305",
+  "image_url": "https://iiif.micr.io/bqUFH/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   5244,
+   6817
+  ],
+  "crop": [
+   0.035,
+   0.03,
+   0.961,
+   0.938
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#a48f6f",
+   "#e0c491",
+   "#eed47b"
+  ],
+  "colors": {
+   "paper": "#e4c7a1",
+   "accent_light": "#a17256",
+   "accent_dark": "#eed266",
+   "palette": [
+    "#eed266",
+    "#e4c7a1",
+    "#eed064",
+    "#b5ab94",
+    "#75756b",
+    "#d8c1a0"
+   ]
+  },
+  "era": "modern",
+  "group": "r9-koizumi-tokyo",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 0.5,
+    "cloudy": 0.5
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 0.6,
+    "dusk": 0.4
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "city": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Tokyo City Hall, Marunouchi",
+    "lat": 35.678,
+    "lon": 139.764,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Snow on the steps, roofs and bare trees before the domed city hall under a flat yellow sky; people in coats."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2022-107-287",
+  "design_id": "koizumi-kishio-mentioned-on-object-autumn-colours-at-the-moa",
+  "title": "Autumn colours at the moat before Hanzō Gate, no. 57",
+  "artist": "Koizumi Kishio (mentioned on object); Koizumi Kishio (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-287",
+  "image_url": "https://iiif.micr.io/mVxrc/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   5244,
+   6768
+  ],
+  "crop": [
+   0.035,
+   0.028,
+   0.926,
+   0.943
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#73816c",
+   "#95a072",
+   "#d7ba89"
+  ],
+  "colors": {
+   "paper": "#e7cba6",
+   "accent_light": "#31858d",
+   "accent_dark": "#dea85f",
+   "palette": [
+    "#a29f65",
+    "#568a7d",
+    "#a5a46b",
+    "#719073",
+    "#e7cba6",
+    "#31858d"
+   ]
+  },
+  "era": "modern",
+  "group": "r9-koizumi-tokyo",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "autumn": 1.0
+   },
+   "seasonal_markers": [
+    "autumn_maples"
+   ],
+   "environment": {
+    "settlement": {
+     "city": 1.0
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": [
+     "castle"
+    ]
+   },
+   "place": {
+    "name": "Hanzō Gate moat, Imperial Palace",
+    "lat": 35.6855,
+    "lon": 139.7445,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Blazing orange trees on the green embankment of the palace moat; deep blue sky with small clouds."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2022-107-303",
+  "design_id": "koizumi-kishio-mentioned-on-object-the-hagoita-fair-at-the-f",
+  "title": "The hagoita fair at the Fukagawa Hachiman Shrine, no. 74",
+  "artist": "Koizumi Kishio (mentioned on object); Koizumi Kishio (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-303",
+  "image_url": "https://iiif.micr.io/EYraa/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6542,
+   5195
+  ],
+  "crop": [
+   0.019,
+   0.029,
+   0.963,
+   0.942
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#915a58",
+   "#dfbf8c",
+   "#a69a7b"
+  ],
+  "colors": {
+   "paper": "#c3b284",
+   "accent_light": "#b44846",
+   "accent_dark": "#c54947",
+   "palette": [
+    "#c3b284",
+    "#494d56",
+    "#e5cfa1",
+    "#c54947",
+    "#dec08f",
+    "#ad614e"
+   ]
+  },
+  "era": "modern",
+  "group": "r9-koizumi-tokyo",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": null,
+   "wind": null,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "city": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": [
+     "temple_shrine"
+    ]
+   },
+   "place": {
+    "name": "Tomioka Hachiman Shrine, Fukagawa",
+    "lat": 35.6717,
+    "lon": 139.7995,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "December stalls hung with decorated hagoita battledores sold for New Year; shoppers in winter coats. No sky."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2022-107-306",
+  "design_id": "koizumi-kishio-mentioned-on-object-spring-rain-at-hirakawa-g",
+  "title": "Spring rain at Hirakawa Gate, no. 77",
+  "artist": "Koizumi Kishio (mentioned on object); Koizumi Kishio (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-306",
+  "image_url": "https://iiif.micr.io/WFNXM/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6687,
+   5153
+  ],
+  "crop": [
+   0.018,
+   0.033,
+   0.958,
+   0.942
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#d1c0a7",
+   "#aea799",
+   "#dec9ad"
+  ],
+  "colors": {
+   "paper": "#d7c4aa",
+   "accent_light": "#8e908d",
+   "accent_dark": "#8e908d",
+   "palette": [
+    "#d7c4aa",
+    "#d4c3a9",
+    "#a4a096",
+    "#e8d0b0",
+    "#c0b2a1",
+    "#d4c1a8"
+   ]
+  },
+  "era": "modern",
+  "group": "r9-koizumi-tokyo",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "drizzle": 0.6,
+    "rain": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "spring": 1.0
+   },
+   "seasonal_markers": [
+    "willow_green"
+   ],
+   "environment": {
+    "settlement": {
+     "city": 1.0
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": [
+     "castle",
+     "bridge"
+    ]
+   },
+   "place": {
+    "name": "Hirakawa Gate, Imperial Palace",
+    "lat": 35.6895,
+    "lon": 139.7575,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Grey misty rain blurring the gate, bridge and fresh willows reflected in the moat."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2022-107-298",
+  "design_id": "koizumi-kishio-mentioned-on-object-a-snowy-view-on-the-megur",
+  "title": "A snowy view on the Meguro Fudō Hall (revised print), no. 69",
+  "artist": "Koizumi Kishio (mentioned on object); Koizumi Kishio (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-298",
+  "image_url": "https://iiif.micr.io/sSecg/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6704,
+   5247
+  ],
+  "crop": [
+   0.022,
+   0.036,
+   0.951,
+   0.931
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#89756b",
+   "#cbb58f",
+   "#decaac"
+  ],
+  "colors": {
+   "paper": "#dac7aa",
+   "accent_light": "#ac664f",
+   "accent_dark": "#d3b27b",
+   "palette": [
+    "#d3b27b",
+    "#dac7aa",
+    "#ac664f",
+    "#6f7072",
+    "#beb39a",
+    "#decaab"
+   ]
+  },
+  "era": "modern",
+  "group": "r9-koizumi-tokyo",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "snowfall": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "town": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "hilly": 1.0
+    },
+    "flags": [
+     "temple_shrine"
+    ]
+   },
+   "place": {
+    "name": "Meguro Fudō (Ryūsen-ji)",
+    "lat": 35.6266,
+    "lon": 139.7067,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Snow falling past the great lantern and red railings, snow on the trees; visitors with umbrellas climbing to the hall."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2022-107-294",
+  "design_id": "koizumi-kishio-mentioned-on-object-the-riverway-of-a-lumber-",
+  "title": "The riverway of a lumber yard in Fukagawa ward (new design), no. 65",
+  "artist": "Koizumi Kishio (mentioned on object); Koizumi Kishio (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-294",
+  "image_url": "https://iiif.micr.io/HCDFx/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6633,
+   5144
+  ],
+  "crop": [
+   0.015,
+   0.028,
+   0.966,
+   0.952
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#c8b9a2",
+   "#989387",
+   "#dac5a7"
+  ],
+  "colors": {
+   "paper": "#bab09f",
+   "accent_light": "#5a636c",
+   "accent_dark": "#5a636c",
+   "palette": [
+    "#bab09f",
+    "#dec7a6",
+    "#d2c1a5",
+    "#d1c0a4",
+    "#858581",
+    "#bdb2a1"
+   ]
+  },
+  "era": "modern",
+  "group": "r9-koizumi-tokyo",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "snowfall": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "city": 1.0
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Lumber yards, Kiba, Fukagawa",
+    "lat": 35.672,
+    "lon": 139.806,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "Fine snow falling on warehouses, boats and floating logs along a grey canal."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2022-107-315",
+  "design_id": "koizumi-kishio-mentioned-on-object-drying-seaweed-in-mori-no",
+  "title": "Drying seaweed in Ōmori, no. 86",
+  "artist": "Koizumi Kishio (mentioned on object); Koizumi Kishio (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-315",
+  "image_url": "https://iiif.micr.io/TWyrz/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6856,
+   5290
+  ],
+  "crop": [
+   0.033,
+   0.049,
+   0.933,
+   0.913
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#7e7665",
+   "#a89c7c",
+   "#dcc8aa"
+  ],
+  "colors": {
+   "paper": "#e0c7a7",
+   "accent_light": "#4f5f71",
+   "accent_dark": "#ae9161",
+   "palette": [
+    "#ae9161",
+    "#84745d",
+    "#e0c7a7",
+    "#dac6a6",
+    "#a2885f",
+    "#97a499"
+   ]
+  },
+  "era": "modern",
+  "group": "r9-koizumi-tokyo",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 0.6,
+    "cloudy": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 0.7,
+    "spring": 0.3
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 1.0
+    },
+    "water": {
+     "sea": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": [
+     "bridge"
+    ]
+   },
+   "place": {
+    "name": "Ōmori, Tokyo Bay",
+    "lat": 35.585,
+    "lon": 139.735,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "Racks of nori sheets drying in the sun by a wooden bridge; seaweed is harvested and dried in winter."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2022-107-249",
+  "design_id": "koizumi-kishio-mentioned-on-object-autumn-festival-at-the-ya",
+  "title": "Autumn festival at the Yasukuni Shrine, no. 19",
+  "artist": "Koizumi Kishio (mentioned on object); Koizumi Kishio (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-249",
+  "image_url": "https://iiif.micr.io/uXJtn/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   5198,
+   6671
+  ],
+  "crop": [
+   0.032,
+   0.023,
+   0.937,
+   0.96
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#48545a",
+   "#888f8b",
+   "#d1c3a3"
+  ],
+  "colors": {
+   "paper": "#e7d2ab",
+   "accent_light": "#876463",
+   "accent_dark": "#876463",
+   "palette": [
+    "#849493",
+    "#717d7f",
+    "#3e5259",
+    "#e7d2ab",
+    "#3d4e56",
+    "#e2ceaa"
+   ]
+  },
+  "era": "modern",
+  "group": "r9-koizumi-tokyo",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "night": 1.0
+   },
+   "moon": false,
+   "season": {
+    "autumn": 1.0
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "city": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": [
+     "temple_shrine"
+    ]
+   },
+   "place": {
+    "name": "Yasukuni Shrine",
+    "lat": 35.694,
+    "lon": 139.7435,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "A dark night under the great torii; fireworks above a crowd of festival-goers and stalls."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2022-107-252",
+  "design_id": "koizumi-kishio-mentioned-on-object-edo-bridge-and-its-neighb",
+  "title": "Edo Bridge and its neighborhood, no. 22",
+  "artist": "Koizumi Kishio (mentioned on object); Koizumi Kishio (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-252",
+  "image_url": "https://iiif.micr.io/uHSXG/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6710,
+   5195
+  ],
+  "crop": [
+   0.018,
+   0.033,
+   0.951,
+   0.935
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#877669",
+   "#e3c38f",
+   "#b3ac8d"
+  ],
+  "colors": {
+   "paper": "#d8c198",
+   "accent_light": "#a2614e",
+   "accent_dark": "#e4c083",
+   "palette": [
+    "#e4c083",
+    "#d8c198",
+    "#a7a491",
+    "#a49686",
+    "#786453",
+    "#635044"
+   ]
+  },
+  "era": "modern",
+  "group": "r9-koizumi-tokyo",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.6,
+    "cloudy": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 0.5,
+    "autumn": 0.5
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "city": 1.0
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": [
+     "bridge"
+    ]
+   },
+   "place": {
+    "name": "Edobashi, Nihonbashi",
+    "lat": 35.6845,
+    "lon": 139.775,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Warm yellow evening sky with pink cloud streaks behind office blocks and the arched bridge; dry brown reeds."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2022-107-259",
+  "design_id": "koizumi-kishio-mentioned-on-object-rain-at-yanagi-bridge-no-",
+  "title": "Rain at Yanagi Bridge, no. 29",
+  "artist": "Koizumi Kishio (mentioned on object); Koizumi Kishio (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-259",
+  "image_url": "https://iiif.micr.io/zsSSU/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6751,
+   5199
+  ],
+  "crop": [
+   0.024,
+   0.038,
+   0.951,
+   0.932
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#565c62",
+   "#6d7576",
+   "#ada495"
+  ],
+  "colors": {
+   "paper": "#e1cbad",
+   "accent_light": "#474c55",
+   "accent_dark": "#474c55",
+   "palette": [
+    "#e1cbad",
+    "#7a7e7f",
+    "#656f70",
+    "#80827f",
+    "#5d6568",
+    "#6e767a"
+   ]
+  },
+  "era": "modern",
+  "group": "r9-koizumi-tokyo",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "rain": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 0.6,
+    "night": 0.4
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "city": 1.0
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": [
+     "bridge"
+    ]
+   },
+   "place": {
+    "name": "Yanagibashi",
+    "lat": 35.6955,
+    "lon": 139.785,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Grey rain over the steel bridge, lamps lit, geisha under umbrellas and a willow at the side."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2022-107-232",
+  "design_id": "koizumi-kishio-mentioned-on-object-shinobazu-pond-in-spring-",
+  "title": "Shinobazu Pond in spring rain, no. 2",
+  "artist": "Koizumi Kishio (mentioned on object); Koizumi Kishio (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-232",
+  "image_url": "https://iiif.micr.io/WWjDS/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   5250,
+   6907
+  ],
+  "crop": [
+   0.034,
+   0.031,
+   0.962,
+   0.933
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#9e9693",
+   "#bfb5a9",
+   "#dcc9b1"
+  ],
+  "colors": {
+   "paper": "#e2caab",
+   "accent_light": "#88736d",
+   "accent_dark": "#88736d",
+   "palette": [
+    "#e2caab",
+    "#cebfac",
+    "#b4b1ab",
+    "#bcb5ab",
+    "#c8bcab",
+    "#909195"
+   ]
+  },
+  "era": "modern",
+  "group": "r9-koizumi-tokyo",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "rain": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "spring": 1.0
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "city": 1.0
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": [
+     "temple_shrine"
+    ]
+   },
+   "place": {
+    "name": "Shinobazu Pond, Ueno",
+    "lat": 35.712,
+    "lon": 139.7705,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Title 'spring rain'; a figure under a blue umbrella by the railing, rain streaking the pond and the Benten hall beyond."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2022-107-231",
+  "design_id": "koizumi-kishio-mentioned-on-object-eitai-bridge-and-kiyosu-b",
+  "title": "Eitai Bridge and Kiyosu Bridge, no. 1",
+  "artist": "Koizumi Kishio (mentioned on object); Koizumi Kishio (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-231",
+  "image_url": "https://iiif.micr.io/QUGux/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6753,
+   5264
+  ],
+  "crop": [
+   0.028,
+   0.036,
+   0.951,
+   0.926
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#a09b95",
+   "#747578",
+   "#c5b6a0"
+  ],
+  "colors": {
+   "paper": "#9a9ba0",
+   "accent_light": "#4f5259",
+   "accent_dark": "#4f5259",
+   "palette": [
+    "#aa9c86",
+    "#9a9ba0",
+    "#686f79",
+    "#e0c8a8",
+    "#999a9d",
+    "#a3a1a0"
+   ]
+  },
+  "era": "modern",
+  "group": "r9-koizumi-tokyo",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "cloudy": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 0.6,
+    "day": 0.4
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "city": 1.0
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": [
+     "bridge"
+    ]
+   },
+   "place": {
+    "name": "Eitai Bridge, Sumida River",
+    "lat": 35.6785,
+    "lon": 139.7885,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "Under a steel arch on a dull grey day, the lights of Kiyosu Bridge just lit downstream."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2022-107-271",
+  "design_id": "koizumi-kishio-mentioned-on-object-central-weather-station-n",
+  "title": "Central weather station, no. 41",
+  "artist": "Koizumi Kishio (mentioned on object); Koizumi Kishio (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-271",
+  "image_url": "https://iiif.micr.io/moAAF/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   5221,
+   6763
+  ],
+  "crop": [
+   0.032,
+   0.031,
+   0.965,
+   0.946
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#9c968b",
+   "#e2caa9",
+   "#b8ab96"
+  ],
+  "colors": {
+   "paper": "#e2c6a1",
+   "accent_light": "#817e78",
+   "accent_dark": "#817e78",
+   "palette": [
+    "#e2c6a1",
+    "#a39c90",
+    "#b1a695",
+    "#96958e",
+    "#e1c49f",
+    "#9f9a90"
+   ]
+  },
+  "era": "modern",
+  "group": "r9-koizumi-tokyo",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "cloudy": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "city": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Central Meteorological Observatory, Takebashi",
+    "lat": 35.69,
+    "lon": 139.757,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "The weather station's masts and anemometer under a grey sky streaked with cloud; young trees."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2022-107-272",
+  "design_id": "koizumi-kishio-mentioned-on-object-g-toku-temple-in-setagaya",
+  "title": "Gōtoku Temple in Setagaya Ward, no. 42",
+  "artist": "Koizumi Kishio (mentioned on object); Koizumi Kishio (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-272",
+  "image_url": "https://iiif.micr.io/MXPac/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   5264,
+   6777
+  ],
+  "crop": [
+   0.037,
+   0.026,
+   0.929,
+   0.944
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#918875",
+   "#bda781",
+   "#e5cfb0"
+  ],
+  "colors": {
+   "paper": "#e8d0b0",
+   "accent_light": "#898874",
+   "accent_dark": "#d1b17f",
+   "palette": [
+    "#e8d0b0",
+    "#898874",
+    "#d1b17f",
+    "#94927d",
+    "#c9a577",
+    "#6b6c6b"
+   ]
+  },
+  "era": "modern",
+  "group": "r9-koizumi-tokyo",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "cloudy": 0.5,
+    "clear": 0.5
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "autumn": 1.0
+   },
+   "seasonal_markers": [
+    "autumn_maples"
+   ],
+   "environment": {
+    "settlement": {
+     "town": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": [
+     "temple_shrine",
+     "forest"
+    ]
+   },
+   "place": {
+    "name": "Gōtoku-ji, Setagaya",
+    "lat": 35.6489,
+    "lon": 139.6474,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Temple veranda beside pines and red-brown autumn trees; little sky."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2022-107-274",
+  "design_id": "koizumi-kishio-mentioned-on-object-nihon-bridge-on-29-decemb",
+  "title": "Nihon Bridge on 29 December, the Crown Prince's Naming Day, no. 44",
+  "artist": "Koizumi Kishio (mentioned on object); Koizumi Kishio (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-274",
+  "image_url": "https://iiif.micr.io/HspTZ/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6700,
+   5225
+  ],
+  "crop": [
+   0.025,
+   0.039,
+   0.951,
+   0.928
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#5e868a",
+   "#98ac98",
+   "#dfcd8d"
+  ],
+  "colors": {
+   "paper": "#dbcc99",
+   "accent_light": "#188e98",
+   "accent_dark": "#e9d77b",
+   "palette": [
+    "#e9d77b",
+    "#87969e",
+    "#dbcc99",
+    "#a9a7a0",
+    "#188e98",
+    "#4c575e"
+   ]
+  },
+  "era": "modern",
+  "group": "r9-koizumi-tokyo",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "city": 1.0
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": [
+     "bridge"
+    ]
+   },
+   "place": {
+    "name": "Nihonbashi Bridge",
+    "lat": 35.6838,
+    "lon": 139.7742,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "29 December 1933: festive bunting and lamp-posts on the stone bridge under a glowing yellow-to-blue evening sky."
+  }
+ },
+ {
+  "id": "rijks-RP-P-1988-279",
+  "design_id": "kobayashi-kiyochika-mentioned-on-object-het-taro-inari-heili",
+  "title": "Taro Inari Shrine in the Rice Fields at Asakusa",
+  "artist": "Kobayashi Kiyochika (mentioned on object); Kobayashi Kiyochika (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1988-279",
+  "image_url": "https://iiif.micr.io/iPrDI/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6492,
+   4382
+  ],
+  "crop": [
+   0.025,
+   0.028,
+   0.95,
+   0.968
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#afac98",
+   "#6d685e",
+   "#e0d3b2"
+  ],
+  "colors": {
+   "paper": "#eddbb5",
+   "accent_light": "#463f39",
+   "accent_dark": "#463f39",
+   "palette": [
+    "#eddbb5",
+    "#beb9a1",
+    "#f4e5c0",
+    "#aba896",
+    "#b2ad99",
+    "#6d695f"
+   ]
+  },
+  "era": "meiji",
+  "group": "r9-kiyochika",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.6,
+    "cloudy": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 0.5,
+    "night": 0.5
+   },
+   "moon": true,
+   "season": {
+    "winter": 0.5,
+    "autumn": 0.5
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 1.0
+    },
+    "water": {
+     "wetland": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": [
+     "temple_shrine"
+    ]
+   },
+   "place": {
+    "name": "Taro Inari, Asakusa rice fields",
+    "lat": 35.722,
+    "lon": 139.79,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "A small moon over the bare rice fields at dusk, a lone torii and huts; leafless trees."
+  }
+ },
+ {
+  "id": "rijks-RP-P-1988-280",
+  "design_id": "kobayashi-kiyochika-mentioned-on-object-sneeuwlandschap-bij-",
+  "title": "Snow Scene at Hikifune in Koume",
+  "artist": "Kobayashi Kiyochika (mentioned on object); Kobayashi Kiyochika (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1988-280",
+  "image_url": "https://iiif.micr.io/Vtxpb/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6346,
+   4396
+  ],
+  "crop": [
+   0.014,
+   0.033,
+   0.968,
+   0.961
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#918d84",
+   "#f0e1c2",
+   "#bab19d"
+  ],
+  "colors": {
+   "paper": "#9e9e95",
+   "accent_light": "#756667",
+   "accent_dark": "#756667",
+   "palette": [
+    "#9e9e95",
+    "#94948b",
+    "#858177",
+    "#99988f",
+    "#f7eaca",
+    "#edddbe"
+   ]
+  },
+  "era": "meiji",
+  "group": "r9-kiyochika",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "cloudy": 0.6,
+    "snowfall": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "rural": 1.0
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": [
+     "bridge"
+    ]
+   },
+   "place": {
+    "name": "Hikifune, Koume",
+    "lat": 35.716,
+    "lon": 139.82,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "Two women walk a snowy path by the canal under a heavy grey sky, snow on the bridge and branches."
+  }
+ },
+ {
+  "id": "rijks-RP-P-1988-282",
+  "design_id": "kobayashi-kiyochika-mentioned-on-object-de-komoro-rivier-bij",
+  "title": "The Komoro River below Tennōji",
+  "artist": "Kobayashi Kiyochika (mentioned on object); Kobayashi Kiyochika (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1988-282",
+  "image_url": "https://iiif.micr.io/OytVo/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6546,
+   4488
+  ],
+  "crop": [
+   0.018,
+   0.028,
+   0.968,
+   0.968
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#413b35",
+   "#535149",
+   "#d7c9a9"
+  ],
+  "colors": {
+   "paper": "#f1e2bd",
+   "accent_light": "#3b342e",
+   "accent_dark": "#3b342e",
+   "palette": [
+    "#f1e2bd",
+    "#5b5a51",
+    "#47403a",
+    "#413b35",
+    "#4d4840",
+    "#f7e9c6"
+   ]
+  },
+  "era": "meiji",
+  "group": "r9-kiyochika",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "night": 1.0
+   },
+   "moon": false,
+   "season": {
+    "summer": 1.0
+   },
+   "seasonal_markers": [
+    "fireflies"
+   ],
+   "environment": {
+    "settlement": {
+     "rural": 1.0
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": [
+     "forest"
+    ]
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Fireflies dancing over a dark river below black trees, a lit teahouse glowing through the leaves."
+  }
+ },
+ {
+  "id": "rijks-RP-P-1988-283",
+  "design_id": "kobayashi-kiyochika-mentioned-on-object-sneeuw-te-ochanomizu",
+  "title": "Snow at Ochanomizu",
+  "artist": "Kobayashi Kiyochika (mentioned on object); Kobayashi Kiyochika (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1988-283",
+  "image_url": "https://iiif.micr.io/lOWIi/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6534,
+   4502
+  ],
+  "crop": [
+   0.014,
+   0.024,
+   0.973,
+   0.972
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#9a9580",
+   "#f3e5c3",
+   "#d1c7aa"
+  ],
+  "colors": {
+   "paper": "#fbeccb",
+   "accent_light": "#726656",
+   "accent_dark": "#9d9c85",
+   "palette": [
+    "#fbeccb",
+    "#e2d5b5",
+    "#837d6b",
+    "#aea590",
+    "#b5af98",
+    "#9d9c85"
+   ]
+  },
+  "era": "meiji",
+  "group": "r9-kiyochika",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 0.5,
+    "cloudy": 0.5
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "town": 1.0
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "hilly": 1.0
+    },
+    "flags": [
+     "bridge"
+    ]
+   },
+   "place": {
+    "name": "Ochanomizu, Kanda River",
+    "lat": 35.7005,
+    "lon": 139.765,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Snow lying on the steep wooded banks of the Kanda River, a bridge beyond, a boat below and figures on the bank; pale sky after snow."
+  }
+ },
+ {
+  "id": "rijks-RP-P-1988-284",
+  "design_id": "kobayashi-kiyochika-mentioned-on-object-uitzicht-op-de-fuji-",
+  "title": "View of Fuji from the Hakone Mountains",
+  "artist": "Kobayashi Kiyochika (mentioned on object); Kobayashi Kiyochika (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1988-284",
+  "image_url": "https://iiif.micr.io/iYFLe/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6520,
+   4476
+  ],
+  "crop": [
+   0.014,
+   0.024,
+   0.972,
+   0.972
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#ede2c3",
+   "#b7b8a7",
+   "#f8eac8"
+  ],
+  "colors": {
+   "paper": "#faeccb",
+   "accent_light": "#83796b",
+   "accent_dark": "#97b1b3",
+   "palette": [
+    "#faeccb",
+    "#f8e9c7",
+    "#97b1b3",
+    "#c6d4c3",
+    "#f1e1c0",
+    "#f3e6c5"
+   ]
+  },
+  "era": "meiji",
+  "group": "r9-kiyochika",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 0.6,
+    "autumn": 0.4
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Hakone mountains",
+    "lat": 35.22,
+    "lon": 139.03,
+    "precision_km": 5
+   },
+   "fuji": true,
+   "evidence": "A telegraph pole on a bare upland road, travellers with a palanquin, a snow-white Fuji under a clear blue sky."
+  }
+ },
+ {
+  "id": "rijks-RP-P-1988-286",
+  "design_id": "kobayashi-kiyochika-mentioned-on-object-het-hakone-heiligdom",
+  "title": "Hakone Shrine in Snow",
+  "artist": "Kobayashi Kiyochika (mentioned on object); Kobayashi Kiyochika (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1988-286",
+  "image_url": "https://iiif.micr.io/FfQPG/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6666,
+   4488
+  ],
+  "crop": [
+   0.015,
+   0.023,
+   0.955,
+   0.972
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#c3b59e",
+   "#e8dabc",
+   "#f6e8c9"
+  ],
+  "colors": {
+   "paper": "#f7eaca",
+   "accent_light": "#9a8375",
+   "accent_dark": "#9a8375",
+   "palette": [
+    "#f7eaca",
+    "#f9eccc",
+    "#dccfb3",
+    "#cbbfa6",
+    "#aa9c87",
+    "#e0d3b7"
+   ]
+  },
+  "era": "meiji",
+  "group": "r9-kiyochika",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "cloudy": 0.6,
+    "snowfall": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "rural": 1.0
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": [
+     "temple_shrine",
+     "forest"
+    ]
+   },
+   "place": {
+    "name": "Hakone Shrine, Lake Ashi",
+    "lat": 35.2047,
+    "lon": 139.0254,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Red torii in deep snow, a mother and child walking under a white tree, cedars heavy with snow."
+  }
+ },
+ {
+  "id": "rijks-RP-P-1983-102",
+  "design_id": "kobayashi-kiyochika-mentioned-on-object-de-maan-bij-shinagaw",
+  "title": "The Moon at Shinagawa",
+  "artist": "Kobayashi Kiyochika (mentioned on object); Kobayashi Kiyochika (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1983-102",
+  "image_url": "https://iiif.micr.io/JITrV/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4290,
+   6254
+  ],
+  "crop": [
+   0.018,
+   0.02,
+   0.967,
+   0.96
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#65615a",
+   "#7b7d68",
+   "#c5b48c"
+  ],
+  "colors": {
+   "paper": "#d1bd92",
+   "accent_light": "#864346",
+   "accent_dark": "#7f7f67",
+   "palette": [
+    "#d1bd92",
+    "#636e63",
+    "#697266",
+    "#8d866b",
+    "#7f7f67",
+    "#864346"
+   ]
+  },
+  "era": "meiji",
+  "group": "r9-kiyochika",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "night": 1.0
+   },
+   "moon": true,
+   "season": {
+    "autumn": 0.7,
+    "summer": 0.3
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 1.0
+    },
+    "water": {
+     "sea": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Shinagawa, Edo Bay",
+    "lat": 35.62,
+    "lon": 139.745,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "A full moon over the bay seen past a bamboo blind and a lantern; a sail and moored boats in the moonlight."
+  }
+ },
+ {
+  "id": "rijks-RP-P-1968-273",
+  "design_id": "kobayashi-kiyochika-mentioned-on-object-schemersneeuw-te-mat",
+  "title": "Twilight Snow at Matsuchiyama",
+  "artist": "Kobayashi Kiyochika (mentioned on object); Kobayashi Kiyochika (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1968-273",
+  "image_url": "https://iiif.micr.io/ddGBD/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4036,
+   6334
+  ],
+  "crop": [
+   0.029,
+   0.004,
+   0.967,
+   0.982
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#baa57c",
+   "#a99873",
+   "#c6b38b"
+  ],
+  "colors": {
+   "paper": "#c1ab81",
+   "accent_light": "#6a6553",
+   "accent_dark": "#6a6553",
+   "palette": [
+    "#c1ab81",
+    "#bea87e",
+    "#b7a57b",
+    "#afa07a",
+    "#b7a279",
+    "#b5a178"
+   ]
+  },
+  "era": "meiji",
+  "group": "r9-kiyochika",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "snowfall": 0.6,
+    "cloudy": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "dusk": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "town": 1.0
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Matsuchiyama, Sumida River",
+    "lat": 35.714,
+    "lon": 139.802,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Title 'twilight snow'; a ferryman in a straw cape poling a snow-covered boat, the far bank white in a dim brown haze. Centre sheet of a triptych."
+  }
+ },
+ {
+  "id": "rijks-RP-P-1989-217",
+  "design_id": "kobayashi-kiyochika-mentioned-on-object-het-hart-van-de-vall",
+  "title": "Heart of the Valley at Tsukigase",
+  "artist": "Kobayashi Kiyochika (mentioned on object); Kobayashi Kiyochika (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1989-217",
+  "image_url": "https://iiif.micr.io/kGlPM/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4528,
+   6666
+  ],
+  "crop": [
+   0.026,
+   0.024,
+   0.965,
+   0.964
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#968b76",
+   "#c7ba99",
+   "#e2d4ac"
+  ],
+  "colors": {
+   "paper": "#e6d8af",
+   "accent_light": "#906b5b",
+   "accent_dark": "#906b5b",
+   "palette": [
+    "#827d6b",
+    "#e6d8af",
+    "#686355",
+    "#c3b596",
+    "#98927d",
+    "#cfc19e"
+   ]
+  },
+  "era": "meiji",
+  "group": "r9-kiyochika",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "cloudy": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "spring": 0.6,
+    "winter": 0.4
+   },
+   "seasonal_markers": [
+    "plum_blossom"
+   ],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Tsukigase, Nara",
+    "lat": 34.72,
+    "lon": 136.03,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "Grey sky over a valley of white plum blossoms (Tsukigase is famous for them), a rocky stream and dry grasses in front."
+  }
+ },
+ {
+  "id": "rijks-RP-P-1989-308",
+  "design_id": "kobayashi-kiyochika-mentioned-on-object-sarubashi",
+  "title": "Saruhashi Bridge",
+  "artist": "Kobayashi Kiyochika (mentioned on object); Kobayashi Kiyochika (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1989-308",
+  "image_url": "https://iiif.micr.io/aMGwN/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4448,
+   6666
+  ],
+  "crop": [
+   0.01,
+   0.019,
+   0.985,
+   0.97
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#7e7765",
+   "#b4b194",
+   "#e2d5ab"
+  ],
+  "colors": {
+   "paper": "#eadcb1",
+   "accent_light": "#8f6d5b",
+   "accent_dark": "#8f6d5b",
+   "palette": [
+    "#6b6859",
+    "#898572",
+    "#abb098",
+    "#7f7b69",
+    "#eadcb1",
+    "#5f5d50"
+   ]
+  },
+  "era": "meiji",
+  "group": "r9-kiyochika",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "mist": 0.5,
+    "cloudy": 0.5
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "autumn": 0.6,
+    "spring": 0.4
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": [
+     "bridge"
+    ]
+   },
+   "place": {
+    "name": "Saruhashi Bridge, Ōtsuki",
+    "lat": 35.6128,
+    "lon": 138.9873,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "The Katsura River rushing through a deep gorge, the bridge high above, mist and dark foliage."
+  }
+ },
+ {
+  "id": "rijks-RP-P-1980-13",
+  "design_id": "ohara-koson-mentioned-on-object-in-de-sneeuw-op-yanagibashi",
+  "title": "In the Snow on Yanagibashi",
+  "artist": "Ohara Koson (mentioned on object); Ohara Koson (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1980-13",
+  "image_url": "https://iiif.micr.io/eHUqQ/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4264,
+   6426
+  ],
+  "crop": [
+   0.005,
+   0.011,
+   0.982,
+   0.985
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#aba89b",
+   "#d8d4bf",
+   "#f6f0d8"
+  ],
+  "colors": {
+   "paper": "#f5ecd2",
+   "accent_light": "#685e5f",
+   "accent_dark": "#685e5f",
+   "palette": [
+    "#f5ecd2",
+    "#cbc7b4",
+    "#f7f0d8",
+    "#bfbba9",
+    "#c8c3b0",
+    "#b2ad9e"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-koson",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "snowfall": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 0.6,
+    "dusk": 0.4
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "town": 0.6,
+     "city": 0.4
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": [
+     "bridge"
+    ]
+   },
+   "place": {
+    "name": "Yanagibashi, Sumida River",
+    "lat": 35.6955,
+    "lon": 139.785,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "Snow falling through a white willow; a woman under a snow-laden umbrella crosses the bridge, the far bank white across blue water."
+  }
+ },
+ {
+  "id": "rijks-RP-P-1999-370",
+  "design_id": "ohara-koson-mentioned-on-object-white-fronted-goose-in-snow",
+  "title": "White-fronted goose in snow",
+  "artist": "Ohara Koson (mentioned on object); Ohara Koson (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1999-370",
+  "image_url": "https://iiif.micr.io/nIQhh/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   3602,
+   6312
+  ],
+  "crop": [
+   0.048,
+   0.028,
+   0.902,
+   0.935
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#b1a895",
+   "#8f8779",
+   "#d5c9b0"
+  ],
+  "colors": {
+   "paper": "#d4c7af",
+   "accent_light": "#514a41",
+   "accent_dark": "#514a41",
+   "palette": [
+    "#d4c7af",
+    "#aba391",
+    "#a7a08f",
+    "#a59f8e",
+    "#d1c5ad",
+    "#d9ccb3"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-koson",
+  "tags": {
+   "genre": "flora_fauna",
+   "weather": {
+    "cloudy": 0.6,
+    "snowfall": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow",
+    "wild_geese"
+   ],
+   "environment": null,
+   "place": null,
+   "fuji": false,
+   "evidence": "A white-fronted goose stepping over a snowy bank under snow-laden reeds; flat grey sky."
+  }
+ },
+ {
+  "id": "rijks-RP-P-1999-403",
+  "design_id": "ohara-koson-mentioned-on-object-twee-eenden-op-besneeuwde-ri",
+  "title": "Two Ducks on a Snowy Reed Bank",
+  "artist": "Ohara Koson (mentioned on object); Ohara Koson (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1999-403",
+  "image_url": "https://iiif.micr.io/OaxGG/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   3690,
+   6260
+  ],
+  "crop": [
+   0.091,
+   0.082,
+   0.816,
+   0.876
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#c2bdab",
+   "#a8a295",
+   "#d6cfbc"
+  ],
+  "colors": {
+   "paper": "#d6cfbc",
+   "accent_light": "#716a60",
+   "accent_dark": "#716a60",
+   "palette": [
+    "#d6cfbc",
+    "#bab5a6",
+    "#b5afa1",
+    "#a4a096",
+    "#c7c1af",
+    "#cbc5b3"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-koson",
+  "tags": {
+   "genre": "flora_fauna",
+   "weather": {
+    "cloudy": 0.6,
+    "snowfall": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": null,
+    "water": {
+     "wetland": 0.5,
+     "river": 0.5
+    },
+    "terrain": null,
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Two mallards resting on a snow-covered bank among snowy reeds; grey winter sky."
+  }
+ },
+ {
+  "id": "rijks-RP-P-1999-407",
+  "design_id": "ohara-koson-mentioned-on-object-kraai-op-besneeuwde-boomtak",
+  "title": "Crow on a Snowy Branch",
+  "artist": "Ohara Koson (mentioned on object); Ohara Koson (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1999-407",
+  "image_url": "https://iiif.micr.io/HLuoG/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   3688,
+   6386
+  ],
+  "crop": [
+   0.038,
+   0.045,
+   0.882,
+   0.921
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#bcb09d",
+   "#dfd3b9",
+   "#9d9585"
+  ],
+  "colors": {
+   "paper": "#e6d7b8",
+   "accent_light": "#474440",
+   "accent_dark": "#474440",
+   "palette": [
+    "#e6d7b8",
+    "#c1b49f",
+    "#b6ab99",
+    "#bdb09c",
+    "#b1a896",
+    "#8b8474"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-koson",
+  "tags": {
+   "genre": "flora_fauna",
+   "weather": {
+    "cloudy": 0.6,
+    "snowfall": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": null,
+   "place": null,
+   "fuji": false,
+   "evidence": "A crow on a snow-covered bough, three more crows flying below in the grey air."
+  }
+ },
+ {
+  "id": "rijks-RP-P-1999-428",
+  "design_id": "ohara-koson-mentioned-on-object-fazantenkoppel-in-de-sneeuw",
+  "title": "Pair of Pheasants in Snow",
+  "artist": "Ohara Koson (mentioned on object); Ohara Koson (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1999-428",
+  "image_url": "https://iiif.micr.io/DgJem/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4250,
+   6504
+  ],
+  "crop": [
+   0.037,
+   0.02,
+   0.926,
+   0.955
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#ede2c6",
+   "#f1e6ca",
+   "#cfbea5"
+  ],
+  "colors": {
+   "paper": "#e3be9c",
+   "accent_light": "#736a5d",
+   "accent_dark": "#736a5d",
+   "palette": [
+    "#e3be9c",
+    "#ece1c5",
+    "#f0e5c8",
+    "#e9dec2",
+    "#e6dbc0",
+    "#f1e6c9"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-koson",
+  "tags": {
+   "genre": "flora_fauna",
+   "weather": {
+    "clear": 0.6,
+    "cloudy": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "dusk": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": null,
+   "place": null,
+   "fuji": false,
+   "evidence": "A cock pheasant leaving tracks across deep snow, a hen on the ridge against a rose evening sky."
+  }
+ },
+ {
+  "id": "rijks-RP-P-1999-433",
+  "design_id": "ohara-koson-mentioned-on-object-mussen-en-besneeuwde-pruimen",
+  "title": "Sparrows and Snowy Plum Tree",
+  "artist": "Ohara Koson (mentioned on object); Ohara Koson (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1999-433",
+  "image_url": "https://iiif.micr.io/oBjPm/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4022,
+   6396
+  ],
+  "crop": [
+   0.023,
+   0.024,
+   0.973,
+   0.955
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#c1bba8",
+   "#a7a091",
+   "#d3ccb8"
+  ],
+  "colors": {
+   "paper": "#cdc4b1",
+   "accent_light": "#70665d",
+   "accent_dark": "#70665d",
+   "palette": [
+    "#cdc4b1",
+    "#c9c1ae",
+    "#b2ac9d",
+    "#aba496",
+    "#afa99b",
+    "#c5bdaa"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-koson",
+  "tags": {
+   "genre": "flora_fauna",
+   "weather": {
+    "snowfall": 0.5,
+    "cloudy": 0.5
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 0.6,
+    "spring": 0.4
+   },
+   "seasonal_markers": [
+    "plum_blossom",
+    "snow"
+   ],
+   "environment": null,
+   "place": null,
+   "fuji": false,
+   "evidence": "Two sparrows tumbling in the air above a snowy plum branch with pink buds; grey sky."
+  }
+ },
+ {
+  "id": "rijks-RP-P-1999-450",
+  "design_id": "ohara-koson-mentioned-on-object-waxwing-on-snow-covered-bran",
+  "title": "Waxwing on snow-covered branch",
+  "artist": "Ohara Koson (mentioned on object); Ohara Koson (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1999-450",
+  "image_url": "https://iiif.micr.io/FrTJZ/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   3572,
+   6400
+  ],
+  "crop": [
+   0.083,
+   0.064,
+   0.889,
+   0.901
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#c9c2af",
+   "#b1ab9a",
+   "#d3cdba"
+  ],
+  "colors": {
+   "paper": "#d0cab7",
+   "accent_light": "#80786e",
+   "accent_dark": "#80786e",
+   "palette": [
+    "#d0cab7",
+    "#bbb6a3",
+    "#cdc7b4",
+    "#ccc5b2",
+    "#b7b29f",
+    "#c0bba8"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-koson",
+  "tags": {
+   "genre": "flora_fauna",
+   "weather": {
+    "snowfall": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": null,
+   "place": null,
+   "fuji": false,
+   "evidence": "A waxwing on a snow-covered branch, fine flakes falling against a grey sky."
+  }
+ },
+ {
+  "id": "rijks-RP-P-1999-458",
+  "design_id": "ohara-koson-mentioned-on-object-tamme-ganzen-in-regen",
+  "title": "Geese in the Rain",
+  "artist": "Ohara Koson (mentioned on object); Ohara Koson (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1999-458",
+  "image_url": "https://iiif.micr.io/lTAWC/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   3530,
+   6238
+  ],
+  "crop": [
+   0.038,
+   0.019,
+   0.941,
+   0.968
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#a09a8a",
+   "#bfbaa6",
+   "#cfcab5"
+  ],
+  "colors": {
+   "paper": "#cbc6b2",
+   "accent_light": "#7a7469",
+   "accent_dark": "#7a7469",
+   "palette": [
+    "#cbc6b2",
+    "#c9c4b0",
+    "#b1a997",
+    "#a59f8f",
+    "#aca695",
+    "#c4bfac"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-koson",
+  "tags": {
+   "genre": "flora_fauna",
+   "weather": {
+    "rain": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": null,
+   "place": null,
+   "fuji": false,
+   "evidence": "Two white geese under palm trunks in fine falling rain."
+  }
+ },
+ {
+  "id": "rijks-RP-P-1999-548",
+  "design_id": "ohara-koson-mentioned-on-object-zilverreiger-in-de-regen",
+  "title": "Egret in the Rain",
+  "artist": "Ohara Koson (mentioned on object); Ohara Koson (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1999-548",
+  "image_url": "https://iiif.micr.io/vaEdD/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2746,
+   4092
+  ],
+  "crop": [
+   0.004,
+   0.004,
+   0.992,
+   0.992
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#141a21",
+   "#e8e3cc",
+   "#74746c"
+  ],
+  "colors": {
+   "paper": "#e9e2c8",
+   "accent_light": "#05090f",
+   "accent_dark": "#05090f",
+   "palette": [
+    "#e9e2c8",
+    "#cfc8ac",
+    "#282e34",
+    "#222830",
+    "#151c23",
+    "#33383c"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-koson",
+  "tags": {
+   "genre": "flora_fauna",
+   "weather": {
+    "rain": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "night": 0.7,
+    "dusk": 0.3
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": null,
+    "water": {
+     "wetland": 1.0
+    },
+    "terrain": null,
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "A white egret standing on one leg in heavy rain against a black night sky."
+  }
+ },
+ {
+  "id": "rijks-RP-P-1999-550",
+  "design_id": "ohara-koson-mentioned-on-object-group-of-egrets-in-snow",
+  "title": "Group of Egrets in snow",
+  "artist": "Ohara Koson (mentioned on object); Ohara Koson (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1999-550",
+  "image_url": "https://iiif.micr.io/GXPfD/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2708,
+   4092
+  ],
+  "crop": [
+   0.02,
+   0.004,
+   0.976,
+   0.983
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#434d47",
+   "#898675",
+   "#bfb9a3"
+  ],
+  "colors": {
+   "paper": "#c3bca6",
+   "accent_light": "#0d1616",
+   "accent_dark": "#0d1616",
+   "palette": [
+    "#47524b",
+    "#3b4844",
+    "#8c8978",
+    "#c3bca6",
+    "#444d45",
+    "#696d61"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-koson",
+  "tags": {
+   "genre": "flora_fauna",
+   "weather": {
+    "snowfall": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 0.5,
+    "night": 0.5
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": null,
+    "water": {
+     "wetland": 1.0
+    },
+    "terrain": null,
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Five egrets huddled in shallow water while snow falls from a darkening blue-grey sky."
+  }
+ },
+ {
+  "id": "rijks-RP-P-1999-552",
+  "design_id": "ohara-koson-mentioned-on-object-flycatchers-on-snow-covered-",
+  "title": "Flycatchers on snow-covered nandin bush",
+  "artist": "Ohara Koson (mentioned on object); Ohara Koson (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1999-552",
+  "image_url": "https://iiif.micr.io/ynLmF/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4170,
+   6186
+  ],
+  "crop": [
+   0.014,
+   0.019,
+   0.963,
+   0.977
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#d7d2b2",
+   "#a89a88",
+   "#eee6c7"
+  ],
+  "colors": {
+   "paper": "#efe5c3",
+   "accent_light": "#8b6459",
+   "accent_dark": "#8b6459",
+   "palette": [
+    "#efe5c3",
+    "#cfcaac",
+    "#8b6459",
+    "#dad3b3",
+    "#c2c0a6",
+    "#b5b39b"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-koson",
+  "tags": {
+   "genre": "flora_fauna",
+   "weather": {
+    "snowfall": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": null,
+   "place": null,
+   "fuji": false,
+   "evidence": "Two blue flycatchers on a nandina bush heavy with snow and red berries; snow falling."
+  }
+ },
+ {
+  "id": "rijks-RP-P-1999-562",
+  "design_id": "ohara-koson-mentioned-on-object-zilverreiger-in-storm",
+  "title": "Egret in a Storm",
+  "artist": "Ohara Koson (mentioned on object); Ohara Koson (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1999-562",
+  "image_url": "https://iiif.micr.io/avPtU/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   3104,
+   5446
+  ],
+  "crop": [
+   0.004,
+   0.025,
+   0.967,
+   0.967
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#6a6356",
+   "#8d846d",
+   "#c1b7a2"
+  ],
+  "colors": {
+   "paper": "#f4ead9",
+   "accent_light": "#514c43",
+   "accent_dark": "#514c43",
+   "palette": [
+    "#a09476",
+    "#f4ead9",
+    "#938970",
+    "#5e574d",
+    "#6b6356",
+    "#675f52"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-koson",
+  "tags": {
+   "genre": "flora_fauna",
+   "weather": {
+    "storm": 0.6,
+    "rain": 0.4
+   },
+   "wind": 0.9,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": null,
+   "place": null,
+   "fuji": false,
+   "evidence": "An egret dropping through driving rain, willow branches whipped by the gale."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2000-348",
+  "design_id": "ohara-koson-mentioned-on-object-kingfisher-in-snow",
+  "title": "Kingfisher in snow",
+  "artist": "Ohara Koson (mentioned on object); Ohara Koson (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2000-348",
+  "image_url": "https://iiif.micr.io/KafQl/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4528,
+   5080
+  ],
+  "crop": [
+   0.072,
+   0.04,
+   0.884,
+   0.93
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#bbb098",
+   "#decda9",
+   "#e9dbbc"
+  ],
+  "colors": {
+   "paper": "#ebd3a3",
+   "accent_light": "#888074",
+   "accent_dark": "#888074",
+   "palette": [
+    "#ebd3a3",
+    "#d3c09a",
+    "#ece2cc",
+    "#e3d8bf",
+    "#c2b293",
+    "#cfbb95"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-koson",
+  "tags": {
+   "genre": "flora_fauna",
+   "weather": {
+    "clear": 0.6,
+    "cloudy": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 0.5,
+    "dusk": 0.5
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": null,
+    "water": {
+     "wetland": 0.5,
+     "river": 0.5
+    },
+    "terrain": null,
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "A kingfisher on a snow-capped stump among snowy reeds and red berries; warm yellow sky fading to blue."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2005-477",
+  "design_id": "ohara-koson-mentioned-on-object-twee-vrouwen-in-de-regen",
+  "title": "Two Women in the Rain",
+  "artist": "Ohara Koson (mentioned on object); Ohara Koson (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2005-477",
+  "image_url": "https://iiif.micr.io/EYVel/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4368,
+   6426
+  ],
+  "crop": [
+   0.026,
+   0.011,
+   0.97,
+   0.978
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#dacca9",
+   "#97917b",
+   "#e8dcbd"
+  ],
+  "colors": {
+   "paper": "#ded0ab",
+   "accent_light": "#8c6c5f",
+   "accent_dark": "#8c6c5f",
+   "palette": [
+    "#ded0ab",
+    "#e8ddbf",
+    "#eee5ca",
+    "#928d78",
+    "#e0d3af",
+    "#d8caa8"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-koson",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "rain": 1.0
+   },
+   "wind": 0.4,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "spring": 0.6,
+    "summer": 0.4
+   },
+   "seasonal_markers": [
+    "willow_green"
+   ],
+   "environment": {
+    "settlement": {
+     "town": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Two women under red and green umbrellas walk through slanting rain; swallows and a fresh green willow, a town faint behind."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2001-731",
+  "design_id": "ohara-koson-mentioned-on-object-siberian-bluechat-next-to-a-",
+  "title": "Siberian Bluechat next to a Peony sheltered by a Snowcovered Hay Sheaf",
+  "artist": "Ohara Koson (mentioned on object); Ohara Koson (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2001-731",
+  "image_url": "https://iiif.micr.io/cjVNy/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4554,
+   6664
+  ],
+  "crop": [
+   0.055,
+   0.043,
+   0.941,
+   0.942
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#564a46",
+   "#e8e1ca",
+   "#b7ad98"
+  ],
+  "colors": {
+   "paper": "#e5dcc3",
+   "accent_light": "#2a2826",
+   "accent_dark": "#a76170",
+   "palette": [
+    "#33322e",
+    "#2c2b27",
+    "#646559",
+    "#e5dcc3",
+    "#a76170",
+    "#e8e0c9"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-koson",
+  "tags": {
+   "genre": "flora_fauna",
+   "weather": {
+    "snowfall": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "night": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": null,
+   "place": null,
+   "fuji": false,
+   "evidence": "A small bird on a snow-capped straw shelter over a pink winter peony (kan-botan), snow falling in a black night."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2001-734",
+  "design_id": "ohara-koson-mentioned-on-object-reiger-in-sneeuw",
+  "title": "Night Heron in Snow",
+  "artist": "Ohara Koson (mentioned on object); Ohara Koson (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2001-734",
+  "image_url": "https://iiif.micr.io/YDfAy/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4436,
+   6664
+  ],
+  "crop": [
+   0.024,
+   0.021,
+   0.951,
+   0.972
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#c6c0a9",
+   "#929388",
+   "#eee7cf"
+  ],
+  "colors": {
+   "paper": "#eee6ca",
+   "accent_light": "#51564e",
+   "accent_dark": "#51564e",
+   "palette": [
+    "#eee6ca",
+    "#acaa9c",
+    "#bbb5a2",
+    "#e9e1c6",
+    "#b3af9e",
+    "#677070"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-koson",
+  "tags": {
+   "genre": "flora_fauna",
+   "weather": {
+    "cloudy": 0.6,
+    "snowfall": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": null,
+    "water": {
+     "wetland": 0.5,
+     "river": 0.5
+    },
+    "terrain": null,
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "A night heron on a snow-capped post among snowy reeds, blue water behind; grey sky."
+  }
+ },
+ {
+  "id": "rijks-RP-P-1999-378",
+  "design_id": "ohara-koson-mentioned-on-object-two-mallards-near-a-snow-cov",
+  "title": "Two Mallards near a Snow-Covered Lotus",
+  "artist": "Ohara Koson (mentioned on object); Ohara Koson (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1999-378",
+  "image_url": "https://iiif.micr.io/MSvgZ/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6318,
+   4394
+  ],
+  "crop": [
+   0.026,
+   0.035,
+   0.958,
+   0.961
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#c9c9bd",
+   "#a4a399",
+   "#e1ddcc"
+  ],
+  "colors": {
+   "paper": "#d2d1c4",
+   "accent_light": "#5b5750",
+   "accent_dark": "#5b5750",
+   "palette": [
+    "#d2d1c4",
+    "#b3b6ad",
+    "#f1ebd8",
+    "#b9bcb3",
+    "#b6b9b0",
+    "#c0c2b8"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r9-koson",
+  "tags": {
+   "genre": "flora_fauna",
+   "weather": {
+    "cloudy": 0.6,
+    "snowfall": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": null,
+    "water": {
+     "lake": 0.5,
+     "wetland": 0.5
+    },
+    "terrain": null,
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Two mallards swimming past withered lotus pods capped with snow; grey water and sky."
   }
  }
 ]

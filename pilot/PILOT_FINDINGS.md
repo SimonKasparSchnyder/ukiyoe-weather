@@ -280,3 +280,58 @@ Added a small penalty: when the print's season curve today is below 0.15, it los
 | Summer | 18% | 12% | 0.797 → 0.780 |
 
 A penalty of 0.4, or doubling the season weight, cut the share to 4–9% but cost more weather match (summer 0.734). It was left mild on purpose, so a close weather match can still win out of season. More autumn and winter prints should shrink the problem further. On a rainy December day *Spring Rain at Benkei Bridge* only moves from 6th to 7th, so it can still be picked when rain prints are scarce.
+
+## Round 9: shin hanga and winter
+
+The request was for about 100 more prints, with a focus on public-domain shin hanga and a bias towards winter and typical winter weather. After round 8, winter had 92 prints, but only 19 showed a grey winter sky and 9 a winter night. Kachō-e (20) and twentieth-century prints were few.
+
+The Minneapolis public-domain shin hanga pool is small: Yoshida 69, Shōson 24, Goyō 15, Shinsui 14, Hasui 3. Most of the 527 unseen landscapes are Edo prints. The Rijksmuseum was searched by creator and each record checked for the Public Domain Mark and for no "In Copyright" statement. That left 70 prints by Koizumi Kishio, 19 by Kiyochika and 188 by Ohara Koson; the Hasui prints there are in copyright. About 180 candidates were looked at on contact sheets and 106 kept (`harvest_round9.py` → `sample_r9.json`, `tags_r9_batch0..2.json`, `merge_round9.py` → `tags_v9.json`; export with `v9`).
+
+- **Minneapolis (49):**
+  - Winter: Koizumi's *Saruhashi Bridge in Winter*, Hasui's night snow at Shiobara, Kōitsu's Nikkō pagoda in snow, Goyō's Sanjō Bridge in snow and Yoshida's *Musashino*, plus Hiroshige and Hiroshige II snow scenes (Hira, Hashiba, Nihonbashi, the Sumida).
+  - Weather and light: Shinsui's *Rainy Season* and *Before a Thunderstorm*, and Yoshida's dusk, mist and night prints (Itoigawa, Kōnoshima, Nigatsudō, *Night in the Harbor*).
+  - Shōson's moonlit birds.
+- **Koizumi Kishio (30):**
+  - From the Fuji series: ice-fishing on a frozen lake at dusk, wind tearing snow off the summit, skiing, *Red Fuji* and Enzan in snow.
+  - From *One Hundred Views of Great Tokyo in the Shōwa Era*: Meguro Fudō and the Fukagawa lumber yards in falling snow, rain at Yanagibashi and Shinobazu, the hagoita fair in December, and the central weather station under a grey sky.
+- **Kiyochika (10):** snow at Ochanomizu, Hikifune and Hakone Shrine, twilight snow at Matsuchiyama, fireflies on the Komoro River, the moon at Shinagawa, and the plum valley at Tsukigase.
+- **Ohara Koson (17):** egrets in snow, an egret in rain and one in a storm, a kingfisher, waxwing, flycatchers, night heron, geese, ducks and pheasants in snow, a winter peony at night, and two women in rain.
+
+Tagging notes:
+- Koizumi (a sōsaku-hanga artist) is tagged `modern`, as in round 8.
+- Winter birds (crows, ducks, waxwings) and the winter peony have no marker in draft 3; the season vector carries them, as with round 8's cranes.
+- Seaweed drying (Ōmori) and Kunōzan stone-wall strawberries are winter by convention.
+- The hagoita fair shows no sky, so its weather is null. On a stormy day it can still score as neutral.
+- Small Yoshida prints on wide sheets are cropped to the image, measured from row and column profiles. The same fix was applied to round 8's *Suiren Marsh at Hakkōdasan*, whose crop had taken the whole sheet.
+- `rijks_record` takes the first Identifier as the object number. For some Kiyochika prints that is an inventory count ("3"), so `harvest_round9.py` reads the identifier classified as the object number instead.
+
+Checks:
+- Perceptual hashes caught one second impression: Hiroshige's Hakone night river (Vertical Tōkaidō), which was dropped.
+- Minneapolis's *Rain at Sanmai Bridge* (Kiyochika) was left out because the Rijksmuseum copy is already in the index.
+- Dutch-only Rijksmuseum titles have English titles in `title_fixes.json`. That file can now also correct dates; two museum typos ("Feburary") were fixed.
+
+Rights audit: of the 23 Rijksmuseum prints in the index, one, Hasui's *Mount Fuji from Narusawa* (`rijks-RP-P-1968-276`), is marked In Copyright with no PD Mark. `export_index.py` now leaves it out (`IN_COPYRIGHT`), and its scan was removed from `pilot/images`.
+
+Coverage (share ≥ 0.3):
+
+| | Before | After |
+|---|---|---|
+| Winter | 92 | 149 |
+| Snowfall | 43 | 67 |
+| Snow on the ground | 63 | 94 |
+| Clear winter day | 42 | 70 |
+| Grey winter sky | 19 | 49 |
+| Winter night | 9 | 14 |
+| Night | 73 | 94 |
+| Rain, drizzle or storm | 41 | 51 |
+| Moon | 38 | 47 |
+| Birds and flowers | 20 | 43 |
+| Shin hanga and 20th century | 118 | 201 |
+
+Ranking checks (Tokyo, top 8 over 7 weather types × 4 times of day, 3 dates per season):
+- The new prints take 28% of the winter places; they are 21% of the index.
+- Out-of-season prints in the winter top 8 fell from 21% to 17%, and the mean weather match rose in every season: winter 0.818 → 0.834, summer 0.808 → 0.825.
+- Snowy January day: Koizumi's Fukagawa lumber yards rank 1st. Snowy night: Hiroshige II's Hashiba 2nd and Koson's winter peony 4th.
+- Cloudy January day: Koizumi's weather station and Eitai Bridge rank 1st and 2nd. Rain at night: Koizumi's Yanagibashi ranks 2nd.
+
+→ **516 prints**.
