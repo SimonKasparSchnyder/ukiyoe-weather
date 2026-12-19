@@ -1,5 +1,6 @@
 {
   "broad_season_peak": 0.8,
+  "off_season_below": 0.15,
   "seasons": {
     "spring": {
       "peak_doy": 95,

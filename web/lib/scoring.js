@@ -116,7 +116,11 @@ export function scorePrint(print, cur, cfg, weights = cfg.weights) {
   const doy = cur.southern_hemisphere
     ? (cur.day_of_year + cfg.season.southern_hemisphere_shift_days) % DAYS
     : cur.day_of_year;
-  add("season", curve ? curve(doy) : N, !curve);
+  const fit = curve ? curve(doy) : null;
+  add("season", curve ? fit : N, !curve);
+  // off-season: a small penalty (0 to −1, times its weight) when today lies well outside the print's own season
+  // curve, so a cherry blossom in December loses a little more than a print with no season at all.
+  if (curve && cfg.season.off_season_below) add("off_season", -Math.max(0, 1 - fit / cfg.season.off_season_below));
 
   // environment groups
   const env = t.environment;

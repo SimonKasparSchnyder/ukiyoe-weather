@@ -265,3 +265,18 @@ Ranking checks:
 - Tokyo drizzle in December: Hasui's *Early Summer Rain* ranks 1st. Drizzle prints are rare, so the weather match outweighs the season.
 
 → **411 prints**.
+
+## Off-season penalty (after round 8)
+
+A cherry-blossom print came up in December. Out of season a print's season score is 0, against the neutral 0.4 for a print with no season, so with season weight 0.5 it lost only 0.2, and a good weather match (weight 1.5) easily made up for it. Simulated top-8 lists for Tokyo (7 weather types × 4 times of day, several dates per season) found about a fifth of the places going to out-of-season prints.
+
+Added a small penalty: when the print's season curve today is below 0.15, it loses up to 0.15 (`weights.off_season`, `season.off_season_below`). Share of out-of-season prints in the top 8, and the mean weather match:
+
+| Season | Before | After | Weather match |
+|---|---|---|---|
+| Winter | 22% | 13% | 0.819 → 0.818 |
+| Autumn | 24% | 15% | 0.805 → 0.801 |
+| Spring | 19% | 14% | 0.790 → 0.784 |
+| Summer | 18% | 12% | 0.797 → 0.780 |
+
+A penalty of 0.4, or doubling the season weight, cut the share to 4–9% but cost more weather match (summer 0.734). It was left mild on purpose, so a close weather match can still win out of season. More autumn and winter prints should shrink the problem further. On a rainy December day *Spring Rain at Benkei Bridge* only moves from 6th to 7th, so it can still be picked when rain prints are scarce.

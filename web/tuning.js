@@ -39,7 +39,7 @@ const SCENARIOS = [
 
 const PART_LABELS = {
   weather: "weather", wind: "wind", snow_ground: "snow on ground", time_of_day: "time of day", moon: "moon",
-  season: "season", environment: "environment", environment_flags: "env. features", proximity: "proximity", region: "region",
+  season: "season", off_season: "off-season", environment: "environment", environment_flags: "env. features", proximity: "proximity", region: "region",
   orientation: "orientation",
 };
 
@@ -116,7 +116,7 @@ function renderFeature() {
   const max = Math.max(...Object.values(weights).filter((v) => typeof v === "number"), 1);
   const bars = Object.entries(r.parts).map(([k, part]) => `
     <div class="bar"><span>${PART_LABELS[k] || k}${part.neutral ? '<span class="neutral-tag">neutral</span>' : ""}</span>
-      <i><b style="width:${Math.round(part.s * 100)}%;background:var(--c-${k})"></b></i>
+      <i><b style="width:${Math.round(Math.abs(part.s) * 100)}%;background:var(--c-${k})"></b></i>
       <span class="num">${part.s.toFixed(2)} × ${part.w.toFixed(2)} = ${part.contribution.toFixed(2)}</span></div>`).join("");
   const fmt = (v) => (v ? Object.entries(v).map(([k, x]) => `${k} ${x}`).join(", ") : "—");
   $("details").innerHTML = `
@@ -135,7 +135,7 @@ function renderRanking() {
   const maxTotal = top[0]?.total || 1;
   $("ranking").innerHTML = top.map((r, i) => {
     const stack = Object.entries(r.parts).map(([k, p]) =>
-      `<span title="${PART_LABELS[k] || k}: ${p.contribution.toFixed(2)}" style="width:${(p.contribution / maxTotal) * 100}%;background:var(--c-${k});${p.neutral ? "opacity:.45" : ""}"></span>`).join("");
+      `<span title="${PART_LABELS[k] || k}: ${p.contribution.toFixed(2)}" style="width:${(Math.max(0, p.contribution) / maxTotal) * 100}%;background:var(--c-${k});${p.neutral ? "opacity:.45" : ""}"></span>`).join("");
     return `<div class="rk ${i === selected ? "sel" : ""} ${r.print.id === pickedId ? "picked" : ""}" data-i="${i}">
       <span class="n">${i + 1}</span>
       <div class="thumb">${frameHTML(r.print)}</div>

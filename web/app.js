@@ -656,7 +656,7 @@ function showPrint(r) {
 }
 
 const LABELS = { weather: "weather", wind: "wind", snow_ground: "snow on the ground", time_of_day: "time of day", moon: "moon",
-  season: "season", environment: "geographic features", environment_flags: "local features", proximity: "nearby place", region: "same region", orientation: "fits the screen" };
+  season: "season", off_season: "out of season", environment: "geographic features", environment_flags: "local features", proximity: "nearby place", region: "same region", orientation: "fits the screen" };
 
 function vecText(v) {
   return v ? Object.entries(v).sort((a, b) => b[1] - a[1]).map(([k, x]) => (x >= 0.99 ? k : `${k} ${x.toFixed(1)}`)).join(", ") : "—";
@@ -664,7 +664,7 @@ function vecText(v) {
 
 function renderWhy(r) {
   const t = r.print.tags, c = state.cur;
-  const parts = Object.entries(r.parts).filter(([, p]) => !p.neutral && p.w > 0)
+  const parts = Object.entries(r.parts).filter(([, p]) => !p.neutral && p.w > 0 && p.s >= 0)
     .sort((a, b) => b[1].contribution - a[1].contribution).slice(0, 4);
   const rank = state.ranked.indexOf(r) + 1;
   $("why-body").innerHTML = `

@@ -151,6 +151,8 @@ The pipeline turns both into a curve over the 365 days: each season is a broad b
 
 **Similarity** = the print's curve value at today's date.
 
+**Off-season penalty:** when the curve at today's date is below `off_season_below` (0.15), the print also loses up to `weights.off_season` (0.15), growing to the full amount where the curve is 0. Without it, a cherry-blossom print in December lost only 0.2 to a print with no season at all, so a good weather match often put it in the shortlist. The penalty is kept small on purpose: a close weather match should still be able to win out of season.
+
 Season cues come from plants, festivals, activities and clothing, **not from general greenness or colour**. Also valid:
 - **Series season sections** — e.g. the spring/summer/autumn/winter sections of *One Hundred Famous Views of Edo*. Explicit image cues win if they conflict.
 - **Cultural conventions, as weak cues** (vector top ≈ 0.6, low confidence): a moon alone → autumn; New Year surimono → `new_year`.
@@ -345,6 +347,7 @@ Example `weights.json`:
   "time_of_day": 0.9,
   "moon": 0.2,
   "season": 0.5,
+  "off_season": 0.15,
   "environment": 0.5,
   "environment_flags": 0.15,
   "proximity": 0.2,
