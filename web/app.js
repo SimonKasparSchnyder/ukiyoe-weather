@@ -655,6 +655,9 @@ function showPrint(r) {
   layout();
 }
 
+/** Wind speed for display. A forecast is almost never exactly 0, so what would read 0 or 1 km/h is called calm (Beaufort 0). */
+const windText = (kmh) => { const v = Math.round(kmh); return v < 2 ? "Calm" : `${v} km/h`; };
+
 const LABELS = { weather: "weather", wind: "wind", snow_ground: "snow on the ground", time_of_day: "time of day", moon: "moon",
   season: "season", off_season: "out of season", environment: "geographic features", environment_flags: "local features", proximity: "nearby place", region: "same region", orientation: "fits the screen" };
 
@@ -688,7 +691,7 @@ function renderWeather() {
   $("mini-sym").innerHTML = nowIcon;
   const today = data.daily;
   $("now-sub").innerHTML = [
-    `<span title="Wind">${ICON.wind} ${Math.round(c.wind_speed_10m)} km/h</span>`,
+    `<span title="Wind">${ICON.wind} ${windText(c.wind_speed_10m)}</span>`,
     today.sunrise[0] ? `<span title="Sunrise">${ICON.sunrise} ${today.sunrise[0].slice(11, 16)}</span>` : "",
     today.sunset[0] ? `<span title="Sunset">${ICON.sunset} ${today.sunset[0].slice(11, 16)}</span>` : "",
   ].join("");
