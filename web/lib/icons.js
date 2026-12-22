@@ -3,8 +3,10 @@
 // The sun of the weather icons sits in a group with class "sun", so it can take its own colour (--sun in app.css).
 // Rain is drawn as fine slanted lines and mist as long bands, after the ukiyo-e conventions.
 
-const svg = (body, label) =>
-  `<svg class="ico" viewBox="0 0 24 24" role="img" aria-label="${label}">${body}</svg>`;
+// Each drawing is centred in its box: `cx, cy` is the middle of what is drawn, and the 24 × 24 view is laid around it.
+// So the CSS can line every icon up with text by one rule (.ico in app.css). Check a new icon with getBBox().
+const svg = (body, label, cx = 12, cy = 12) =>
+  `<svg class="ico" viewBox="${+(cx - 12).toFixed(2)} ${+(cy - 12).toFixed(2)} 24 24" role="img" aria-label="${label}">${body}</svg>`;
 
 // ---------------------------------------------------------------- building blocks
 
@@ -45,25 +47,25 @@ function gearPath(cx = 12, cy = 12, teeth = 8, rOut = 9.6, rIn = 7.4) {
 export const ICON = {
   // weather states
   clear: svg(sun(12, 12, 4.2, 6.6, 9.2), "clear"),
-  clear_night: svg(MOON(1, 0, 0), "clear night"),
-  partly_cloudy: svg(sun(9, 8.5, 3, 4.8, 6.6) + cloud(2.5, 5), "partly cloudy"),
-  partly_cloudy_night: svg(MOON(0.62, 2.2, 1.2) + cloud(2.5, 5), "partly cloudy night"),
-  cloudy: svg(cloud(-2.2, 1.5, "bg") + cloud(2.2, 4.5), "overcast"),
-  fog: svg('<path d="M3.5 7.5h11"/><path d="M8.5 12h12"/><path d="M3 16.5h12.5"/><path d="M11 20.5h7" opacity=".6"/>', "fog"),
-  drizzle: svg(cloud(0, -1) + rainLines([[8.5, 15.5, 2.6], [12.5, 16.5, 2.6], [16.5, 15.5, 2.6]]), "drizzle"),
-  rain: svg(cloud(0, -1.5) + rainLines([[7.5, 14.5, 6], [11, 15.5, 6], [14.5, 14.5, 6], [18, 15.5, 5]]), "rain"),
-  heavy_rain: svg(cloud(0, -2) + rainLines([[6.5, 13.5, 8], [9.5, 14.5, 8], [12.5, 13.5, 8.5], [15.5, 14.5, 8], [18.5, 13.5, 7]]), "heavy rain"),
-  sleet: svg(cloud(0, -1.5) + rainLines([[8, 15, 4.5], [15, 15, 4.5]]) + dots([[11.6, 17], [18.4, 17.5], [10.6, 21]]), "sleet"),
-  snow: svg(cloud(0, -1.5) + dots([[8, 16.2], [12, 15.8], [16, 16.2], [10, 19.4], [14, 19.4], [12, 22.4]]), "snow"),
-  thunder: svg(cloud(0, -1.5) + '<path class="f" d="M12.8 13.2 9.6 18.2h3.1l-1.6 4.6 4.6-6.2h-3.2l1.8-3.4z"/>', "thunderstorm"),
+  clear_night: svg(MOON(1, 0, 0), "clear night", 11.6, 12.4),
+  partly_cloudy: svg(sun(9, 8.5, 3, 4.8, 6.6) + cloud(2.5, 5), "partly cloudy", 12.6, 10.2),
+  partly_cloudy_night: svg(MOON(0.62, 2.2, 1.2) + cloud(2.5, 5), "partly cloudy night", 13.7, 11.4),
+  cloudy: svg(cloud(-2.2, 1.5, "bg") + cloud(2.2, 4.5), "overcast", 12.3, 11.5),
+  fog: svg('<path d="M3.5 7.5h11"/><path d="M8.5 12h12"/><path d="M3 16.5h12.5"/><path d="M11 20.5h7" opacity=".6"/>', "fog", 11.8, 14),
+  drizzle: svg(cloud(0, -1) + rainLines([[8.5, 15.5, 2.6], [12.5, 16.5, 2.6], [16.5, 15.5, 2.6]]), "drizzle", 12.3, 10.7),
+  rain: svg(cloud(0, -1.5) + rainLines([[7.5, 14.5, 6], [11, 15.5, 6], [14.5, 14.5, 6], [18, 15.5, 5]]), "rain", 12.3, 11.7),
+  heavy_rain: svg(cloud(0, -2) + rainLines([[6.5, 13.5, 8], [9.5, 14.5, 8], [12.5, 13.5, 8.5], [15.5, 14.5, 8], [18.5, 13.5, 7]]), "heavy rain", 12.1, 11.9),
+  sleet: svg(cloud(0, -1.5) + rainLines([[8, 15, 4.5], [15, 15, 4.5]]) + dots([[11.6, 17], [18.4, 17.5], [10.6, 21]]), "sleet", 12.3, 12),
+  snow: svg(cloud(0, -1.5) + dots([[8, 16.2], [12, 15.8], [16, 16.2], [10, 19.4], [14, 19.4], [12, 22.4]]), "snow", 12.3, 12.7),
+  thunder: svg(cloud(0, -1.5) + '<path class="f" d="M12.8 13.2 9.6 18.2h3.1l-1.6 4.6 4.6-6.2h-3.2l1.8-3.4z"/>', "thunderstorm", 12.3, 12.3),
 
   // details
   sunrise: svg('<path d="M2.5 19h19"/><path class="f" d="M7 19a5 5 0 0 1 10 0z"/>' +
-    rays(12, 19, 6.8, 9.2, [45, 135]) + '<path d="M12 12v-8M9.4 6.6 12 4l2.6 2.6"/>', "sunrise"),
+    rays(12, 19, 6.8, 9.2, [45, 135]) + '<path d="M12 12v-8M9.4 6.6 12 4l2.6 2.6"/>', "sunrise", 12, 11.5),
   sunset: svg('<path d="M2.5 19h19"/><path class="f" d="M7 19a5 5 0 0 1 10 0z"/>' +
-    rays(12, 19, 6.8, 9.2, [45, 135]) + '<path d="M12 4v8M9.4 9.4 12 12l2.6-2.6"/>', "sunset"),
-  wind: svg('<path d="M3 9h10.5a3 3 0 1 0-3-3"/><path d="M3 14h15a3 3 0 1 1-3 3"/>', "wind"),
-  drop: svg('<path d="M12 3.5c3.2 4.4 5.5 7.4 5.5 10.2a5.5 5.5 0 0 1-11 0c0-2.8 2.3-5.8 5.5-10.2z"/>', "chance of rain"),
+    rays(12, 19, 6.8, 9.2, [45, 135]) + '<path d="M12 4v8M9.4 9.4 12 12l2.6-2.6"/>', "sunset", 12, 11.5),
+  wind: svg('<path d="M3 9h10.5a3 3 0 1 0-3-3"/><path d="M3 14h15a3 3 0 1 1-3 3"/>', "wind", 12, 11.5),
+  drop: svg('<path class="f" d="M12 3.5c3.2 4.4 5.5 7.4 5.5 10.2a5.5 5.5 0 0 1-11 0c0-2.8 2.3-5.8 5.5-10.2z"/>', "chance of rain", 12, 11.35),
   gear: svg(`<path d="${gearPath()}"/><circle cx="12" cy="12" r="3"/>`, "settings"),
   // circle fills the whole icon box, so the button's edge is the circle's edge (for exact spacing)
   close: svg('<circle cx="12" cy="12" r="11.2"/><path d="M8.2 8.2l7.6 7.6M15.8 8.2l-7.6 7.6"/>', "close"),
