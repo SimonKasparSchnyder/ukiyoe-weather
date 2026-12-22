@@ -655,8 +655,10 @@ function showPrint(r) {
   layout();
 }
 
-/** Wind speed for display. A forecast is almost never exactly 0, so what would read 0 or 1 km/h is called calm (Beaufort 0). */
-const windText = (kmh) => { const v = Math.round(kmh); return v < 2 ? "Calm" : `${v} km/h`; };
+/** Wind in the words of the Beaufort scale: [lowest km/h of the force, its description]. */
+const BEAUFORT = [[118, "Hurricane force"], [103, "Violent storm"], [89, "Storm"], [75, "Strong gale"], [62, "Gale"], [50, "Near gale"],
+  [39, "Strong breeze"], [29, "Fresh breeze"], [20, "Moderate breeze"], [12, "Gentle breeze"], [6, "Light breeze"], [2, "Light air"], [0, "Calm"]];
+const windText = (kmh) => BEAUFORT.find(([min]) => Math.round(kmh) >= min)?.[1] ?? "–";
 
 const LABELS = { weather: "weather", wind: "wind", snow_ground: "snow on the ground", time_of_day: "time of day", moon: "moon",
   season: "season", off_season: "out of season", environment: "geographic features", environment_flags: "local features", proximity: "nearby place", region: "same region", orientation: "fits the screen" };
