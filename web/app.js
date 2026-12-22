@@ -708,7 +708,7 @@ function renderWeather() {
   }
   $("hours").innerHTML = hours.join("");
 
-  const DAYS_SHOWN = 4; // today and the next three days
+  const DAYS_SHOWN = 3; // today and the next two days
   const lo = Math.min(...today.temperature_2m_min.slice(0, DAYS_SHOWN)), hi = Math.max(...today.temperature_2m_max.slice(0, DAYS_SHOWN));
   const span = Math.max(1, hi - lo);
   $("days").innerHTML = today.time.slice(0, DAYS_SHOWN).map((d, i) => {
@@ -716,8 +716,8 @@ function renderWeather() {
     const a = ((today.temperature_2m_min[i] - lo) / span) * 100, b = ((today.temperature_2m_max[i] - lo) / span) * 100;
     const pp = today.precipitation_probability_max?.[i];
     const pp10 = pp == null ? null : Math.round(pp / 10) * 10; // to the nearest 10 %
-    // shown from 20 % up, and always when the icon itself shows rain or snow (WMO codes from 51)
-    const chance = pp10 == null ? "" : pp10 >= 20 ? `${pp10}%` : today.weather_code[i] >= 51 ? (pp10 ? `${pp10}%` : "&lt;10%") : "";
+    // shown from 20 % up, and 10 % too when the icon itself shows rain or snow (WMO codes from 51); never 0 %
+    const chance = pp10 >= 20 || (pp10 >= 10 && today.weather_code[i] >= 51) ? `${pp10}%` : "";
     return `<div class="day"><span class="d">${name}</span>
       <span class="s" title="${esc(describe(today.weather_code[i])[0])}">${weatherIcon(today.weather_code[i])}</span>
       <span class="p" title="Chance of rain or snow">${chance && ICON.drop + chance}</span>
