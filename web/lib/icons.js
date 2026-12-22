@@ -60,10 +60,9 @@ export const ICON = {
   thunder: svg(cloud(0, -1.5) + '<path class="f" d="M12.8 13.2 9.6 18.2h3.1l-1.6 4.6 4.6-6.2h-3.2l1.8-3.4z"/>', "thunderstorm", 12.3, 12.3),
 
   // details
-  sunrise: svg('<path d="M2.5 19h19"/><path class="f" d="M7 19a5 5 0 0 1 10 0z"/>' +
-    rays(12, 19, 6.8, 9.2, [45, 135]) + '<path d="M12 12v-8M9.4 6.6 12 4l2.6 2.6"/>', "sunrise", 12, 11.5),
-  sunset: svg('<path d="M2.5 19h19"/><path class="f" d="M7 19a5 5 0 0 1 10 0z"/>' +
-    rays(12, 19, 6.8, 9.2, [45, 135]) + '<path d="M12 4v8M9.4 9.4 12 12l2.6-2.6"/>', "sunset", 12, 11.5),
+  // a half sun on the horizon and a large arrow: the arrow is what tells the two apart at text size
+  sunrise: svg('<path d="M2.5 20.5h19"/><path class="f" d="M6.5 20.5a5.5 5.5 0 0 1 11 0z"/><path d="M12 12V2.5M7.6 6.9 12 2.5l4.4 4.4"/>', "sunrise", 12, 11.5),
+  sunset: svg('<path d="M2.5 20.5h19"/><path class="f" d="M6.5 20.5a5.5 5.5 0 0 1 11 0z"/><path d="M12 2.5V12M7.6 7.6 12 12l4.4-4.4"/>', "sunset", 12, 11.5),
   wind: svg('<path d="M3 9h10.5a3 3 0 1 0-3-3"/><path d="M3 14h15a3 3 0 1 1-3 3"/>', "wind", 12, 11.5),
   drop: svg('<path class="f" d="M12 3.5c3.2 4.4 5.5 7.4 5.5 10.2a5.5 5.5 0 0 1-11 0c0-2.8 2.3-5.8 5.5-10.2z"/>', "chance of rain", 12, 11.35),
   gear: svg(`<path d="${gearPath()}"/><circle cx="12" cy="12" r="3"/>`, "settings"),

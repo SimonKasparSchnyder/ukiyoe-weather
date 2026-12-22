@@ -704,7 +704,7 @@ function renderWeather() {
     const code = data.hourly.weather_code[k];
     const night = hh < riseH || hh >= setH;
     const symbol = weatherIcon(code, night);
-    hours.push(`<div><span class="h">${String(hh).padStart(2, "0")}</span><span class="s">${symbol}</span><span class="t">${Math.round(data.hourly.temperature_2m[k])}°</span></div>`);
+    hours.push(`<div><span class="h">${i === 0 ? "Now" : String(hh).padStart(2, "0")}</span><span class="s">${symbol}</span><span class="t">${Math.round(data.hourly.temperature_2m[k])}°</span></div>`);
   }
   $("hours").innerHTML = hours.join("");
 
@@ -716,11 +716,14 @@ function renderWeather() {
     const a = ((today.temperature_2m_min[i] - lo) / span) * 100, b = ((today.temperature_2m_max[i] - lo) / span) * 100;
     const pp = today.precipitation_probability_max?.[i];
     const pp10 = pp == null ? null : Math.round(pp / 10) * 10; // to the nearest 10 %
+    // shown from 20 % up, and always when the icon itself shows rain or snow (WMO codes from 51)
+    const chance = pp10 == null ? "" : pp10 >= 20 ? `${pp10}%` : today.weather_code[i] >= 51 ? (pp10 ? `${pp10}%` : "&lt;10%") : "";
     return `<div class="day"><span class="d">${name}</span>
       <span class="s" title="${esc(describe(today.weather_code[i])[0])}">${weatherIcon(today.weather_code[i])}</span>
-      <span class="p" title="Chance of rain">${pp10 >= 20 ? `${ICON.drop}${pp10}%` : ""}</span>
+      <span class="p" title="Chance of rain or snow">${chance && ICON.drop + chance}</span>
+      <span class="lo" title="Low">${Math.round(today.temperature_2m_min[i])}°</span>
       <span class="range"><b style="left:${a}%;width:${Math.max(4, b - a)}%"></b></span>
-      <span class="lohi">${Math.round(today.temperature_2m_min[i])}° / ${Math.round(today.temperature_2m_max[i])}°</span></div>`;
+      <span class="hi" title="High">${Math.round(today.temperature_2m_max[i])}°</span></div>`;
   }).join("");
 }
 
