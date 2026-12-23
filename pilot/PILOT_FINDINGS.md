@@ -355,3 +355,25 @@ Simulated shows (7 weather types × 4 times of day × 12 months; share of sea pr
 | Sea, 0.35, at most 4 sea prints in 8 | 16–20% | 9% | 0.876–0.880 |
 
 The environment weight went down from 0.5 to 0.35. Near the sea, about one show in five is now a sea view, against one in ten inland. The weather match rose a little everywhere. A cap on sea prints made almost no difference at 0.35, so there is none. The cache key moved to v4, so places already looked up are looked up again with the sea check.
+
+## Round 10: onsen, mountains and winter
+
+Hand-picked from Minneapolis and the Rijksmuseum with hot-spring towns first, then winter and alpine scenes (`harvest_round10.py`, tags in `tags_r10_batch0.json`).
+
+- **No public-domain print of Yuzawa** turned up in either collection (searched "Yuzawa", 湯沢, "onsen", "hot spring"). Shinsui's hot-spring prints are marked In Copyright. Four other onsen views were added: Miyanoshita, Yumoto, Tōnosawa and Shiobara.
+- 74 tagged, 68 added. Four were repeats of designs already in the index. The greyscale image comparison missed them where the colours differ, so titles by the same artist now need a side-by-side look as well. Two small Yoshida prints (Reflection Lake, Isola Bella) were dropped: the picture is so small on the sheet that the 800 px image is blurry once cropped.
+- Formats are a little looser than before: narrow and wide sheets, and one complete triptych (Hiroshige's Kiso mountains in snow).
+
+| | Before | After |
+|---|---|---|
+| Prints | 516 | 584 |
+| Winter | 149 | 168 |
+| Snow falling | 67 | 74 |
+| Mountains | 117 | 170 |
+| Mountains in winter | 31 | 39 |
+| Onsen | 8 | 12 |
+| Shin hanga and 20th century | 201 | 217 |
+
+Ranking checks (top 8 over 5 weather types × 4 times of day × 3 winter dates): near Yuzawa the new prints take 17% of the places and the mean weather match rises from 0.895 to 0.902; in Tokyo they take 3% (0.887 → 0.889), as most show mountains.
+
+→ **584 prints**.

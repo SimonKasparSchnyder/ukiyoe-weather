@@ -43232,5 +43232,5672 @@
    "fuji": false,
    "evidence": "Two mallards swimming past withered lotus pods capped with snow; grey water and sky."
   }
+ },
+ {
+  "id": "mia-22468",
+  "design_id": "utagawa-hiroshige-miyanoshita",
+  "title": "Miyanoshita",
+  "artist": "Utagawa Hiroshige; Publisher: Ibaya Senzaburō",
+  "date": "second half 1830s",
+  "series": "The Journey to the Seven Hot Springs of Hakone (Hakone shichiyu meguri no uchi 箱根七湯巡之内)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/22468",
+  "image_url": "https://img.artsmia.org/web_objects_cache/022000/400/60/22468/mia_1008334_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4380,
+   3328
+  ],
+  "crop": [
+   0.01,
+   0.016,
+   0.978,
+   0.969
+  ],
+  "rotation": 0,
+  "crop_shape": "fan",
+  "palette": [
+   "#ddcdab",
+   "#5a5851",
+   "#898672"
+  ],
+  "colors": {
+   "paper": "#e0d1ae",
+   "accent_light": "#8e4639",
+   "accent_dark": "#6f8778",
+   "palette": [
+    "#e0d1ae",
+    "#5b5d55",
+    "#727567",
+    "#58524c",
+    "#40403c",
+    "#454946"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-onsen",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.8,
+    "cloudy": 0.2
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.6,
+    "dusk": 0.4
+   },
+   "moon": false,
+   "season": {
+    "summer": 0.6,
+    "autumn": 0.4
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 0.5,
+     "wild": 0.5
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": [
+     "onsen"
+    ]
+   },
+   "place": {
+    "name": "Miyanoshita, Hakone",
+    "lat": 35.243,
+    "lon": 139.06,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "Inns above a gorge under an orange-banded sky; travellers climb the path. Summer only from the fan format, weak."
+  }
+ },
+ {
+  "id": "mia-18124",
+  "design_id": "kawase-hasui-shiogama-shiobara",
+  "title": "Shiogama, Shiobara",
+  "artist": "Kawase Hasui; Publisher: Watanabe Shōzaburō",
+  "date": "Autumn 1918",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/18124",
+  "image_url": "https://img.artsmia.org/web_objects_cache/018000/100/20/18124/mia_39642a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1150,
+   2979
+  ],
+  "crop": [
+   0.029,
+   0.013,
+   0.939,
+   0.975
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#4d4942",
+   "#a9af98",
+   "#817965"
+  ],
+  "colors": {
+   "paper": "#e8e0cb",
+   "accent_light": "#3d3c39",
+   "accent_dark": "#80aeb0",
+   "palette": [
+    "#e8e0cb",
+    "#ceb587",
+    "#80aeb0",
+    "#696355",
+    "#bbad8b",
+    "#999076"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r10-onsen",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "autumn": 1.0
+   },
+   "seasonal_markers": [
+    "autumn_maples"
+   ],
+   "environment": {
+    "settlement": {
+     "town": 0.5,
+     "wild": 0.5
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": [
+     "onsen",
+     "forest"
+    ]
+   },
+   "place": {
+    "name": "Shiogama, Shiobara",
+    "lat": 36.97,
+    "lon": 139.82,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "Hillside and trees in autumn yellow and red above a clear stream and wooden bathing inns, pale blue sky."
+  }
+ },
+ {
+  "id": "mia-117487",
+  "design_id": "yoshida-hiroshi-self-published-bivouac-kitadake-and-ainodake",
+  "title": "Bivouac: Kitadake and Ainodake",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1928",
+  "series": "The Southern Japan Alps Series (Nihon minami Arupusu shū 日本南アルプス集)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/117487",
+  "image_url": "https://img.artsmia.org/web_objects_cache/117000/400/80/117487/mia_7007109_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   7067,
+   4774
+  ],
+  "crop": [
+   0.043,
+   0.085,
+   0.888,
+   0.87
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#8f8576",
+   "#5f544b",
+   "#a29b89"
+  ],
+  "colors": {
+   "paper": "#aea792",
+   "accent_light": "#48423f",
+   "accent_dark": "#48423f",
+   "palette": [
+    "#949081",
+    "#68584b",
+    "#aea792",
+    "#cdc3ab",
+    "#969385",
+    "#c8b79e"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "cloudy": 0.6,
+    "clear": 0.4
+   },
+   "wind": 0.1,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "summer": 1.0
+   },
+   "seasonal_markers": [
+    "lingering_snow"
+   ],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Below Kitadake, Southern Alps",
+    "lat": 35.65,
+    "lon": 138.23,
+    "precision_km": 5
+   },
+   "fuji": false,
+   "evidence": "Climbers cook at a tent below peaks streaked with summer snow; billowing grey-white cloud over the range."
+  }
+ },
+ {
+  "id": "mia-117459",
+  "design_id": "yoshida-hiroshi-self-published-mount-rainier",
+  "title": "Mount Rainier",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1925",
+  "series": "Untitled series known as The United States",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/117459",
+  "image_url": "https://img.artsmia.org/web_objects_cache/117000/400/50/117459/clark_20151023001504_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6140,
+   4465
+  ],
+  "crop": [
+   0.01,
+   0.026,
+   0.979,
+   0.95
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#8f857c",
+   "#595651",
+   "#c0ac95"
+  ],
+  "colors": {
+   "paper": "#e0caab",
+   "accent_light": "#4d4945",
+   "accent_dark": "#4d4945",
+   "palette": [
+    "#e0caab",
+    "#534f4b",
+    "#b2a089",
+    "#cdb99f",
+    "#9c8775",
+    "#747477"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.7,
+    "cloudy": 0.3
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.6,
+    "dusk": 0.4
+   },
+   "moon": false,
+   "season": {
+    "summer": 1.0
+   },
+   "seasonal_markers": [
+    "lingering_snow"
+   ],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": [
+     "forest"
+    ]
+   },
+   "place": {
+    "name": "Mount Rainier, Washington",
+    "lat": 46.78,
+    "lon": -121.73,
+    "precision_km": 5
+   },
+   "fuji": false,
+   "evidence": "Snow-streaked volcano over a meadow in flower and a still pond; warm, pale evening-like light."
+  }
+ },
+ {
+  "id": "mia-83093",
+  "design_id": "yoshida-hiroshi-self-published-el-capitan",
+  "title": "El Capitan",
+  "artist": "Yoshida Hiroshi (self-published); Carver: Yamagishi Kazue",
+  "date": "1925",
+  "series": "Untitled series known as The United States",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/83093",
+  "image_url": "https://img.artsmia.org/web_objects_cache/083000/000/90/83093/mia_7007135_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4856,
+   7198
+  ],
+  "crop": [
+   0.077,
+   0.088,
+   0.866,
+   0.872
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#4c6467",
+   "#a7b0a8",
+   "#94847d"
+  ],
+  "colors": {
+   "paper": "#b1beb4",
+   "accent_light": "#4f7681",
+   "accent_dark": "#4f7681",
+   "palette": [
+    "#b1beb4",
+    "#ad9289",
+    "#ddcfb8",
+    "#4d5d59",
+    "#8f8e8c",
+    "#d0bfa8"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": [
+     "forest"
+    ]
+   },
+   "place": {
+    "name": "El Capitan, Yosemite",
+    "lat": 37.72,
+    "lon": -119.64,
+    "precision_km": 3
+   },
+   "fuji": false,
+   "evidence": "Sunlit granite wall under an even blue sky beside a still river; nothing pins the season."
+  }
+ },
+ {
+  "id": "mia-117461",
+  "design_id": "yoshida-hiroshi-self-published-matterhorn",
+  "title": "Matterhorn",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1925",
+  "series": "Untitled series known as Europe",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/117461",
+  "image_url": "https://img.artsmia.org/web_objects_cache/117000/400/60/117461/clark_20151023001507_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4730,
+   6590
+  ],
+  "crop": [
+   0.035,
+   0.026,
+   0.934,
+   0.949
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#8f7d6f",
+   "#a29a8a",
+   "#6a5c53"
+  ],
+  "colors": {
+   "paper": "#96aaa9",
+   "accent_light": "#64564e",
+   "accent_dark": "#81999d",
+   "palette": [
+    "#96aaa9",
+    "#967c63",
+    "#7c6757",
+    "#bd9e75",
+    "#64564e",
+    "#cdbba0"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.7,
+    "cloudy": 0.3
+   },
+   "wind": 0.1,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "summer": 0.5,
+    "autumn": 0.5
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Zermatt",
+    "lat": 46.02,
+    "lon": 7.748,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "Blue sky with torn white clouds behind the snowy Matterhorn; brown-gold meadows around the village suggest late summer or autumn."
+  }
+ },
+ {
+  "id": "mia-83106",
+  "design_id": "yoshida-hiroshi-self-published-lushan",
+  "title": "Lushan",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1939",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/83106",
+  "image_url": "https://img.artsmia.org/web_objects_cache/083000/100/00/83106/mia_7007088_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   7200,
+   4707
+  ],
+  "crop": [
+   0.045,
+   0.072,
+   0.868,
+   0.88
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#96a1a0",
+   "#e3d5c7",
+   "#80807d"
+  ],
+  "colors": {
+   "paper": "#e7d9cb",
+   "accent_light": "#74645d",
+   "accent_dark": "#74645d",
+   "palette": [
+    "#e7d9cb",
+    "#9da8a6",
+    "#8d9c9c",
+    "#98a2a2",
+    "#d9ccbf",
+    "#eaddce"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "cloudy": 0.7,
+    "clear": 0.2,
+    "mist": 0.1
+   },
+   "wind": 0.1,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.5,
+    "dusk": 0.5
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 0.5,
+     "wild": 0.5
+    },
+    "water": {
+     "lake": 0.6,
+     "river": 0.4
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Lushan from the Yangtze near Jiujiang",
+    "lat": 29.73,
+    "lon": 116.0,
+    "precision_km": 15
+   },
+   "fuji": false,
+   "evidence": "Layered cloud and a cloud belt across the mountain; still water with moored junks in subdued light."
+  }
+ },
+ {
+  "id": "mia-83030",
+  "design_id": "yoshida-hiroshi-self-published-sanhu-island",
+  "title": "Sanhu Island",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1941",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/83030",
+  "image_url": "https://img.artsmia.org/web_objects_cache/083000/000/30/83030/mia_7007187_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4790,
+   3682
+  ],
+  "crop": [
+   0.09,
+   0.153,
+   0.786,
+   0.75
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#a79a81",
+   "#947f68",
+   "#d9cab2"
+  ],
+  "colors": {
+   "paper": "#decfb4",
+   "accent_light": "#7b6a54",
+   "accent_dark": "#9d9b83",
+   "palette": [
+    "#decfb4",
+    "#d0b48f",
+    "#a79a85",
+    "#9d917d",
+    "#b5a98c",
+    "#d5c9b2"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.6,
+    "dusk": 0.4
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 0.7,
+     "town": 0.3
+    },
+    "water": {
+     "sea": 0.5,
+     "river": 0.5
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Junks on still water below a bare, sunlit rock mountain under a pale warm sky."
+  }
+ },
+ {
+  "id": "mia-58681",
+  "design_id": "yoshida-hiroshi-self-published-xiaogushan",
+  "title": "Xiaogushan",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1939",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/58681",
+  "image_url": "https://img.artsmia.org/web_objects_cache/058000/600/80/58681/mia_7007078_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4648,
+   7068
+  ],
+  "crop": [
+   0.057,
+   0.077,
+   0.893,
+   0.888
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#c8b29e",
+   "#d1c2b6",
+   "#968a7f"
+  ],
+  "colors": {
+   "paper": "#eee1d3",
+   "accent_light": "#7a7570",
+   "accent_dark": "#dac7bb",
+   "palette": [
+    "#eee1d3",
+    "#d1b7a0",
+    "#dac7bb",
+    "#ccd1c9",
+    "#87807a",
+    "#dfd0c4"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "cloudy": 0.6,
+    "clear": 0.4
+   },
+   "wind": 0.1,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 0.8,
+     "town": 0.2
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": [
+     "temple_shrine"
+    ]
+   },
+   "place": {
+    "name": "Xiaogushan, Yangtze River",
+    "lat": 30.06,
+    "lon": 116.58,
+    "precision_km": 5
+   },
+   "fuji": false,
+   "evidence": "Large white and grey clouds with patches of blue over an island temple; sails on the brown river."
+  }
+ },
+ {
+  "id": "mia-117529",
+  "design_id": "yoshida-hiroshi-self-published-fuji-new-grand-hotel-lake-yam",
+  "title": "Fuji New Grand Hotel, Lake Yamanaka",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "c. 1937",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/117529",
+  "image_url": "https://img.artsmia.org/web_objects_cache/117000/500/20/117529/mia_7007063_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4752,
+   6915
+  ],
+  "crop": [
+   0.082,
+   0.06,
+   0.865,
+   0.902
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#c1b290",
+   "#626961",
+   "#ab9978"
+  ],
+  "colors": {
+   "paper": "#c2ae8e",
+   "accent_light": "#575752",
+   "accent_dark": "#575752",
+   "palette": [
+    "#687670",
+    "#78816e",
+    "#b79775",
+    "#5f615a",
+    "#c2ae8e",
+    "#c8b795"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.9,
+    "cloudy": 0.1
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "spring": 0.7,
+    "summer": 0.3
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 0.6,
+     "wild": 0.4
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": [
+     "forest"
+    ]
+   },
+   "place": {
+    "name": "Lake Yamanaka",
+    "lat": 35.41,
+    "lon": 138.87,
+    "precision_km": 3
+   },
+   "fuji": true,
+   "evidence": "Snowy Fuji over the lake; fresh light greens and pink shrubs around the hotel point to late spring."
+  }
+ },
+ {
+  "id": "mia-61655",
+  "design_id": "utagawa-hiroshige-no-49-hosokute",
+  "title": "No. 49, Hosokute",
+  "artist": "Utagawa Hiroshige; Publisher: Iseya Rihei",
+  "date": "c. 1835–38",
+  "series": "The Sixty-nine Stations of the Kisokaidō (Kisokaidō rokujūkyū tsugi no uchi 木曽海道六拾九之内)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/61655",
+  "image_url": "https://img.artsmia.org/web_objects_cache/061000/600/50/61655/20021015_mia341_2179_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2801,
+   1833
+  ],
+  "crop": [
+   0.015,
+   0.025,
+   0.967,
+   0.945
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#696b5e",
+   "#4c4542",
+   "#dcc9ac"
+  ],
+  "colors": {
+   "paper": "#d6bfa4",
+   "accent_light": "#634e47",
+   "accent_dark": "#5c7667",
+   "palette": [
+    "#d6bfa4",
+    "#e5d0b0",
+    "#5c7667",
+    "#634e47",
+    "#514841",
+    "#e7d4b6"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.7,
+    "dawn": 0.3
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 0.5,
+     "rural": 0.5
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "hilly": 0.6,
+     "mountain": 0.4
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Hosokute (Kisokaidō station)",
+    "lat": 35.43,
+    "lon": 137.3,
+    "precision_km": 3
+   },
+   "fuji": false,
+   "evidence": "Travellers climb past leaning pines above the village; pale sky with a violet horizon band."
+  }
+ },
+ {
+  "id": "mia-61658",
+  "design_id": "utagawa-hiroshige-no-45-ochiai",
+  "title": "No. 45, Ochiai",
+  "artist": "Utagawa Hiroshige; Publisher: Iseya Rihei",
+  "date": "c. 1835–38",
+  "series": "The Sixty-nine Stations of the Kisokaidō (Kisokaidō rokujūkyū tsugi no uchi 木曽海道六拾九之内)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/61658",
+  "image_url": "https://img.artsmia.org/web_objects_cache/061000/600/50/61658/20021015_mia341_2172_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2821,
+   1920
+  ],
+  "crop": [
+   0.005,
+   0.02,
+   0.981,
+   0.961
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#7d8473",
+   "#9ca58e",
+   "#50514d"
+  ],
+  "colors": {
+   "paper": "#dfcfb0",
+   "accent_light": "#7f8873",
+   "accent_dark": "#839d86",
+   "palette": [
+    "#dfcfb0",
+    "#839d86",
+    "#7f8873",
+    "#6e6758",
+    "#383532",
+    "#b0a086"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 0.6,
+     "rural": 0.4
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": [
+     "bridge",
+     "forest"
+    ]
+   },
+   "place": {
+    "name": "Ochiai (Kisokaidō station)",
+    "lat": 35.53,
+    "lon": 137.53,
+    "precision_km": 3
+   },
+   "fuji": false,
+   "evidence": "A procession winds from the bridge up to the station below blue mountains; clear pale sky."
+  }
+ },
+ {
+  "id": "mia-9175",
+  "design_id": "utagawa-hiroshige-no-39-agematsu",
+  "title": "No. 39, Agematsu",
+  "artist": "Utagawa Hiroshige; Publisher: Iseya Rihei",
+  "date": "c. 1835–38",
+  "series": "The Sixty-nine Stations of the Kisokaidō (Kisokaidō rokujūkyū tsugi no uchi 木曽海道六拾九之内)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/9175",
+  "image_url": "https://img.artsmia.org/web_objects_cache/009000/100/70/9175/mia_49336a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   5106,
+   3279
+  ],
+  "crop": [
+   0.014,
+   0.012,
+   0.974,
+   0.973
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#8b8f7d",
+   "#4a5854",
+   "#dbcfa8"
+  ],
+  "colors": {
+   "paper": "#e3cf99",
+   "accent_light": "#365356",
+   "accent_dark": "#708881",
+   "palette": [
+    "#e3cf99",
+    "#e4dcc5",
+    "#dfc893",
+    "#829185",
+    "#2e4247",
+    "#9aa898"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.6,
+    "cloudy": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": [
+     "waterfall",
+     "bridge"
+    ]
+   },
+   "place": {
+    "name": "Ono Falls, Agematsu",
+    "lat": 35.77,
+    "lon": 137.69,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "Travellers on a bridge look at the Ono waterfall in a narrow gorge; grey sky wedge, even light."
+  }
+ },
+ {
+  "id": "mia-61666",
+  "design_id": "eisen-no-21-oiwake-station-distant-view-of-mount-asama",
+  "title": "No. 21, Oiwake Station: Distant View of Mount Asama",
+  "artist": "Eisen 英泉; Publisher: Iseya Rihei",
+  "date": "c. 1835–38",
+  "series": "The Sixty-nine Stations of the Kisokaidō, here called Kisokaidō 木曾街道",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/61666",
+  "image_url": "https://img.artsmia.org/web_objects_cache/061000/600/60/61666/20021016_mia341_2175_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2864,
+   1999
+  ],
+  "crop": [
+   0.006,
+   0.007,
+   0.983,
+   0.982
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#c5b18f",
+   "#514f4a",
+   "#a29278"
+  ],
+  "colors": {
+   "paper": "#c3af8e",
+   "accent_light": "#7e6657",
+   "accent_dark": "#7e6657",
+   "palette": [
+    "#c3af8e",
+    "#bba788",
+    "#e3cca0",
+    "#c8b390",
+    "#dfc398",
+    "#303132"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.6,
+    "dusk": 0.4
+   },
+   "moon": false,
+   "season": {
+    "autumn": 0.7,
+    "winter": 0.3
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 0.5,
+     "wild": 0.5
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Oiwake (Kisokaidō station)",
+    "lat": 36.34,
+    "lon": 138.55,
+    "precision_km": 3
+   },
+   "fuji": false,
+   "evidence": "Packhorse below Mount Asama; dry grass, cut sheaves and thin trees suggest late autumn; red horizon glow."
+  }
+ },
+ {
+  "id": "mia-63875",
+  "design_id": "eisen-no-36-yabuhara-the-ink-stone-spring-at-torii-pass",
+  "title": "No. 36, Yabuhara: The Ink-stone Spring at Torii Pass",
+  "artist": "Eisen 英泉; Publisher: Takenouchi Magohachi",
+  "date": "c. 1835–38",
+  "series": "The Sixty-nine Stations of the Kisokaidō, here called Kisokaidō 木曾街道",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/63875",
+  "image_url": "https://img.artsmia.org/web_objects_cache/063000/800/70/63875/mia_40852a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2820,
+   1925
+  ],
+  "crop": [
+   0.013,
+   0.018,
+   0.978,
+   0.969
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#58554f",
+   "#8a866f",
+   "#e6d9b7"
+  ],
+  "colors": {
+   "paper": "#e8d9b7",
+   "accent_light": "#83604f",
+   "accent_dark": "#a77c62",
+   "palette": [
+    "#e8d9b7",
+    "#657264",
+    "#5e5a4e",
+    "#e3d7b8",
+    "#678e7e",
+    "#3f3f41"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 0.9,
+    "mist": 0.1
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.6,
+    "dusk": 0.4
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "none": 0.8,
+     "river": 0.2
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": [
+     "forest"
+    ]
+   },
+   "place": {
+    "name": "Torii Pass, Yabuhara",
+    "lat": 35.95,
+    "lon": 137.8,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "Travellers rest at the spring on the pass with a blue mountain opposite; orange glow at the top and horizon."
+  }
+ },
+ {
+  "id": "mia-22532",
+  "design_id": "eisen-no-11-honj-station-crossing-the-kanna-river",
+  "title": "No. 11, Honjō Station: Crossing the Kanna River",
+  "artist": "Eisen 英泉; Publisher: Takenouchi Magohachi",
+  "date": "c. 1835–38",
+  "series": "The Sixty-nine Stations of the Kisokaidō, here called The Stations of the Kiso Road (Kisoji no eki 支蘓路ノ駅)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/22532",
+  "image_url": "https://img.artsmia.org/web_objects_cache/022000/500/30/22532/mia_41010a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2767,
+   1941
+  ],
+  "crop": [
+   0.01,
+   0.016,
+   0.981,
+   0.973
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#e1d4b2",
+   "#507a8b",
+   "#8d8275"
+  ],
+  "colors": {
+   "paper": "#e4d8ba",
+   "accent_light": "#548496",
+   "accent_dark": "#548496",
+   "palette": [
+    "#548496",
+    "#e4d8ba",
+    "#e1d4b3",
+    "#ddd0b6",
+    "#8a8e85",
+    "#929185"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dawn": 0.5,
+    "day": 0.5
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 0.7,
+     "rural": 0.3
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "mountain": 0.6,
+     "flat": 0.4
+    },
+    "flags": [
+     "bridge"
+    ]
+   },
+   "place": {
+    "name": "Kanna River near Honjō",
+    "lat": 36.27,
+    "lon": 139.15,
+    "precision_km": 4
+   },
+   "fuji": false,
+   "evidence": "A procession crosses the river bridge under a red horizon and yellow sky; setting out in the morning is likely."
+  }
+ },
+ {
+  "id": "mia-61674",
+  "design_id": "eisen-no-41-nojiri-distant-view-of-the-ina-river-bridge",
+  "title": "No. 41, Nojiri: Distant View of the Ina River Bridge",
+  "artist": "Eisen 英泉; Publisher: Takenouchi Magohachi",
+  "date": "c. 1835–38",
+  "series": "The Sixty-nine Stations of the Kisokaidō, here called The Stations of the Kiso Road (Kisoji no eki 木曾路駅)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/61674",
+  "image_url": "https://img.artsmia.org/web_objects_cache/061000/600/70/61674/20021016_mia341_2186_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2801,
+   1980
+  ],
+  "crop": [
+   0.013,
+   0.011,
+   0.976,
+   0.97
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#6b6f5f",
+   "#3b5b55",
+   "#e4cda8"
+  ],
+  "colors": {
+   "paper": "#e3cba7",
+   "accent_light": "#3c6b61",
+   "accent_dark": "#587b63",
+   "palette": [
+    "#e3cba7",
+    "#618367",
+    "#587b63",
+    "#546259",
+    "#c09f86",
+    "#979380"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.6,
+    "dusk": 0.4
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 0.9,
+     "town": 0.1
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": [
+     "bridge",
+     "waterfall"
+    ]
+   },
+   "place": {
+    "name": "Ina River Bridge, Nojiri",
+    "lat": 35.67,
+    "lon": 137.63,
+    "precision_km": 3
+   },
+   "fuji": false,
+   "evidence": "A high bridge over a foaming torrent between green cliffs; red band at the top of a pale sky."
+  }
+ },
+ {
+  "id": "mia-61649",
+  "design_id": "utagawa-hiroshige-no-12-shinmachi",
+  "title": "No. 12, Shinmachi",
+  "artist": "Utagawa Hiroshige; Publisher: Iseya Rihei",
+  "date": "c. 1835–38",
+  "series": "The Sixty-nine Stations of the Kisokaidō (Kisokaidō rokujūkyū tsugi no uchi 木曽海道六拾九之内)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/61649",
+  "image_url": "https://img.artsmia.org/web_objects_cache/061000/600/40/61649/20021015_mia341_2166_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2825,
+   1926
+  ],
+  "crop": [
+   0.019,
+   0.028,
+   0.969,
+   0.943
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#5d6f66",
+   "#3b5c5f",
+   "#f4d9aa"
+  ],
+  "colors": {
+   "paper": "#f3d7a9",
+   "accent_light": "#4c7e77",
+   "accent_dark": "#f2c084",
+   "palette": [
+    "#4c7e77",
+    "#f3d7a9",
+    "#f2c084",
+    "#b29e82",
+    "#4c605a",
+    "#f5dbad"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.8,
+    "cloudy": 0.2
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 0.8,
+    "dawn": 0.2
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 0.6,
+     "town": 0.4
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "hilly": 0.8,
+     "mountain": 0.2
+    },
+    "flags": [
+     "bridge"
+    ]
+   },
+   "place": {
+    "name": "Shinmachi (Kisokaidō station)",
+    "lat": 36.27,
+    "lon": 139.11,
+    "precision_km": 3
+   },
+   "fuji": false,
+   "evidence": "Strong orange sky with pink cloud over the river and dark pines, clearly evening-like."
+  }
+ },
+ {
+  "id": "mia-61660",
+  "design_id": "utagawa-hiroshige-no-14-takasaki",
+  "title": "No. 14, Takasaki",
+  "artist": "Utagawa Hiroshige; Publisher: Takenouchi Magohachi",
+  "date": "c. 1835–38",
+  "series": "The Sixty-nine Stations of the Kisokaidō (Kisokaidō rokujūkyū tsugi no uchi 木曽海道六拾九之内)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/61660",
+  "image_url": "https://img.artsmia.org/web_objects_cache/061000/600/60/61660/20021015_mia341_2178_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   3043,
+   2044
+  ],
+  "crop": [
+   0.016,
+   0.013,
+   0.967,
+   0.968
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#908c7e",
+   "#b2a78f",
+   "#575b5b"
+  ],
+  "colors": {
+   "paper": "#ac9d89",
+   "accent_light": "#20374d",
+   "accent_dark": "#668b8d",
+   "palette": [
+    "#ac9d89",
+    "#e8d0ab",
+    "#887463",
+    "#574d47",
+    "#e8cca4",
+    "#9e8c77"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.6,
+    "dusk": 0.4
+   },
+   "moon": false,
+   "season": {
+    "summer": 0.6,
+    "autumn": 0.4
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 0.7,
+     "rural": 0.3
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "mountain": 0.7,
+     "hilly": 0.3
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Takasaki (Kisokaidō station)",
+    "lat": 36.33,
+    "lon": 139.0,
+    "precision_km": 3
+   },
+   "fuji": false,
+   "evidence": "Travellers beside the river below a blue mountain, orange horizon; an open fan hints weakly at summer."
+  }
+ },
+ {
+  "id": "mia-61664",
+  "design_id": "utagawa-hiroshige-no-24-shionata",
+  "title": "No. 24, Shionata",
+  "artist": "Utagawa Hiroshige; Publisher: Iseya Rihei",
+  "date": "c. 1835–38",
+  "series": "The Sixty-nine Stations of the Kisokaidō (Kisokaidō rokujūkyū tsugi no uchi 木曽海道六拾九之内)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/61664",
+  "image_url": "https://img.artsmia.org/web_objects_cache/061000/600/60/61664/20021016_mia341_2169_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2930,
+   2004
+  ],
+  "crop": [
+   0.016,
+   0.031,
+   0.968,
+   0.943
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#d7bb91",
+   "#929983",
+   "#424846"
+  ],
+  "colors": {
+   "paper": "#e3d2b2",
+   "accent_light": "#806656",
+   "accent_dark": "#d5b582",
+   "palette": [
+    "#e3d2b2",
+    "#61594f",
+    "#403b36",
+    "#a77f65",
+    "#b1ab91",
+    "#727d6b"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.9,
+    "cloudy": 0.1
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 0.8,
+    "day": 0.2
+   },
+   "moon": false,
+   "season": {
+    "summer": 0.7,
+    "autumn": 0.3
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 0.6,
+     "town": 0.4
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "mountain": 0.6,
+     "flat": 0.4
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Shionata (Kisokaidō station)",
+    "lat": 36.27,
+    "lon": 138.41,
+    "precision_km": 3
+   },
+   "fuji": false,
+   "evidence": "Orange dusk sky over the river; half-naked ferry porters rest by a tea stall, so a warm season."
+  }
+ },
+ {
+  "id": "mia-61646",
+  "design_id": "utagawa-hiroshige-no-65-takamiya",
+  "title": "No. 65, Takamiya",
+  "artist": "Utagawa Hiroshige; Publisher: Iseya Rihei",
+  "date": "c. 1835–38",
+  "series": "The Sixty-nine Stations of the Kisokaidō (Kisokaidō rokujūkyū tsugi no uchi 木曽海道六拾九之内)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/61646",
+  "image_url": "https://img.artsmia.org/web_objects_cache/061000/600/40/61646/20021015_mia341_2176_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2839,
+   2007
+  ],
+  "crop": [
+   0.009,
+   0.011,
+   0.982,
+   0.979
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#898677",
+   "#62605a",
+   "#bbad95"
+  ],
+  "colors": {
+   "paper": "#e1ceae",
+   "accent_light": "#637f72",
+   "accent_dark": "#b08e7a",
+   "palette": [
+    "#e1ceae",
+    "#b08e7a",
+    "#637f72",
+    "#d1bc9d",
+    "#7b7063",
+    "#53615d"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 0.7,
+     "rural": 0.3
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "flat": 0.7,
+     "mountain": 0.3
+    },
+    "flags": [
+     "bridge"
+    ]
+   },
+   "place": {
+    "name": "Takamiya (Kisokaidō station)",
+    "lat": 35.24,
+    "lon": 136.26,
+    "precision_km": 3
+   },
+   "fuji": false,
+   "evidence": "Hemp carriers by a nearly dry river bed with bridge trestles; clear pale sky, daylight."
+  }
+ },
+ {
+  "id": "mia-124812",
+  "design_id": "utagawa-hiroshige-nissaka-sayo-mountain-pass",
+  "title": "Nissaka: Sayo Mountain Pass",
+  "artist": "Utagawa Hiroshige; Publisher: Takenouchi Magohachi",
+  "date": "c. 1832–33",
+  "series": "The Fifty-three Stations along the Tōkaidō (Tōkaidō gojūsan tsugi no uchi 東海道五十三次之内), also known as the First Tōkaidō or Hōeidō Tōkaidō",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/124812",
+  "image_url": "https://img.artsmia.org/web_objects_cache/124000/800/10/124812/mia_7001737_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   9232,
+   6257
+  ],
+  "crop": [
+   0.016,
+   0.024,
+   0.973,
+   0.954
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#7e6d58",
+   "#575147",
+   "#ab9b7a"
+  ],
+  "colors": {
+   "paper": "#cbbea1",
+   "accent_light": "#7b5f4b",
+   "accent_dark": "#7b5f4b",
+   "palette": [
+    "#cbbea1",
+    "#857660",
+    "#7a6b55",
+    "#c4ae81",
+    "#7d715c",
+    "#5b5549"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.7,
+    "dawn": 0.3
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 0.8,
+     "rural": 0.2
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "mountain": 0.7,
+     "hilly": 0.3
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Sayo Pass, Nissaka",
+    "lat": 34.8,
+    "lon": 138.08,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "The steep pass with travellers around the night-weeping stone; clear pale sky."
+  }
+ },
+ {
+  "id": "mia-60574",
+  "design_id": "utagawa-hiroshige-hakone",
+  "title": "Hakone",
+  "artist": "Utagawa Hiroshige; Publisher: Ezakiya Kichibei",
+  "date": "1841–42",
+  "series": "The Fifty-three Stations along the Tōkaidō (Tōkaidō gojūsan tsugi no uchi 東海道五十三次之内), also known as the Gyōsho Tōkaidō",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/60574",
+  "image_url": "https://img.artsmia.org/web_objects_cache/060000/500/70/60574/20020924_mia341_2029_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   3044,
+   1956
+  ],
+  "crop": [
+   0.025,
+   0.02,
+   0.955,
+   0.965
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#a1a98f",
+   "#b6bea0",
+   "#82817c"
+  ],
+  "colors": {
+   "paper": "#f9eccb",
+   "accent_light": "#4c6377",
+   "accent_dark": "#9eb898",
+   "palette": [
+    "#96aa8c",
+    "#9eb898",
+    "#f9eccb",
+    "#7a8f87",
+    "#d9c5a4",
+    "#a5bfa1"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "autumn": 0.6,
+    "summer": 0.4
+   },
+   "seasonal_markers": [
+    "autumn_grasses"
+   ],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "none": 0.7,
+     "river": 0.3
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Hakone Pass, Izu-Sagami border",
+    "lat": 35.19,
+    "lon": 139.03,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "Palanquin on the rocky pass; tall grasses on the slopes lean to late summer or autumn."
+  }
+ },
+ {
+  "id": "mia-34696",
+  "design_id": "utagawa-hiroshige-hakone",
+  "title": "Hakone",
+  "artist": "Utagawa Hiroshige; Publisher: Sanoya Kihei",
+  "date": "c. 1840–42",
+  "series": "Fifty-three Stations along the Tōkaidō (Tōkaidō gojūsan tsugi 東海道五十三次), also known as the Kyōka Tōkaidō",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/34696",
+  "image_url": "https://img.artsmia.org/web_objects_cache/034000/600/90/34696/20021017_mia341_1964_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2846,
+   2035
+  ],
+  "crop": [
+   0.03,
+   0.03,
+   0.925,
+   0.945
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#998d7a",
+   "#44423e",
+   "#655b53"
+  ],
+  "colors": {
+   "paper": "#e1cea5",
+   "accent_light": "#79675c",
+   "accent_dark": "#79675c",
+   "palette": [
+    "#52504c",
+    "#a99c86",
+    "#e1cea5",
+    "#5d5b55",
+    "#e4d2a8",
+    "#4e4d48"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.1,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "night": 0.7,
+    "dawn": 0.3
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Hakone Pass",
+    "lat": 35.2,
+    "lon": 139.03,
+    "precision_km": 3
+   },
+   "fuji": false,
+   "evidence": "Porters light the mountain road with flaming torches between dark slopes; night or before dawn."
+  }
+ },
+ {
+  "id": "mia-60576",
+  "design_id": "utagawa-hiroshige-raining-at-suzuka-mountain-in-tsuchiyama",
+  "title": "Tsuchiyama: Rain at Suzuka Mountain",
+  "artist": "Utagawa Hiroshige",
+  "date": "1841–42",
+  "series": "The Fifty-three Stations along the Tōkaidō (Tōkaidō gojūsan tsugi no uchi 東海道五十三次之内), also known as the Gyōsho Tōkaidō",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/60576",
+  "image_url": "https://img.artsmia.org/web_objects_cache/060000/500/70/60576/20020924_mia341_2040_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   3068,
+   1917
+  ],
+  "crop": [
+   0.02,
+   0.015,
+   0.945,
+   0.945
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#989e91",
+   "#b5b5a0",
+   "#70726f"
+  ],
+  "colors": {
+   "paper": "#e8d9b7",
+   "accent_light": "#587075",
+   "accent_dark": "#a67d70",
+   "palette": [
+    "#e8d9b7",
+    "#8aaeab",
+    "#bca285",
+    "#7e9592",
+    "#707f7f",
+    "#83a6a2"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "rain": 1.0
+   },
+   "wind": 0.2,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "river": 0.5,
+     "none": 0.5
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Suzuka mountains, Tsuchiyama",
+    "lat": 34.9,
+    "lon": 136.34,
+    "precision_km": 4
+   },
+   "fuji": false,
+   "evidence": "Title and rain lines; porters in straw capes wade through the water on the mountain road."
+  }
+ },
+ {
+  "id": "mia-34708",
+  "design_id": "utagawa-hiroshige-okabe-view-of-mount-utsu",
+  "title": "Okabe: View of Mount Utsu",
+  "artist": "Utagawa Hiroshige; Publisher: Sanoya Kihei",
+  "date": "c. 1840–42",
+  "series": "Fifty-three Stations along the Tōkaidō (Tōkaidō gojūsan tsugi 東海道五十三次), also known as the Kyōka Tōkaidō",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/34708",
+  "image_url": "https://img.artsmia.org/web_objects_cache/034000/700/00/34708/mia_40360a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2622,
+   1956
+  ],
+  "crop": [
+   0.011,
+   0.015,
+   0.98,
+   0.966
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#93ab8c",
+   "#757e70",
+   "#f4e9c6"
+  ],
+  "colors": {
+   "paper": "#f0e6c4",
+   "accent_light": "#8c7667",
+   "accent_dark": "#7ca285",
+   "palette": [
+    "#f0e6c4",
+    "#f6ecce",
+    "#f4e9cc",
+    "#f4eac9",
+    "#7ca285",
+    "#92af8f"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 0.6,
+     "rural": 0.4
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "mountain": 0.6,
+     "hilly": 0.4
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Utsu Pass, Okabe",
+    "lat": 34.93,
+    "lon": 138.3,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "Palanquin and traveller on the green Utsu pass by a tea house; clear sky above white cloud."
+  }
+ },
+ {
+  "id": "mia-61021",
+  "design_id": "utagawa-hiroshige-view-of-the-fudesute-mountain-in-sakanoshi",
+  "title": "Sakanoshita: View of Mount Fudesute",
+  "artist": "Utagawa Hiroshige; Publisher: Sanoya Kihei",
+  "date": "c. 1840–42",
+  "series": "Fifty-three Stations along the Tōkaidō (Tōkaidō gojūsan tsugi 東海道五十三次), also known as the Kyōka Tōkaidō",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/61021",
+  "image_url": "https://img.artsmia.org/web_objects_cache/061000/000/20/61021/mia_31810a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2552,
+   1817
+  ],
+  "crop": [
+   0.039,
+   0.012,
+   0.953,
+   0.972
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#b7a694",
+   "#363536",
+   "#797b73"
+  ],
+  "colors": {
+   "paper": "#f0d8b4",
+   "accent_light": "#5a7371",
+   "accent_dark": "#5a7371",
+   "palette": [
+    "#f0d8b4",
+    "#191c1f",
+    "#b9a896",
+    "#c5ae98",
+    "#4d4b48",
+    "#a49689"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.9,
+    "cloudy": 0.1
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.7,
+    "dusk": 0.3
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 0.9,
+     "rural": 0.1
+    },
+    "water": {
+     "none": 0.8,
+     "river": 0.2
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Fudesute Mountain, Sakanoshita",
+    "lat": 34.87,
+    "lon": 136.37,
+    "precision_km": 3
+   },
+   "fuji": false,
+   "evidence": "Travellers admire the rugged mountain across the valley; pale sky with a pink cloud band."
+  }
+ },
+ {
+  "id": "mia-61016",
+  "design_id": "utagawa-hiroshige-13-numazu-the-ashigara-mountains-and-the-f",
+  "title": "Numazu: The Ashigara Mountains and the Foot of Mt. Fuji",
+  "artist": "Utagawa Hiroshige; Publisher: Tsutaya Kichizō",
+  "date": "c. 1850–51",
+  "series": "Tōkaidō: The Fifty-three Stations (Tōkaidō: Gojūsan tsugi no uchi 東海道　五十三次之内), also known as the Tsutakichi Tōkaidō",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/61016",
+  "image_url": "https://img.artsmia.org/web_objects_cache/061000/000/10/61016/20020926_mia341_2069_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2675,
+   2001
+  ],
+  "crop": [
+   0.009,
+   0.04,
+   0.975,
+   0.92
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#dfd1b3",
+   "#3f4144",
+   "#b3a58d"
+  ],
+  "colors": {
+   "paper": "#a9a799",
+   "accent_light": "#877367",
+   "accent_dark": "#877367",
+   "palette": [
+    "#585450",
+    "#676865",
+    "#a9a799",
+    "#434343",
+    "#e6d7b8",
+    "#e2d4b5"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 0.6,
+    "dawn": 0.4
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 0.7,
+     "rural": 0.3
+    },
+    "water": {
+     "river": 0.5,
+     "wetland": 0.5
+    },
+    "terrain": {
+     "mountain": 0.6,
+     "flat": 0.4
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Numazu",
+    "lat": 35.1,
+    "lon": 138.86,
+    "precision_km": 3
+   },
+   "fuji": true,
+   "evidence": "Red horizon behind pines, thatched tea houses and Fuji's foot; morning or evening traffic on the road."
+  }
+ },
+ {
+  "id": "mia-60523",
+  "design_id": "utagawa-hiroshige-in-the-mountains-of-izu-province",
+  "title": "In the Mountains of Izu Province",
+  "artist": "Utagawa Hiroshige; Publisher: Tsutaya Kichizō",
+  "date": "1858, 4th month",
+  "series": "Thirty-six Views of Mount Fuji (Fuji sanjūrokkei 冨士三十六景)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/60523",
+  "image_url": "https://img.artsmia.org/web_objects_cache/060000/500/20/60523/20020516_mia341_1685_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1853,
+   2784
+  ],
+  "crop": [
+   0.028,
+   0.011,
+   0.942,
+   0.979
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#145f5d",
+   "#485a4f",
+   "#a4a591"
+  ],
+  "colors": {
+   "paper": "#ddc4a0",
+   "accent_light": "#0c7669",
+   "accent_dark": "#8d5e4c",
+   "palette": [
+    "#6d928d",
+    "#ddc4a0",
+    "#0c7669",
+    "#2e4e48",
+    "#2c6258",
+    "#abb09c"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.8,
+    "cloudy": 0.2
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": [
+     "waterfall",
+     "forest"
+    ]
+   },
+   "place": {
+    "name": "Mountains of Izu",
+    "lat": 34.88,
+    "lon": 138.93,
+    "precision_km": 15
+   },
+   "fuji": true,
+   "evidence": "A broad waterfall between wooded green slopes, Fuji behind drifting clouds in a light sky."
+  }
+ },
+ {
+  "id": "mia-60536",
+  "design_id": "utagawa-hiroshige-shiojiri-pass-in-shinano-province",
+  "title": "Shiojiri Pass in Shinano Province",
+  "artist": "Utagawa Hiroshige; Publisher: Tsutaya Kichizō",
+  "date": "1858, 4th month",
+  "series": "Thirty-six Views of Mount Fuji (Fuji sanjūrokkei 冨士三十六景)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/60536",
+  "image_url": "https://img.artsmia.org/web_objects_cache/060000/500/30/60536/20020516_mia341_1692_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1897,
+   2846
+  ],
+  "crop": [
+   0.012,
+   0.008,
+   0.972,
+   0.985
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#797a5b",
+   "#3b615b",
+   "#769f85"
+  ],
+  "colors": {
+   "paper": "#bfa877",
+   "accent_light": "#599978",
+   "accent_dark": "#599978",
+   "palette": [
+    "#6a795c",
+    "#618766",
+    "#659c7e",
+    "#bcbca4",
+    "#466959",
+    "#bfa877"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.5,
+    "dusk": 0.5
+   },
+   "moon": false,
+   "season": {
+    "autumn": 0.8,
+    "winter": 0.2
+   },
+   "seasonal_markers": [
+    "wild_geese"
+   ],
+   "environment": {
+    "settlement": {
+     "wild": 0.9,
+     "town": 0.1
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Shiojiri Pass above Lake Suwa",
+    "lat": 36.1,
+    "lon": 138.02,
+    "precision_km": 3
+   },
+   "fuji": true,
+   "evidence": "A line of geese over the pass and Lake Suwa; red glow at the horizon."
+  }
+ },
+ {
+  "id": "mia-60535",
+  "design_id": "utagawa-hiroshige-misaka-pass-in-kai-province",
+  "title": "Misaka Pass in Kai Province",
+  "artist": "Utagawa Hiroshige; Publisher: Tsutaya Kichizō",
+  "date": "1858, 4th month",
+  "series": "Thirty-six Views of Mount Fuji (Fuji sanjūrokkei 冨士三十六景)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/60535",
+  "image_url": "https://img.artsmia.org/web_objects_cache/060000/500/30/60535/20020516_mia341_1693_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1916,
+   2860
+  ],
+  "crop": [
+   0.013,
+   0.006,
+   0.97,
+   0.988
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#5f806d",
+   "#445a54",
+   "#c2ba9e"
+  ],
+  "colors": {
+   "paper": "#d4cbae",
+   "accent_light": "#2b675f",
+   "accent_dark": "#875d49",
+   "palette": [
+    "#2b675f",
+    "#d4cbae",
+    "#e5d1b0",
+    "#e9d5b3",
+    "#3e7666",
+    "#998b74"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 0.8,
+     "rural": 0.2
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Misaka Pass",
+    "lat": 35.55,
+    "lon": 138.77,
+    "precision_km": 2
+   },
+   "fuji": true,
+   "evidence": "Travellers descend to the lake with white Fuji beyond; clear sky with a brown horizon band."
+  }
+ },
+ {
+  "id": "mia-60537",
+  "design_id": "utagawa-hiroshige-lake-suwa-in-shinano-province",
+  "title": "Lake Suwa in Shinano Province",
+  "artist": "Utagawa Hiroshige; Publisher: Tsutaya Kichizō",
+  "date": "1858, 4th month",
+  "series": "Thirty-six Views of Mount Fuji (Fuji sanjūrokkei 冨士三十六景)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/60537",
+  "image_url": "https://img.artsmia.org/web_objects_cache/060000/500/30/60537/20020516_mia341_1691_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1956,
+   2900
+  ],
+  "crop": [
+   0.007,
+   0.01,
+   0.981,
+   0.981
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#a7b4a6",
+   "#4d5953",
+   "#6e8c72"
+  ],
+  "colors": {
+   "paper": "#b0baa9",
+   "accent_light": "#3a8164",
+   "accent_dark": "#4f876e",
+   "palette": [
+    "#b0baa9",
+    "#686e59",
+    "#3a8164",
+    "#e8d0ab",
+    "#99aea4",
+    "#a7b4a5"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.6,
+    "dusk": 0.4
+   },
+   "moon": false,
+   "season": {
+    "spring": 1.0
+   },
+   "seasonal_markers": [
+    "cherry_blossom",
+    "plum_blossom"
+   ],
+   "environment": {
+    "settlement": {
+     "town": 0.5,
+     "wild": 0.5
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Lake Suwa",
+    "lat": 36.05,
+    "lon": 138.09,
+    "precision_km": 4
+   },
+   "fuji": true,
+   "evidence": "Trees in blossom by the lake; orange glow behind Fuji, blue sky above."
+  }
+ },
+ {
+  "id": "mia-60532",
+  "design_id": "utagawa-hiroshige-the-lake-at-hakone",
+  "title": "The Lake at Hakone",
+  "artist": "Utagawa Hiroshige; Publisher: Tsutaya Kichizō",
+  "date": "1858, 4th month",
+  "series": "Thirty-six Views of Mount Fuji (Fuji sanjūrokkei 冨士三十六景)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/60532",
+  "image_url": "https://img.artsmia.org/web_objects_cache/060000/500/30/60532/20020516_mia341_1684_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1956,
+   2892
+  ],
+  "crop": [
+   0.026,
+   0.016,
+   0.945,
+   0.971
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#2d5d5e",
+   "#6a6751",
+   "#849583"
+  ],
+  "colors": {
+   "paper": "#ceba99",
+   "accent_light": "#397966",
+   "accent_dark": "#c0a26d",
+   "palette": [
+    "#ceba99",
+    "#4c5d4d",
+    "#74948b",
+    "#7d7455",
+    "#397966",
+    "#c5b18c"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Lake Ashi, Hakone",
+    "lat": 35.2,
+    "lon": 139.02,
+    "precision_km": 3
+   },
+   "fuji": true,
+   "evidence": "Lake Ashi between steep yellow and green shores, pale Fuji in a clear sky."
+  }
+ },
+ {
+  "id": "mia-9150",
+  "design_id": "katsushika-hokusai-back-view-of-fuji-from-the-minobu-river",
+  "title": "Back View of Fuji from the Minobu River",
+  "artist": "Katsushika Hokusai; Publisher: Nishimuraya Yohachi",
+  "date": "1830–33",
+  "series": "Thirty-six Views of Mount Fuji (Fuji sanjūrokkei 富嶽三十六景)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/9150",
+  "image_url": "https://img.artsmia.org/web_objects_cache/009000/100/50/9150/mia_49292a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   5015,
+   3401
+  ],
+  "crop": [
+   0.011,
+   0.011,
+   0.98,
+   0.971
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#e5ddbf",
+   "#526c65",
+   "#b1baa7"
+  ],
+  "colors": {
+   "paper": "#eae3cc",
+   "accent_light": "#629393",
+   "accent_dark": "#e1bb8f",
+   "palette": [
+    "#787c6a",
+    "#9dbebb",
+    "#eae3cc",
+    "#8fb5b3",
+    "#e1bb8f",
+    "#ede8d4"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.5,
+    "mist": 0.3,
+    "cloudy": 0.2
+   },
+   "wind": 0.2,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 0.9,
+     "rural": 0.1
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Minobu River",
+    "lat": 35.37,
+    "lon": 138.45,
+    "precision_km": 5
+   },
+   "fuji": true,
+   "evidence": "Packhorses along the foaming river; thick cloud and mist rise between crags in front of Fuji."
+  }
+ },
+ {
+  "id": "mia-9155",
+  "design_id": "katsushika-hokusai-the-lake-at-hakone-in-sagami-province",
+  "title": "The Lake at Hakone in Sagami Province",
+  "artist": "Katsushika Hokusai; Publisher: Nishimuraya Yohachi",
+  "date": "1830–33",
+  "series": "Thirty-six Views of Mount Fuji (Fuji sanjūrokkei 富嶽三十六景)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/9155",
+  "image_url": "https://img.artsmia.org/web_objects_cache/009000/100/50/9155/mia_7018239_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6562,
+   4431
+  ],
+  "crop": [
+   0.014,
+   0.017,
+   0.965,
+   0.967
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#9ea692",
+   "#3d5a6a",
+   "#6f8878"
+  ],
+  "colors": {
+   "paper": "#cdbda2",
+   "accent_light": "#25426a",
+   "accent_dark": "#a5a77f",
+   "palette": [
+    "#8aa09e",
+    "#a5a77f",
+    "#cdbda2",
+    "#596f61",
+    "#d2c8b2",
+    "#55796a"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 0.9,
+     "rural": 0.1
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": [
+     "forest",
+     "temple_shrine"
+    ]
+   },
+   "place": {
+    "name": "Lake Ashi, Hakone",
+    "lat": 35.21,
+    "lon": 139.02,
+    "precision_km": 3
+   },
+   "fuji": true,
+   "evidence": "Deep blue lake among cedars with white Fuji; the cloud bands are stylised, so clear."
+  }
+ },
+ {
+  "id": "mia-62768",
+  "design_id": "katsushika-hokusai-the-r-ben-falls-at-yama-in-sagami-provinc",
+  "title": "The Rōben Falls at Ōyama in Sagami Province",
+  "artist": "Katsushika Hokusai; Publisher: Nishimuraya Yohachi",
+  "date": "c. 1832",
+  "series": "A Tour of Waterfalls in Various Provinces (Shokoku taki meguri 諸国滝廻り)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/62768",
+  "image_url": "https://img.artsmia.org/web_objects_cache/062000/700/60/62768/mia_8029920_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   7364,
+   10526
+  ],
+  "crop": [
+   0.025,
+   0.015,
+   0.954,
+   0.971
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#90897a",
+   "#5f6d6a",
+   "#b39b84"
+  ],
+  "colors": {
+   "paper": "#b9997c",
+   "accent_light": "#59756c",
+   "accent_dark": "#d59d84",
+   "palette": [
+    "#978978",
+    "#8c9d95",
+    "#576a67",
+    "#d59d84",
+    "#b9997c",
+    "#ebcca2"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 0.8,
+    "cloudy": 0.2
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "summer": 1.0
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 0.8,
+     "rural": 0.2
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": [
+     "waterfall",
+     "temple_shrine"
+    ]
+   },
+   "place": {
+    "name": "Rōben Falls, Ōyama",
+    "lat": 35.43,
+    "lon": 139.24,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "Pilgrims purify themselves under the falls, a midsummer custom before climbing Ōyama."
+  }
+ },
+ {
+  "id": "mia-61339",
+  "design_id": "utagawa-hiroshige-mimasaka-province-yamabushi-valley",
+  "title": "Mimasaka Province: Yamabushi Valley",
+  "artist": "Utagawa Hiroshige; Publisher: Koshimuraya Heisuke",
+  "date": "1853, 12th month",
+  "series": "Famous Places in the Sixty-odd Provinces (Rokujūyoshū meisho zue 六十余州名所図絵)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/61339",
+  "image_url": "https://img.artsmia.org/web_objects_cache/061000/300/30/61339/mia_31960a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1791,
+   2683
+  ],
+  "crop": [
+   0.013,
+   0.006,
+   0.974,
+   0.985
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#172021",
+   "#312d2a",
+   "#464948"
+  ],
+  "colors": {
+   "paper": "#7f7f79",
+   "accent_light": "#153f41",
+   "accent_dark": "#153f41",
+   "palette": [
+    "#41403e",
+    "#2e2e2b",
+    "#153f41",
+    "#262522",
+    "#584b47",
+    "#171b1b"
+   ],
+   "paper_source": "tagger fallback"
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "storm": 1.0
+   },
+   "wind": 1.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.6,
+    "dusk": 0.4
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 0.9,
+     "rural": 0.1
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Yamabushi Valley, Mimasaka",
+    "lat": 35.17,
+    "lon": 133.9,
+    "precision_km": 25
+   },
+   "fuji": false,
+   "evidence": "Bands of driving rain and wind; a hat flies off and figures struggle beside the river."
+  }
+ },
+ {
+  "id": "mia-7983",
+  "design_id": "utagawa-hiroshige-mount-akiha-in-t-t-mi-province",
+  "title": "Mount Akiha in Tōtōmi Province",
+  "artist": "Utagawa Hiroshige; Publisher: Fujiokaya Hikotarō",
+  "date": "c. 1837",
+  "series": "Famous Places of Japan (Honchō meisho 本朝名所)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/7983",
+  "image_url": "https://img.artsmia.org/web_objects_cache/007000/900/80/7983/PCD19981109_3063_IMG0028_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4653,
+   2979
+  ],
+  "crop": [
+   0.011,
+   0.018,
+   0.975,
+   0.967
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#a6a38b",
+   "#d4c9ad",
+   "#594a45"
+  ],
+  "colors": {
+   "paper": "#d1c1a4",
+   "accent_light": "#9f6b52",
+   "accent_dark": "#9f6b52",
+   "palette": [
+    "#d1c1a4",
+    "#b8b090",
+    "#5c4f4a",
+    "#e5dbc2",
+    "#b39f83",
+    "#ab7d60"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "rain": 0.7,
+    "drizzle": 0.3
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 0.5,
+     "wild": 0.5
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": [
+     "temple_shrine",
+     "forest"
+    ]
+   },
+   "place": {
+    "name": "Mount Akiha",
+    "lat": 34.98,
+    "lon": 137.87,
+    "precision_km": 3
+   },
+   "fuji": false,
+   "evidence": "Fine vertical rain over the cedar-lined shrine steps; pilgrims in straw capes and hats."
+  }
+ },
+ {
+  "id": "mia-64020",
+  "design_id": "utagawa-hiroshige-kannon-temple-at-iwaidani-tajima-province",
+  "title": "Kannon Temple at Iwaidani, Tajima Province",
+  "artist": "Utagawa Hiroshige; Publisher: Koshimuraya Heisuke",
+  "date": "1853, 12th month",
+  "series": "Famous Places in the Sixty-odd Provinces (Rokujūyoshū meisho zue 六十余州名所図絵)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/64020",
+  "image_url": "https://img.artsmia.org/web_objects_cache/064000/000/20/64020/mia_34002a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1827,
+   2711
+  ],
+  "crop": [
+   0.013,
+   0.009,
+   0.98,
+   0.981
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#bdb699",
+   "#555651",
+   "#343a39"
+  ],
+  "colors": {
+   "paper": "#a6b3a0",
+   "accent_light": "#aa4e48",
+   "accent_dark": "#aa4e48",
+   "palette": [
+    "#626863",
+    "#a6b3a0",
+    "#33332e",
+    "#575c56",
+    "#76866f",
+    "#e4caa2"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.6,
+    "cloudy": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.7,
+    "dusk": 0.3
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 0.8,
+     "rural": 0.2
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": [
+     "temple_shrine",
+     "waterfall",
+     "forest"
+    ]
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Cliff temple above a waterfall; soft cloud and pink mist bands, partly decorative."
+  }
+ },
+ {
+  "id": "mia-64051",
+  "design_id": "utagawa-hiroshige-boat-bridge-at-toyama-etch-province",
+  "title": "Boat Bridge at Toyama, Etchū Province",
+  "artist": "Utagawa Hiroshige; Publisher: Koshimuraya Heisuke",
+  "date": "1853, 9th month",
+  "series": "Famous Places in the Sixty-odd Provinces (Rokujūyoshū meisho zue 六十余州名所図絵)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/64051",
+  "image_url": "https://img.artsmia.org/web_objects_cache/064000/000/50/64051/mia_34012a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1847,
+   2718
+  ],
+  "crop": [
+   0.011,
+   0.005,
+   0.98,
+   0.99
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#11444c",
+   "#6d928c",
+   "#464842"
+  ],
+  "colors": {
+   "paper": "#e2d2af",
+   "accent_light": "#175e5b",
+   "accent_dark": "#648f8a",
+   "palette": [
+    "#175e5b",
+    "#e2d2af",
+    "#648f8a",
+    "#293431",
+    "#789790",
+    "#256563"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.6,
+    "dusk": 0.4
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 0.8,
+     "rural": 0.2
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "mountain": 0.6,
+     "flat": 0.4
+    },
+    "flags": [
+     "bridge"
+    ]
+   },
+   "place": {
+    "name": "Jinzū River, Toyama",
+    "lat": 36.7,
+    "lon": 137.21,
+    "precision_km": 3
+   },
+   "fuji": false,
+   "evidence": "The pontoon bridge curves across the blue river; pale sky with an orange horizon."
+  }
+ },
+ {
+  "id": "mia-64026",
+  "design_id": "utagawa-hiroshige-ho-rai-ji-temple-mikawa-province",
+  "title": "Hōrai-ji Temple, Mikawa Province",
+  "artist": "Utagawa Hiroshige; Publisher: Koshimuraya Heisuke",
+  "date": "1853, 8th month",
+  "series": "Famous Places in the Sixty-odd Provinces (Rokujūyoshū meisho zue 六十余州名所図絵)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/64026",
+  "image_url": "https://img.artsmia.org/web_objects_cache/064000/000/20/64026/mia_34008a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1805,
+   2706
+  ],
+  "crop": [
+   0.011,
+   0.006,
+   0.981,
+   0.989
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#666154",
+   "#344343",
+   "#7a856f"
+  ],
+  "colors": {
+   "paper": "#d0bc97",
+   "accent_light": "#7b5649",
+   "accent_dark": "#5c796b",
+   "palette": [
+    "#56695f",
+    "#51544d",
+    "#d0bc97",
+    "#b0946e",
+    "#394744",
+    "#736a5a"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "mist": 0.6,
+    "cloudy": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 0.9,
+     "rural": 0.1
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": [
+     "temple_shrine",
+     "waterfall",
+     "forest"
+    ]
+   },
+   "place": {
+    "name": "Hōraiji",
+    "lat": 34.98,
+    "lon": 137.58,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "Dark cloud and mist drift between crags above the temple steps and waterfall."
+  }
+ },
+ {
+  "id": "mia-65030",
+  "design_id": "utagawa-hiroshige-elephant-head-mountain-in-sanuki-province",
+  "title": "Elephant-head Mountain in Sanuki Province",
+  "artist": "Utagawa Hiroshige; Publisher: Yamadaya Shōjirō",
+  "date": "1857, 8th month",
+  "series": "Wrestling Matches between Mountains and Seas (Sankai mitate zumō 山海見立相撲)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/65030",
+  "image_url": "https://img.artsmia.org/web_objects_cache/065000/000/30/65030/mia_39726a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2773,
+   1894
+  ],
+  "crop": [
+   0.01,
+   0.018,
+   0.978,
+   0.965
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#928669",
+   "#5d6a55",
+   "#a9b084"
+  ],
+  "colors": {
+   "paper": "#b9ab8e",
+   "accent_light": "#7d9763",
+   "accent_dark": "#90ac6b",
+   "palette": [
+    "#a2977e",
+    "#7d9763",
+    "#647454",
+    "#b9ab8e",
+    "#f0e8cd",
+    "#d6dbc4"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.8,
+    "dusk": 0.2
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 0.7,
+     "town": 0.3
+    },
+    "water": {
+     "river": 0.5,
+     "wetland": 0.5
+    },
+    "terrain": {
+     "mountain": 0.6,
+     "hilly": 0.4
+    },
+    "flags": [
+     "temple_shrine"
+    ]
+   },
+   "place": {
+    "name": "Zōzusan, Kotohira",
+    "lat": 34.18,
+    "lon": 133.81,
+    "precision_km": 5
+   },
+   "fuji": false,
+   "evidence": "The great green dome of the mountain over fields and water; pale sky with a red band low down."
+  }
+ },
+ {
+  "id": "mia-136649",
+  "design_id": "kobayashi-kiyochika-mt-fuji-from-tago-no-ura",
+  "title": "Mt. Fuji from Tago-no-ura",
+  "artist": "Kobayashi Kiyochika",
+  "date": "1920s-1930s",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/136649",
+  "image_url": "https://img.artsmia.org/web_objects_cache/136000/600/40/136649/mia_202008100184_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   977,
+   2000
+  ],
+  "crop": [
+   0.046,
+   0.021,
+   0.913,
+   0.969
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#7a7c70",
+   "#55574f",
+   "#a19f8e"
+  ],
+  "colors": {
+   "paper": "#d6c5aa",
+   "accent_light": "#433f34",
+   "accent_dark": "#433f34",
+   "palette": [
+    "#4f6163",
+    "#d6c5aa",
+    "#979e93",
+    "#8b8a7b",
+    "#b4ab95",
+    "#d1c0a5"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.5,
+    "dawn": 0.5
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 0.7,
+     "town": 0.3
+    },
+    "water": {
+     "sea": 0.6,
+     "river": 0.4
+    },
+    "terrain": {
+     "mountain": 0.6,
+     "flat": 0.4
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Tago-no-ura",
+    "lat": 35.13,
+    "lon": 138.65,
+    "precision_km": 5
+   },
+   "fuji": true,
+   "evidence": "Snow-capped Fuji, pines and moored boats mirrored in still water; soft early light."
+  }
+ },
+ {
+  "id": "mia-42536",
+  "design_id": "ayaoka-y-shin-kirifuri-waterfalls",
+  "title": "Kirifuri Waterfalls",
+  "artist": "Ayaoka Yūshin; Publisher: Akiyama Buemon",
+  "date": "May 1893",
+  "series": "Fine Views of Nikkō (Nikkō shōkei)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/42536",
+  "image_url": "https://img.artsmia.org/web_objects_cache/042000/500/30/42536/mia_2019953_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2544,
+   3775
+  ],
+  "crop": [
+   0.032,
+   0.019,
+   0.944,
+   0.959
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#c6a880",
+   "#d3b68f",
+   "#9e7758"
+  ],
+  "colors": {
+   "paper": "#debc94",
+   "accent_light": "#ba6745",
+   "accent_dark": "#ba6745",
+   "palette": [
+    "#debc94",
+    "#9b8a69",
+    "#e0c19a",
+    "#cfa97f",
+    "#d0b086",
+    "#ddb890"
+   ]
+  },
+  "era": "meiji",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.7,
+    "cloudy": 0.3
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "autumn": 1.0
+   },
+   "seasonal_markers": [
+    "autumn_maples"
+   ],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": [
+     "waterfall"
+    ]
+   },
+   "place": {
+    "name": "Kirifuri Falls, Nikkō",
+    "lat": 36.76,
+    "lon": 139.63,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "Red maples beside the branching white falls."
+  }
+ },
+ {
+  "id": "mia-81839",
+  "design_id": "totoya-hokkei-usui-pass",
+  "title": "Usui Pass",
+  "artist": "Totoya Hokkei",
+  "date": "1831",
+  "series": "Eighteen Illustrations for the Staircase of Ancient Words (Kogentei jūhachi bantsuzuki)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/81839",
+  "image_url": "https://img.artsmia.org/web_objects_cache/081000/800/30/81839/mia_46538a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   3797,
+   4335
+  ],
+  "crop": [
+   0.014,
+   0.01,
+   0.974,
+   0.983
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#d3c8ae",
+   "#dcd4be",
+   "#b6a58b"
+  ],
+  "colors": {
+   "paper": "#ebe2d0",
+   "accent_light": "#aa8369",
+   "accent_dark": "#aa8369",
+   "palette": [
+    "#ebe2d0",
+    "#d8d3be",
+    "#a8a087",
+    "#e0dbca",
+    "#e8decc",
+    "#c8c1a6"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 0.6,
+    "spring": 0.4
+   },
+   "seasonal_markers": [
+    "new_year"
+   ],
+   "environment": {
+    "settlement": {
+     "rural": 0.7,
+     "town": 0.3
+    },
+    "water": {
+     "none": 0.8,
+     "river": 0.2
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Usui Pass",
+    "lat": 36.37,
+    "lon": 138.66,
+    "precision_km": 5
+   },
+   "fuji": false,
+   "evidence": "A hamlet and traveller among soft-coloured slopes; season only from the New Year surimono convention."
+  }
+ },
+ {
+  "id": "mia-22604",
+  "design_id": "utagawa-hiroshige-bridge-in-a-gorge",
+  "title": "Bridge in a Gorge",
+  "artist": "Utagawa Hiroshige",
+  "date": "1831",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/22604",
+  "image_url": "https://img.artsmia.org/web_objects_cache/022000/600/00/22604/mia_40428a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1941,
+   2832
+  ],
+  "crop": [
+   0.016,
+   0.016,
+   0.958,
+   0.975
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#65645f",
+   "#a29d91",
+   "#d8c4a8"
+  ],
+  "colors": {
+   "paper": "#e9e0c8",
+   "accent_light": "#91766b",
+   "accent_dark": "#e7ba9a",
+   "palette": [
+    "#e9e0c8",
+    "#e7ba9a",
+    "#e5dcc1",
+    "#484a47",
+    "#6394a4",
+    "#e9ddc4"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 0.9,
+     "rural": 0.1
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": [
+     "bridge"
+    ]
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Birds fly past a tall cliff; a bridge and pavilion in the gorge under a pale sky. The frame is Chinese in style."
+  }
+ },
+ {
+  "id": "mia-76556",
+  "design_id": "kawase-hasui-t-sh-g-in-ueno",
+  "title": "Tōshōgū in Ueno",
+  "artist": "Kawase Hasui; Publisher: Kawaguchi Jirō; Carver: Maeda Kentarō; Printer: Komatsu Wasankichi",
+  "date": "1930s",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/76556",
+  "image_url": "https://img.artsmia.org/web_objects_cache/076000/500/50/76556/mia_39670a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1541,
+   2821
+  ],
+  "crop": [
+   0.023,
+   0.029,
+   0.947,
+   0.954
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#8e9792",
+   "#757170",
+   "#e6e1d3"
+  ],
+  "colors": {
+   "paper": "#e8e2d3",
+   "accent_light": "#895954",
+   "accent_dark": "#895954",
+   "palette": [
+    "#e8e2d3",
+    "#6a7b7e",
+    "#9da8a2",
+    "#eae5d6",
+    "#7e8b8a",
+    "#8e9995"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r10-winter",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "snowfall": 1.0
+   },
+   "wind": 0.1,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 0.7,
+    "dusk": 0.3
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "city": 0.8,
+     "town": 0.2
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 0.7,
+     "hilly": 0.3
+    },
+    "flags": [
+     "temple_shrine"
+    ]
+   },
+   "place": {
+    "name": "Tōshōgū pagoda, Ueno",
+    "lat": 35.715,
+    "lon": 139.771,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Heavy flakes in a blue-grey sky over the red pagoda; one figure under an umbrella."
+  }
+ },
+ {
+  "id": "mia-9654",
+  "design_id": "utagawa-hiroshige-mountain-gorge-in-winter",
+  "title": "Mountain Gorge in Winter",
+  "artist": "Utagawa Hiroshige; Publisher: Sanoya Kihei",
+  "date": "c. 1842",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/9654",
+  "image_url": "https://img.artsmia.org/web_objects_cache/009000/600/50/9654/mia_43592a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1056,
+   3013
+  ],
+  "crop": [
+   0.025,
+   0.007,
+   0.946,
+   0.985
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#9f9d91",
+   "#d9c5a8",
+   "#c8b8a1"
+  ],
+  "colors": {
+   "paper": "#c3b39c",
+   "accent_light": "#4b6c81",
+   "accent_dark": "#4b6c81",
+   "palette": [
+    "#978a7c",
+    "#c3b39c",
+    "#dac8ad",
+    "#deceb6",
+    "#83a0a4",
+    "#d9c5a8"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-winter",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "cloudy": 0.6,
+    "snowfall": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 0.8,
+    "dusk": 0.2
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "wild": 0.9,
+     "rural": 0.1
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": [
+     "bridge"
+    ]
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "A white peak and snow-laden gorge under a grey sky; boats on the dark blue river."
+  }
+ },
+ {
+  "id": "mia-61718",
+  "design_id": "utagawa-hiroshige-eastern-genji-the-garden-in-snow",
+  "title": "Eastern Genji: The Garden in Snow",
+  "artist": "Utagawa Hiroshige; Publisher: Moriya Jihei",
+  "date": "1854, 12th month",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/61718",
+  "image_url": "https://img.artsmia.org/web_objects_cache/061000/700/10/61718/mia_34692a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1766,
+   2570
+  ],
+  "crop": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#eedfbc",
+   "#5d5e59",
+   "#c7c0a3"
+  ],
+  "colors": {
+   "paper": "#efe2bd",
+   "accent_light": "#509496",
+   "accent_dark": "#509496",
+   "palette": [
+    "#6b6f6b",
+    "#efe2bd",
+    "#c9bb9d",
+    "#eedfbb",
+    "#af9b81",
+    "#576362"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-winter",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "cloudy": 0.8,
+    "snowfall": 0.2
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "night": 0.6,
+    "dusk": 0.4
+   },
+   "moon": false,
+   "season": {
+    "winter": 0.8,
+    "spring": 0.2
+   },
+   "seasonal_markers": [
+    "plum_blossom",
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "town": 0.7,
+     "rural": 0.3
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "flat": 0.6,
+     "hilly": 0.4
+    },
+    "flags": [
+     "garden_park",
+     "bridge"
+    ]
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Garden deep in snow with a lantern and stream; dark grey sky, plum just in blossom."
+  }
+ },
+ {
+  "id": "mia-62991",
+  "design_id": "utagawa-hiroshige-mallard-duck-and-snow-covered-reeds",
+  "title": "Mallard Duck and Snow-covered Reeds",
+  "artist": "Utagawa Hiroshige",
+  "date": "c. 1832–34",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/62991",
+  "image_url": "https://img.artsmia.org/web_objects_cache/062000/900/90/62991/mia_37422a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1398,
+   2958
+  ],
+  "crop": [
+   0.026,
+   0.01,
+   0.95,
+   0.98
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#b1b6b3",
+   "#c2c6c1",
+   "#7a8789"
+  ],
+  "colors": {
+   "paper": "#dbd5cc",
+   "accent_light": "#4d5455",
+   "accent_dark": "#709ca9",
+   "palette": [
+    "#dbd5cc",
+    "#a8a19a",
+    "#b8c3c0",
+    "#b1b4b0",
+    "#cec7bd",
+    "#709ca9"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-winter",
+  "tags": {
+   "genre": "flora_fauna",
+   "weather": {
+    "snowfall": 1.0
+   },
+   "wind": 0.2,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": null,
+    "water": {
+     "wetland": 0.6,
+     "river": 0.4
+    },
+    "terrain": null,
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Flakes fall as a mallard dives past snow-covered reeds."
+  }
+ },
+ {
+  "id": "mia-9059",
+  "design_id": "katsushika-hokusai-two-cranes-on-a-snow-covered-pine-tree",
+  "title": "Two Cranes on a Snow-covered Pine Tree",
+  "artist": "Katsushika Hokusai; Publisher: Moriya Jihei",
+  "date": "c. 1834",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/9059",
+  "image_url": "https://img.artsmia.org/web_objects_cache/009000/000/50/9059/mia_8027628_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4765,
+   10265
+  ],
+  "crop": [
+   0.038,
+   0.019,
+   0.919,
+   0.965
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#4f4f4c",
+   "#b1a18c",
+   "#7f776e"
+  ],
+  "colors": {
+   "paper": "#b7a790",
+   "accent_light": "#3d4345",
+   "accent_dark": "#3d4345",
+   "palette": [
+    "#b7a790",
+    "#cec0ac",
+    "#62574f",
+    "#b0a08b",
+    "#65605a",
+    "#9d8e7e"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-winter",
+  "tags": {
+   "genre": "flora_fauna",
+   "weather": {
+    "cloudy": 0.8,
+    "snowfall": 0.2
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": null,
+    "water": null,
+    "terrain": null,
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Two cranes on a pine heavy with snow; grey sky."
+  }
+ },
+ {
+  "id": "mia-66970",
+  "design_id": "eisen-a-northern-goshawk-on-a-pine-tree-in-snow-aiming-at-a-",
+  "title": "Northern Goshawk on a Snowy Pine, Aiming at a Sparrow",
+  "artist": "Eisen 英泉",
+  "date": "late 1830s–early 1840s",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/66970",
+  "image_url": "https://img.artsmia.org/web_objects_cache/066000/900/70/66970/mia_36556a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1356,
+   2863
+  ],
+  "crop": [
+   0.016,
+   0.006,
+   0.968,
+   0.988
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#9b8b78",
+   "#3e3937",
+   "#a89780"
+  ],
+  "colors": {
+   "paper": "#ebd3a7",
+   "accent_light": "#32302f",
+   "accent_dark": "#32302f",
+   "palette": [
+    "#9e8d7a",
+    "#ebd3a7",
+    "#a2927e",
+    "#373735",
+    "#463f3c",
+    "#af9d82"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-winter",
+  "tags": {
+   "genre": "flora_fauna",
+   "weather": {
+    "cloudy": 0.9,
+    "snowfall": 0.1
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": null,
+    "water": null,
+    "terrain": null,
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "A goshawk on a snowy pine eyes a sparrow; plain grey ground read as a winter sky."
+  }
+ },
+ {
+  "id": "mia-9616",
+  "design_id": "katsushika-hokusai-traveler-in-snow",
+  "title": "Traveler in Snow",
+  "artist": "Katsushika Hokusai; Publisher: Moriya Jihei",
+  "date": "c. 1833",
+  "series": "Faithful Mirrors of Chinese and Japanese Poems (Shika shashin kyō 詩歌写真鏡)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/9616",
+  "image_url": "https://img.artsmia.org/web_objects_cache/009000/600/10/9616/mia_8027631_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4608,
+   10051
+  ],
+  "crop": [
+   0.046,
+   0.014,
+   0.913,
+   0.974
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#9a8e73",
+   "#a7997b",
+   "#70695b"
+  ],
+  "colors": {
+   "paper": "#c7b08a",
+   "accent_light": "#755b4b",
+   "accent_dark": "#755b4b",
+   "palette": [
+    "#9e957a",
+    "#c7b08a",
+    "#8d785e",
+    "#a89a7b",
+    "#cbb693",
+    "#a0987c"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-winter",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "cloudy": 0.8,
+    "snowfall": 0.2
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "hilly": 0.6,
+     "mountain": 0.4
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "A rider and attendant above a river, trees and banks thick with snow under a dull sky."
+  }
+ },
+ {
+  "id": "mia-62279",
+  "design_id": "utagawa-hirokage-fourteen-akabane-bridge-at-shiba-in-snow",
+  "title": "Akabane Bridge at Shiba in Snow",
+  "artist": "Utagawa Hirokage; Publisher: Tsujiokaya Bunsuke; Carver: Koizumi Kanegorō",
+  "date": "1859, 6th month",
+  "series": "Comical Views of Famous Places in Edo (Edo meisho dōke zukushi 江戸名所道戯盡)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/62279",
+  "image_url": "https://img.artsmia.org/web_objects_cache/062000/200/70/62279/mia_41078a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1895,
+   2842
+  ],
+  "crop": [
+   0.017,
+   0.015,
+   0.968,
+   0.974
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#465755",
+   "#a9a98e",
+   "#847763"
+  ],
+  "colors": {
+   "paper": "#e6d9b8",
+   "accent_light": "#41716f",
+   "accent_dark": "#906956",
+   "palette": [
+    "#4b4b47",
+    "#606157",
+    "#a28a6b",
+    "#e6d9b8",
+    "#dccfad",
+    "#e1d4b3"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-winter",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "snowfall": 1.0
+   },
+   "wind": 0.1,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "dusk": 0.5,
+    "night": 0.5
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "city": 0.7,
+     "town": 0.3
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "flat": 0.7,
+     "hilly": 0.3
+    },
+    "flags": [
+     "bridge",
+     "temple_shrine"
+    ]
+   },
+   "place": {
+    "name": "Akabane Bridge, Shiba",
+    "lat": 35.655,
+    "lon": 139.745,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Large flakes in a black sky; people slip on the snowy bridge."
+  }
+ },
+ {
+  "id": "mia-62273",
+  "design_id": "utagawa-hiroshige-snow-at-akashi",
+  "title": "Snow at Akashi",
+  "artist": "Utagawa Hiroshige; Publisher: Ibaya Senzaburō",
+  "date": "1854, 1st month",
+  "series": "Snow, Moon, and Flowers with Genji (Genji setsugekka  源氏雪月花)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/62273",
+  "image_url": "https://img.artsmia.org/web_objects_cache/062000/200/70/62273/mia_41132a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2468,
+   1882
+  ],
+  "crop": [
+   0.013,
+   0.011,
+   0.976,
+   0.979
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#395662",
+   "#826b65",
+   "#aba28d"
+  ],
+  "colors": {
+   "paper": "#e0d5b9",
+   "accent_light": "#3f7a8d",
+   "accent_dark": "#3f7a8d",
+   "palette": [
+    "#42403e",
+    "#3f7a8d",
+    "#8e8576",
+    "#e0d5b9",
+    "#625a59",
+    "#dfd2b6"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-winter",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "snowfall": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 0.5,
+    "dusk": 0.5
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "plum_blossom",
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "wild": 0.6,
+     "rural": 0.4
+    },
+    "water": {
+     "sea": 1.0
+    },
+    "terrain": {
+     "flat": 0.7,
+     "hilly": 0.3
+    },
+    "flags": [
+     "temple_shrine"
+    ]
+   },
+   "place": {
+    "name": "Akashi",
+    "lat": 34.65,
+    "lon": 134.99,
+    "precision_km": 3
+   },
+   "fuji": false,
+   "evidence": "Snow falls over the bay; a party under an umbrella by a torii with early plum blossom."
+  }
+ },
+ {
+  "id": "mia-63086",
+  "design_id": "utagawa-hiroshige-mountain-river-on-the-kiso-road",
+  "title": "Mountain River on the Kiso Road",
+  "artist": "Utagawa Hiroshige; Publisher: Okazawaya Taheiji",
+  "date": "1857, 8th month",
+  "series": "Untitled series of triptychs related to the theme Snow, Moon, and Flowers",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/63086",
+  "image_url": "https://img.artsmia.org/web_objects_cache/063000/000/80/63086/mia_45000a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   3851,
+   1912
+  ],
+  "crop": [
+   0.009,
+   0.023,
+   0.98,
+   0.96
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#d8c4a4",
+   "#c0ae90",
+   "#818172"
+  ],
+  "colors": {
+   "paper": "#ddc9a9",
+   "accent_light": "#64706a",
+   "accent_dark": "#64706a",
+   "palette": [
+    "#ddc9a9",
+    "#e8d8bb",
+    "#e6d5b7",
+    "#cbb899",
+    "#64706a",
+    "#9d9079"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-winter",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "snowfall": 0.6,
+    "cloudy": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": [
+     "waterfall",
+     "bridge"
+    ]
+   },
+   "place": {
+    "name": "Kiso Valley",
+    "lat": 35.8,
+    "lon": 137.7,
+    "precision_km": 25
+   },
+   "fuji": false,
+   "evidence": "White dots in a grey sky over mountains buried in snow and the icy Kiso river. Complete triptych."
+  }
+ },
+ {
+  "id": "mia-64427",
+  "design_id": "utagawa-hiroshige-ii-catching-lamprey-eel-and-rockfish-on-la",
+  "title": "Catching Lamprey, Eel, and Rockfish on Lake Suwa in Shinano Province",
+  "artist": "Utagawa Hiroshige II; Publisher: Sakanaya Eikichi",
+  "date": "1860, 3rd lunar month",
+  "series": "One Hundred Famous Views in the Various Provinces (Shokoku meisho hyakkei 諸国名所百景)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/64427",
+  "image_url": "https://img.artsmia.org/web_objects_cache/064000/400/20/64427/mia_35446a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1743,
+   2614
+  ],
+  "crop": [
+   0.013,
+   0.007,
+   0.977,
+   0.985
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#c3c2aa",
+   "#dddcc4",
+   "#73666b"
+  ],
+  "colors": {
+   "paper": "#d5ceb1",
+   "accent_light": "#92434b",
+   "accent_dark": "#92434b",
+   "palette": [
+    "#d5ceb1",
+    "#f4ecce",
+    "#e9e5cb",
+    "#b39d84",
+    "#c0bda5",
+    "#f2e9cc"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-winter",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.9,
+    "cloudy": 0.1
+   },
+   "wind": 0.0,
+   "snow_ground": 0.9,
+   "time_of_day": {
+    "day": 0.6,
+    "dusk": 0.4
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "town": 0.6,
+     "wild": 0.4
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Lake Suwa",
+    "lat": 36.05,
+    "lon": 138.09,
+    "precision_km": 4
+   },
+   "fuji": false,
+   "evidence": "People and carts on the frozen lake around a bonfire, snowy mountains, red horizon."
+  }
+ },
+ {
+  "id": "rijks-RP-P-1962-372",
+  "design_id": "utagawa-hiroshige-i-mentioned-on-object-yumoto",
+  "title": "Yumoto",
+  "artist": "Utagawa Hiroshige (I) (mentioned on object); Utagawa Hiroshige (I) (vermeld op object)",
+  "date": null,
+  "series": "The Seven Hot Springs of Hakone",
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1962-372",
+  "image_url": "https://iiif.micr.io/ZGuDI/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6412,
+   4408
+  ],
+  "crop": [
+   0.045,
+   0.095,
+   0.945,
+   0.86
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#6a736d",
+   "#b6bea9",
+   "#969b8e"
+  ],
+  "colors": {
+   "paper": "#f1ebce",
+   "accent_light": "#658275",
+   "accent_dark": "#658275",
+   "palette": [
+    "#658275",
+    "#f1ebce",
+    "#e8dcb2",
+    "#9b9b8d",
+    "#c1b89d",
+    "#a6b4a6"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-onsen",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.6,
+    "dusk": 0.4
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 0.9,
+     "rural": 0.1
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": [
+     "onsen"
+    ]
+   },
+   "place": {
+    "name": "Hakone Yumoto",
+    "lat": 35.233,
+    "lon": 139.1,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "The hot-spring village along the river under a green mountain; red glow at the horizon."
+  }
+ },
+ {
+  "id": "rijks-RP-P-1956-714",
+  "design_id": "utagawa-hiroshige-i-mentioned-on-object-tonosawa-in-hakone",
+  "title": "Tōnosawa in Hakone",
+  "artist": "Utagawa Hiroshige (I) (mentioned on object); Utagawa Hiroshige (I) (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1956-714",
+  "image_url": "https://iiif.micr.io/zlbYH/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   3090,
+   6664
+  ],
+  "crop": [
+   0.155,
+   0.018,
+   0.69,
+   0.942
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#819287",
+   "#b5b69d",
+   "#596971"
+  ],
+  "colors": {
+   "paper": "#ccdbcd",
+   "accent_light": "#4d6d7b",
+   "accent_dark": "#749384",
+   "palette": [
+    "#ccdbcd",
+    "#edecd5",
+    "#749384",
+    "#a19886",
+    "#f6f1da",
+    "#d3c99a"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-onsen",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.8,
+    "cloudy": 0.2
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 0.6,
+     "wild": 0.4
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": [
+     "onsen",
+     "bridge"
+    ]
+   },
+   "place": {
+    "name": "Tōnosawa, Hakone",
+    "lat": 35.237,
+    "lon": 139.094,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Inns by the stony river and a footbridge below a dark round hill; blue sky with white cloud."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2022-107-824",
+  "design_id": "koizumi-kishio-mentioned-on-object-the-northern-summit-of-mo",
+  "title": "The Northern Summit of Mount Fuji, the Kusushi Shrine",
+  "artist": "Koizumi Kishio (mentioned on object); Koizumi Kishio (vermeld op object)",
+  "date": null,
+  "series": "Thirty-six Views of the Sacred Mount Fuji",
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2022-107-824",
+  "image_url": "https://iiif.micr.io/RCEmC/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6379,
+   4888
+  ],
+  "crop": [
+   0.026,
+   0.042,
+   0.969,
+   0.923
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#cfaf7a",
+   "#8cab9f",
+   "#909f8f"
+  ],
+  "colors": {
+   "paper": "#d4b989",
+   "accent_light": "#87706a",
+   "accent_dark": "#54a6b3",
+   "palette": [
+    "#54a6b3",
+    "#a59c85",
+    "#d4b989",
+    "#cbb183",
+    "#b8a888",
+    "#dec59e"
+   ]
+  },
+  "era": "modern",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 0.9,
+    "cloudy": 0.1
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "summer": 1.0
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 0.6,
+     "wild": 0.4
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": [
+     "temple_shrine"
+    ]
+   },
+   "place": {
+    "name": "Kusushi Shrine, summit of Fuji",
+    "lat": 35.367,
+    "lon": 138.732,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Climbers rest by the summit torii under a deep blue sky; the shrine is open in the summer climbing season."
+  }
+ },
+ {
+  "id": "rijks-RP-P-1969-115",
+  "design_id": "utagawa-hiroshige-i-mentioned-on-object-motoyama",
+  "title": "Motoyama",
+  "artist": "Utagawa Hiroshige (I) (mentioned on object); Utagawa Hiroshige (I) (vermeld op object)",
+  "date": null,
+  "series": "The Sixty-nine Stations of the Kisokaidō",
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1969-115",
+  "image_url": "https://iiif.micr.io/PvzHH/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6116,
+   3926
+  ],
+  "crop": [
+   0.021,
+   0.033,
+   0.959,
+   0.951
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#bfb99f",
+   "#747c77",
+   "#403e43"
+  ],
+  "colors": {
+   "paper": "#d3cdb5",
+   "accent_light": "#282a48",
+   "accent_dark": "#6b7f82",
+   "palette": [
+    "#6b7f82",
+    "#524940",
+    "#706054",
+    "#d3cdb5",
+    "#62584e",
+    "#c3bfa8"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.7,
+    "dusk": 0.3
+   },
+   "moon": false,
+   "season": {
+    "autumn": 0.5,
+    "winter": 0.5
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 0.7,
+     "rural": 0.3
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "mountain": 0.6,
+     "hilly": 0.4
+    },
+    "flags": [
+     "forest"
+    ]
+   },
+   "place": {
+    "name": "Motoyama (Kisokaidō station)",
+    "lat": 36.06,
+    "lon": 137.86,
+    "precision_km": 3
+   },
+   "fuji": false,
+   "evidence": "Woodcutters warm themselves at a fire under a propped-up fallen pine, so a cool season."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2008-165",
+  "design_id": "utagawa-hiroshige-ii-mentioned-on-object-kirifuri-waterval-i",
+  "title": "Kirifuri Waterfall at Nikkō",
+  "artist": "Utagawa Hiroshige (II) (mentioned on object); Utagawa Hiroshige (II) (vermeld op object)",
+  "date": null,
+  "series": "One Hundred Famous Views in the Various Provinces",
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2008-165",
+  "image_url": "https://iiif.micr.io/wrSkY/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4012,
+   5934
+  ],
+  "crop": [
+   0.02,
+   0.016,
+   0.959,
+   0.972
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#ded5b1",
+   "#637664",
+   "#a6ae99"
+  ],
+  "colors": {
+   "paper": "#e7dcb8",
+   "accent_light": "#6f7d67",
+   "accent_dark": "#d0ceaf",
+   "palette": [
+    "#e7dcb8",
+    "#abb8a9",
+    "#5f7362",
+    "#6f7d67",
+    "#e2d7b2",
+    "#56685f"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-alpine",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.7,
+    "cloudy": 0.3
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": [
+     "waterfall",
+     "forest"
+    ]
+   },
+   "place": {
+    "name": "Kirifuri Falls, Nikkō",
+    "lat": 36.76,
+    "lon": 139.63,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "The falls fill the sheet between green slopes, with almost no sky."
+  }
+ },
+ {
+  "id": "rijks-RP-P-1978-33",
+  "design_id": "takahashi-hiroaki-mentioned-on-object-sneeuwlandschap-in-de-",
+  "title": "Nihonmatsu: Snow in Moonlight",
+  "artist": "Takahashi Hiroaki (mentioned on object); Takahashi Hiroaki (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1978-33",
+  "image_url": "https://iiif.micr.io/sXBlW/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   3060,
+   6586
+  ],
+  "crop": [
+   0.04,
+   0.055,
+   0.835,
+   0.91
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#969a90",
+   "#6f726c",
+   "#aeac9b"
+  ],
+  "colors": {
+   "paper": "#a5a699",
+   "accent_light": "#5b5a52",
+   "accent_dark": "#5b5a52",
+   "palette": [
+    "#999d93",
+    "#939991",
+    "#686d69",
+    "#a5a699",
+    "#eaddbc",
+    "#707976"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r10-winter",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "night": 1.0
+   },
+   "moon": true,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "town": 0.6,
+     "rural": 0.4
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "mountain": 0.7,
+     "flat": 0.3
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Nihonmatsu",
+    "lat": 37.585,
+    "lon": 140.431,
+    "precision_km": 5
+   },
+   "fuji": false,
+   "evidence": "Full moon in a halo over snowy roofs and mountains; lit windows by the river."
+  }
+ },
+ {
+  "id": "rijks-RP-P-1979-24",
+  "design_id": "takahashi-hiroaki-mentioned-on-object-avondsc-ne-op-de-edo-r",
+  "title": "Evening on the Edo River",
+  "artist": "Takahashi Hiroaki (mentioned on object); Takahashi Hiroaki (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1979-24",
+  "image_url": "https://iiif.micr.io/jOCds/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6642,
+   3648
+  ],
+  "crop": [
+   0.022,
+   0.125,
+   0.934,
+   0.726
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#767c77",
+   "#636660",
+   "#959b8d"
+  ],
+  "colors": {
+   "paper": "#a0a694",
+   "accent_light": "#595c57",
+   "accent_dark": "#595c57",
+   "palette": [
+    "#a0a694",
+    "#6b7371",
+    "#717a79",
+    "#7f857f",
+    "#626a67",
+    "#e3d1a5"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r10-winter",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.8,
+    "cloudy": 0.2
+   },
+   "wind": 0.2,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "night": 1.0
+   },
+   "moon": true,
+   "season": {
+    "autumn": 0.6,
+    "summer": 0.4
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 0.6,
+     "town": 0.4
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Edo River",
+    "lat": 35.72,
+    "lon": 139.89,
+    "precision_km": 10
+   },
+   "fuji": false,
+   "evidence": "Full moon and its path on the river, filled sails and lit houses; season only from the moon."
+  }
+ },
+ {
+  "id": "rijks-RP-P-2016-66-8",
+  "design_id": "takahashi-hiroaki-mentioned-on-object-snow-on-ayase-river",
+  "title": "Snow on the Ayase River",
+  "artist": "Takahashi Hiroaki (mentioned on object); Takahashi Hiroaki (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2016-66-8",
+  "image_url": "https://iiif.micr.io/VnsbI/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   7278,
+   3344
+  ],
+  "crop": [
+   0.012,
+   0.024,
+   0.97,
+   0.935
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#a9a38f",
+   "#bdb49c",
+   "#838378"
+  ],
+  "colors": {
+   "paper": "#c0b499",
+   "accent_light": "#585f5f",
+   "accent_dark": "#585f5f",
+   "palette": [
+    "#c0b499",
+    "#afa48c",
+    "#9d947f",
+    "#b5ab92",
+    "#e1d4b5",
+    "#e9dabb"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r10-winter",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "snowfall": 1.0
+   },
+   "wind": 0.1,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 0.8,
+    "dusk": 0.2
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "rural": 0.9,
+     "town": 0.1
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "flat": 0.8,
+     "hilly": 0.2
+    },
+    "flags": [
+     "bridge"
+    ]
+   },
+   "place": {
+    "name": "Ayase River",
+    "lat": 35.75,
+    "lon": 139.82,
+    "precision_km": 5
+   },
+   "fuji": false,
+   "evidence": "Snow falls on white banks and the blue river; a lone figure under an umbrella."
+  }
+ },
+ {
+  "id": "rijks-RP-P-1980-156",
+  "design_id": "renshi-mentioned-on-object-sneeuwlandschap",
+  "title": "Landscape in Snow",
+  "artist": "Renshi (mentioned on object); Renshi (vermeld op object)",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1980-156",
+  "image_url": "https://iiif.micr.io/CpSnk/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   5920,
+   4116
+  ],
+  "crop": [
+   0.021,
+   0.027,
+   0.959,
+   0.933
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#8e8d85",
+   "#9ba19a",
+   "#58656f"
+  ],
+  "colors": {
+   "paper": "#d7c9af",
+   "accent_light": "#456179",
+   "accent_dark": "#859fa5",
+   "palette": [
+    "#456179",
+    "#d7c9af",
+    "#8ea3a5",
+    "#918e82",
+    "#c1b6a0",
+    "#a2a093"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-winter",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "cloudy": 0.5,
+    "clear": 0.5
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "river": 0.5,
+     "lake": 0.5
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": [
+     "waterfall"
+    ]
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "An imaginary landscape of snow-topped crags and pines over deep blue water."
+  }
+ },
+ {
+  "id": "rijks-RP-P-1999-514",
+  "design_id": "ohara-koson-twee-kolganzen-in-sneeuwlandschap",
+  "title": "White-fronted Geese in Snow",
+  "artist": "Ohara Koson; Ohara Koson",
+  "date": null,
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1999-514",
+  "image_url": "https://iiif.micr.io/DVvdq/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   3676,
+   6498
+  ],
+  "crop": [
+   0.055,
+   0.056,
+   0.88,
+   0.92
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#c0b9a4",
+   "#d2cab0",
+   "#989282"
+  ],
+  "colors": {
+   "paper": "#ede7c9",
+   "accent_light": "#666258",
+   "accent_dark": "#666258",
+   "palette": [
+    "#ede7c9",
+    "#aba593",
+    "#c6bea7",
+    "#c1bba5",
+    "#d4ccb1",
+    "#eae3c5"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r10-winter",
+  "tags": {
+   "genre": "flora_fauna",
+   "weather": {
+    "cloudy": 0.8,
+    "snowfall": 0.2
+   },
+   "wind": 0.2,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow",
+    "wild_geese"
+   ],
+   "environment": {
+    "settlement": null,
+    "water": {
+     "wetland": 1.0
+    },
+    "terrain": null,
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Two geese drop past snow-covered reeds in a grey sky."
+  }
+ },
+ {
+  "id": "rijks-AK-MAK-1588",
+  "design_id": "katsushika-hokusai-mentioned-on-object-besneeuwde-ochtend-in",
+  "title": "Snowy Morning at Koishikawa",
+  "artist": "Katsushika Hokusai (mentioned on object); Katsushika Hokusai (vermeld op object)",
+  "date": null,
+  "series": "Thirty-six Views of Mount Fuji",
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/AK-MAK-1588",
+  "image_url": "https://iiif.micr.io/wLhDL/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2875,
+   1963
+  ],
+  "crop": [
+   0.009,
+   0.016,
+   0.982,
+   0.969
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#bfc0b6",
+   "#9ca3a3",
+   "#4a5d77"
+  ],
+  "colors": {
+   "paper": "#d9d9d1",
+   "accent_light": "#3a5274",
+   "accent_dark": "#516e8d",
+   "palette": [
+    "#d9d9d1",
+    "#d6d6cd",
+    "#c8c7bc",
+    "#a8a89f",
+    "#3a5274",
+    "#879299"
+   ]
+  },
+  "era": "edo",
+  "group": "r10-winter",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "dawn": 0.5,
+    "day": 0.5
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "town": 0.7,
+     "city": 0.3
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "hilly": 0.7,
+     "flat": 0.3
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Koishikawa",
+    "lat": 35.712,
+    "lon": 139.748,
+    "precision_km": 2
+   },
+   "fuji": true,
+   "evidence": "Clear morning after snowfall; women in a tea house look over white roofs to Fuji."
+  }
  }
 ]

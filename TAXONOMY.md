@@ -35,7 +35,7 @@
 | `other` | Book covers, title/contents sheets, sketches, non-prints | no |
 
 Also excluded, whatever the genre:
-- **Extreme formats** (pillar prints, full triptychs, envelope strips) — judged on the *cropped* sheet, not the scan.
+- **Extreme formats** (pillar prints, full triptychs, envelope strips) — judged on the *cropped* sheet, not the scan. Since round 10, narrow and wide sheets (width/height about 0.34–2.35) and one complete triptych are allowed when they read well on screen.
 - **Reproductions** (`edition: reproduction`, e.g. 20th-century postcards after Hiroshige).
 - Prints where **every scored dimension is `null`**.
 

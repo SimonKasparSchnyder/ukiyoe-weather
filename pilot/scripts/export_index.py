@@ -35,6 +35,10 @@ DUPLICATE_OF = {
     "mia-61062": "mia-63210",            # Shinagawa (Hōeidō): "Departure of a Daimyō" = "Sunrise"
     "mia-64061": "rijks-RP-P-1956-751",  # Hotohoto Festival, Izumo (Sixty-odd Provinces)
     "mia-64489": "aic-18278",            # Hodogaya (Reisho Tōkaidō)
+    "mia-9151": "mia-62748",             # Reflection in Lake Misaka
+    "mia-93483": "mia-60570",            # Ōtsuki Plain (Thirty-six Views of Fuji)
+    "mia-80121": "mia-80119",            # Kōitsu, Pagoda at Nikkō: same design, bright instead of dark sky
+    "rijks-RP-P-1956-750": "mia-60694",  # Fujikawa: Yamanaka Village (Famous Sights of the Fifty-Three Stations)
 }
 # Prints the museum itself marks "In Copyright" (rightsstatements.org InC, no Public Domain Mark): left out.
 # Kawase Hasui died in 1957, so his work is still in copyright in Japan; found by a rights audit in round 9.
