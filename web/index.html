@@ -2,7 +2,7 @@
 <html lang="en" class="booting">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ukiyo-e Weather</title>
 <meta name="description" content="Weather forecast styled with the ukiyo-e print that best matches the moment.">
 <link rel="stylesheet" href="app.css">
@@ -24,6 +24,8 @@
   <!-- shown only until the first print is ready: a quiet mark instead of half-built boxes -->
   <div id="boot" role="status"><span class="boot-dot"></span><span id="boot-msg"></span></div>
 
+  <!-- the paper (#stage) runs to the screen's edges; everything on it stays clear of a phone's notch and rounded corners -->
+  <div id="safe">
   <figure id="printbox" aria-live="polite">
     <div class="frame" id="frame"><img id="printimg" alt=""></div>
   </figure>
@@ -78,6 +80,7 @@
   <button id="expand-btn" class="pill-btn expand" hidden aria-label="Show weather">
     <span id="mini-place"></span> <span id="mini-temp"></span> <span id="mini-sym"></span>
   </button>
+  </div>
 </div>
 
 <!-- the location picker: opens from the place name at the top of the open weather box -->

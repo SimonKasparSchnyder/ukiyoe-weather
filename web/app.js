@@ -164,7 +164,7 @@ function buildConditions(place, weatherData, env) {
     time_of_day: time, moon: moonVisible, day_of_year: doy, southern_hemisphere: place.lat < 0,
     environment: { settlement: env?.settlement ?? null, water: env?.water ?? null, terrain: env?.terrain ?? null, flags: env?.flags ?? [] },
     location: { lat: place.lat, lon: place.lon },
-    window_aspect: window.innerWidth / window.innerHeight,
+    window_aspect: room().vw / room().vh,
     _sun: elev, _moon: moon, _cloud: w.cloud_cover,
   };
 }
@@ -319,6 +319,12 @@ function applyPalette(print) {
 
 // ---------------------------------------------------------------- layout
 
+/** The room there is to lay things out: the window without a phone's notch and rounded corners (#safe). */
+function room() {
+  const s = $("safe");
+  return { vw: s.clientWidth || window.innerWidth, vh: s.clientHeight || window.innerHeight };
+}
+
 /** Current interface scale: the size of one --u in pixels (1 on desktops, larger on touch screens / Dynamic Type). */
 function uiScale() {
   let probe = document.getElementById("u-probe");
@@ -339,13 +345,13 @@ function uiScale() {
  *   "side"     a column on the right: weather box at the top, label at the bottom
  *   "below"    under the print: weather box and label side by side, or one above the other when narrow
  */
-function layout() {
+function layout(settled = false) {
   const L = cfg?.layout;
   if (!L) return;
   const print = state.chosen?.print;
   const panel = $("panel"), label = $("label");
   const wPill = $("expand-btn"), tPill = $("label-btn"), controls = $("controls");
-  const vw = window.innerWidth, vh = window.innerHeight;
+  const { vw, vh } = room();
   // "Fit to window": no margins, the print touches the window edges in one direction, the boxes float over it
   const fitMode = settings.size === "fit";
   const pad = fitMode ? 0 : Math.max(L.pad_min_px, Math.round(Math.min(vw, vh) * L.pad_fraction));
@@ -468,6 +474,8 @@ function layout() {
     Object.assign(tPill.style, { left: "auto", right: "auto", top: `${inset}px`, bottom: "auto", maxWidth: `${Math.min(maxW, room)}px` });
     hugText(tPill);
     if (spot === "above") {
+      // the title now wraps to more lines than the room kept for it: once more, with its real height
+      if (tPill.offsetHeight > pillH && settled !== true) return layout(true);
       // a caption over the print, centred on it; a two-line title grows upwards from the print
       Object.assign(tPill.style, { top: `${pr.y - gap - tPill.offsetHeight}px`, left: `${pr.x + (pr.w - tPill.offsetWidth) / 2}px` });
     } else if (spot === "right") {
@@ -576,8 +584,8 @@ function hugText(el) {
  * minimises the other, so the print stays large and each box shows in full.
  */
 function oneBoxAtATime() {
-  const L = cfg.layout, scale = uiScale(), vw = window.innerWidth;
-  const inset = settings.size === "fit" ? L.fit_panel_inset_px : Math.max(L.pad_min_px, Math.round(Math.min(vw, window.innerHeight) * L.pad_fraction));
+  const L = cfg.layout, scale = uiScale(), { vw, vh } = room();
+  const inset = settings.size === "fit" ? L.fit_panel_inset_px : Math.max(L.pad_min_px, Math.round(Math.min(vw, vh) * L.pad_fraction));
   const overlayW = Math.min(L.overlay_panel.max_width_px * scale, vw - 2 * inset);
   const labelW = Math.min(L.label_panel.max_width_px * scale, vw - 2 * inset);
   return inset + overlayW + L.label_panel.gap_px * scale > vw - inset - labelW;
@@ -945,7 +953,8 @@ async function init() {
   // the weather pill opens the weather box; with no weather yet (it failed to load) there's only the place to change
   $("expand-btn").addEventListener("click", () => (state.weather ? expandPanel() : openPlacePicker()));
   let rt;
-  window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(layout, 120); });
+  // the window or the free area changed (turning a phone moves the notch, sometimes a moment after the resize)
+  new ResizeObserver(() => { clearTimeout(rt); rt = setTimeout(layout, 120); }).observe($("safe"));
   // back on the page: look again where the device is (weather due or not), so a move across town shows at once
   document.addEventListener("visibilitychange", () => { if (!document.hidden) refresh({ ifMoved: true }); });
   setInterval(() => { if (!document.hidden) refresh(); }, REFRESH_MS);

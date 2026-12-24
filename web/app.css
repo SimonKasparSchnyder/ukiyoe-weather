@@ -82,6 +82,11 @@ a { color: var(--accent); }
 
 /* ---------------------------------------------------------------- stage and surrounds */
 #stage { position: fixed; inset: 0; overflow: hidden; transition: background-color .6s; }
+/* the part of the screen free of the notch, the rounded corners and the home bar: layout() works inside it */
+#safe { position: absolute; top: env(safe-area-inset-top, 0px); right: env(safe-area-inset-right, 0px);
+  bottom: env(safe-area-inset-bottom, 0px); left: env(safe-area-inset-left, 0px); }
+/* a phone on its side has little height: use all of it, the thin home bar may lie over the lower edge */
+@media (orientation: landscape) { #safe { bottom: 0; } }
 .surround-washi {
   /* Japanese paper: neutral fibre and grain textures laid over the print colour.
      Light fibres are screened (lighten), dark fibres and grain are multiplied (darken), so the paper takes on
