@@ -1,4 +1,4 @@
-import { loadConfig, rankPrints, pickPrint, timeVectorFromSun, croppedAspect } from "./lib/scoring.js";
+import { loadConfig, rankPrints, pickPrint, timeVectorFromSun, croppedAspect, holidaysOn } from "./lib/scoring.js";
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -61,7 +61,7 @@ function readConditions() {
   return {
     weather, wind: +$("wind").value, snow_ground: +$("snow").value,
     time_of_day: time, moon: $("moon").checked,
-    day_of_year: dayOfYear($("date").value), southern_hemisphere: $("south").checked,
+    day_of_year: dayOfYear($("date").value), holidays: holidaysOn($("date").value, cfg), southern_hemisphere: $("south").checked,
     environment: {
       settlement: { [$("settlement").value]: 1 }, water: { [$("water").value]: 1 }, terrain: { [$("terrain").value]: 1 },
       flags: [...document.querySelectorAll("#flags input:checked")].map((x) => x.value),

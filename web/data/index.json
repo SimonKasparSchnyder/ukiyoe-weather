@@ -756,7 +756,11 @@
     "precision_km": 1
    },
    "fuji": false,
-   "evidence": "Stars in a dark sky and glowing foxfires: clear night. Title names New Year's Eve (lunar, so late winter); bare hackberry and straw stacks agree; also in the winter section of the series."
+   "evidence": "Stars in a dark sky and glowing foxfires: clear night. Title names New Year's Eve (lunar, so late winter); bare hackberry and straw stacks agree; also in the winter section of the series.",
+   "holidays": [
+    "new_year",
+    "year_end"
+   ]
   }
  },
  {
@@ -1963,7 +1967,10 @@
     "precision_km": 1
    },
    "fuji": false,
-   "evidence": "Clear pale sky with ichimonji gradation; New Year street performers (large umbrella troupe, manzai-type figures) and dots of distant kites over the bay mark the (lunar) New Year."
+   "evidence": "Clear pale sky with ichimonji gradation; New Year street performers (large umbrella troupe, manzai-type figures) and dots of distant kites over the bay mark the (lunar) New Year.",
+   "holidays": [
+    "new_year"
+   ]
   }
  },
  {
@@ -2048,7 +2055,10 @@
     "precision_km": 1
    },
    "fuji": true,
-   "evidence": "Pale unprinted sky, picnic party in daylight -> clear day. Season only from the New Year surimono convention (Hokkei poetry-circle series); no plant or festival cue in the image."
+   "evidence": "Pale unprinted sky, picnic party in daylight -> clear day. Season only from the New Year surimono convention (Hokkei poetry-circle series); no plant or festival cue in the image.",
+   "holidays": [
+    "new_year"
+   ]
   }
  },
  {
@@ -2129,7 +2139,10 @@
    },
    "place": null,
    "fuji": false,
-   "evidence": "Courtiers on a bank of flowering bush clover look at the full moon's reflection in the water; pale sky with red band, so dusk/night split, no precipitation."
+   "evidence": "Courtiers on a bank of flowering bush clover look at the full moon's reflection in the water; pale sky with red band, so dusk/night split, no precipitation.",
+   "holidays": [
+    "harvest_moon"
+   ]
   }
  },
  {
@@ -3710,7 +3723,10 @@
     "precision_km": 1
    },
    "fuji": false,
-   "evidence": "Cartouche title Ishiyama shūgetsu (Autumn Moon at Ishiyama, Eight Views of Ōmi); full moon in a clear pale-blue moonlit sky -> clear night, autumn. Metadata title only gives the series."
+   "evidence": "Cartouche title Ishiyama shūgetsu (Autumn Moon at Ishiyama, Eight Views of Ōmi); full moon in a clear pale-blue moonlit sky -> clear night, autumn. Metadata title only gives the series.",
+   "holidays": [
+    "harvest_moon"
+   ]
   }
  },
  {
@@ -3972,7 +3988,12 @@
     "precision_km": 1
    },
    "fuji": false,
-   "evidence": "Title/cartouche 'Ryōgoku hanabi' (One Hundred Famous Views of Edo, though the record gives no series); black sky with fireworks, lit pleasure boats -> night, no rain. Fireworks -> summer_fireworks; the series places it in the autumn section, image cue wins."
+   "evidence": "Title/cartouche 'Ryōgoku hanabi' (One Hundred Famous Views of Edo, though the record gives no series); black sky with fireworks, lit pleasure boats -> night, no rain. Fireworks -> summer_fireworks; the series places it in the autumn section, image cue wins.",
+   "holidays": [
+    "independence_day_us",
+    "bastille_day",
+    "summer_festivals"
+   ]
   }
  },
  {
@@ -4486,7 +4507,10 @@
     "precision_km": 1
    },
    "fuji": true,
-   "evidence": "Blue ichimonji sky, stylised cloud bands (not mist); a kite flying high with its tails streaming (some wind) - kites as a weak New Year convention; roofers on the temple roof."
+   "evidence": "Blue ichimonji sky, stylised cloud bands (not mist); a kite flying high with its tails streaming (some wind) - kites as a weak New Year convention; roofers on the temple roof.",
+   "holidays": [
+    "new_year"
+   ]
   }
  },
  {
@@ -5514,7 +5538,10 @@
     "precision_km": 1
    },
    "fuji": false,
-   "evidence": "Title 'Autumn Moon'; full moon framed by dark cloud bands over Lake Biwa's outflow and the Seta bridge. Paper is stained and colours look faded, so the pale ground is not daylight."
+   "evidence": "Title 'Autumn Moon'; full moon framed by dark cloud bands over Lake Biwa's outflow and the Seta bridge. Paper is stained and colours look faded, so the pale ground is not daylight.",
+   "holidays": [
+    "harvest_moon"
+   ]
   }
  },
  {
@@ -10698,7 +10725,10 @@
     "precision_km": 40
    },
    "fuji": true,
-   "evidence": "Surimono: blossoming plum branch before Fuji above cloud bands, pale unprinted sky. Plum blossom plus the New Year surimono convention; pinkish cloud band may hint at first-sunrise dawn but is decorative."
+   "evidence": "Surimono: blossoming plum branch before Fuji above cloud bands, pale unprinted sky. Plum blossom plus the New Year surimono convention; pinkish cloud band may hint at first-sunrise dawn but is decorative.",
+   "holidays": [
+    "new_year"
+   ]
   }
  },
  {
@@ -11565,7 +11595,10 @@
     "precision_km": 1
    },
    "fuji": false,
-   "evidence": "Full moon in a pale blue moonlit sky, title 'Autumn Moon' (秋月) from the Eight Views: clear night, autumn. Reeds and marshy paddies by the river."
+   "evidence": "Full moon in a pale blue moonlit sky, title 'Autumn Moon' (秋月) from the Eight Views: clear night, autumn. Reeds and marshy paddies by the river.",
+   "holidays": [
+    "harvest_moon"
+   ]
   }
  },
  {
@@ -14262,7 +14295,10 @@
     "precision_km": 1
    },
    "fuji": false,
-   "evidence": "Title 'first sunrise' (hatsu hinode); red sun on the sea horizon, pale clear sky. Snow on reeds, embankment and bridge, women hooded against the cold."
+   "evidence": "Title 'first sunrise' (hatsu hinode); red sun on the sea horizon, pale clear sky. Snow on reeds, embankment and bridge, women hooded against the cold.",
+   "holidays": [
+    "new_year"
+   ]
   }
  },
  {
@@ -14612,7 +14648,10 @@
     "precision_km": 1
    },
    "fuji": true,
-   "evidence": "Carp streamers and banners of the Boys' Festival (5th day, 5th month) over Surugadai, summer section; pale sky, red horizon band as convention. Streamers fill with a light breeze."
+   "evidence": "Carp streamers and banners of the Boys' Festival (5th day, 5th month) over Surugadai, summer section; pale sky, red horizon band as convention. Streamers fill with a light breeze.",
+   "holidays": [
+    "childrens_day"
+   ]
   }
  },
  {
@@ -17742,7 +17781,10 @@
    },
    "place": null,
    "fuji": false,
-   "evidence": "Large pale full moon low in a clear blue-green sky (moonlit, rising: night with dusk share). Flowering burnet (waremokō) on a grassy slope with the full moon points to autumn."
+   "evidence": "Large pale full moon low in a clear blue-green sky (moonlit, rising: night with dusk share). Flowering burnet (waremokō) on a grassy slope with the full moon points to autumn.",
+   "holidays": [
+    "harvest_moon"
+   ]
   }
  },
  {
@@ -19088,7 +19130,12 @@
     "precision_km": 1
    },
    "fuji": false,
-   "evidence": "Title 'Ryōgoku Fireworks'; a firework burst against a dark grey night sky, lantern-hung pleasure boats on the Sumida. Summer river-opening fireworks."
+   "evidence": "Title 'Ryōgoku Fireworks'; a firework burst against a dark grey night sky, lantern-hung pleasure boats on the Sumida. Summer river-opening fireworks.",
+   "holidays": [
+    "independence_day_us",
+    "bastille_day",
+    "summer_festivals"
+   ]
   }
  },
  {
@@ -25458,7 +25505,10 @@
     "precision_km": 1
    },
    "fuji": false,
-   "evidence": "Even pale blue-green sky, calm bay with moored boats: clear day. The festival barge is the Kangensai, held on the 17th day of the 6th lunar month (midsummer); this festival is the only season cue."
+   "evidence": "Even pale blue-green sky, calm bay with moored boats: clear day. The festival barge is the Kangensai, held on the 17th day of the 6th lunar month (midsummer); this festival is the only season cue.",
+   "holidays": [
+    "summer_festivals"
+   ]
   }
  },
  {
@@ -26136,7 +26186,10 @@
    },
    "place": null,
    "fuji": false,
-   "evidence": "Bat flying across a large full moon in an unclouded blue-green sky: night (bats emerge at dusk). Season only by convention: bat is a summer kigo, a moon alone reads autumn."
+   "evidence": "Bat flying across a large full moon in an unclouded blue-green sky: night (bats emerge at dusk). Season only by convention: bat is a summer kigo, a moon alone reads autumn.",
+   "holidays": [
+    "halloween"
+   ]
   }
  },
  {
@@ -28839,7 +28892,10 @@
     "precision_km": 2
    },
    "fuji": false,
-   "evidence": "Title 'Autumn Moon at Seto' and the full moon over the inlet give night and autumn; figures on the Seto bridge and teahouse terrace enjoying the moon, clear pale sky."
+   "evidence": "Title 'Autumn Moon at Seto' and the full moon over the inlet give night and autumn; figures on the Seto bridge and teahouse terrace enjoying the moon, clear pale sky.",
+   "holidays": [
+    "harvest_moon"
+   ]
   }
  },
  {
@@ -32625,7 +32681,10 @@
     "precision_km": 3
    },
    "fuji": false,
-   "evidence": "Full moon reflected in each terraced paddy (tagoto no tsuki) below the temple on the cliff; moon-viewing place by convention."
+   "evidence": "Full moon reflected in each terraced paddy (tagoto no tsuki) below the temple on the cliff; moon-viewing place by convention.",
+   "holidays": [
+    "harvest_moon"
+   ]
   }
  },
  {
@@ -32711,7 +32770,10 @@
     "precision_km": 3
    },
    "fuji": false,
-   "evidence": "Full moon and its reflections in the terraced paddies, pink haze in the valley; moon-viewing place by convention."
+   "evidence": "Full moon and its reflections in the terraced paddies, pink haze in the valley; moon-viewing place by convention.",
+   "holidays": [
+    "harvest_moon"
+   ]
   }
  },
  {
@@ -32797,7 +32859,10 @@
     "precision_km": 1
    },
    "fuji": false,
-   "evidence": "Crowds on the slope waiting for the moon on the 26th night of the 7th month (autumn); rockets in the air, pink glow over the trees."
+   "evidence": "Crowds on the slope waiting for the moon on the 26th night of the 7th month (autumn); rockets in the air, pink glow over the trees.",
+   "holidays": [
+    "harvest_moon"
+   ]
   }
  },
  {
@@ -38336,7 +38401,10 @@
    "environment": null,
    "place": null,
    "fuji": false,
-   "evidence": "Scops owl on a branch with ivy in front of a pale full moon."
+   "evidence": "Scops owl on a branch with ivy in front of a pale full moon.",
+   "holidays": [
+    "halloween"
+   ]
   }
  },
  {
@@ -40164,7 +40232,10 @@
     "precision_km": 1
    },
    "fuji": false,
-   "evidence": "December stalls hung with decorated hagoita battledores sold for New Year; shoppers in winter coats. No sky."
+   "evidence": "December stalls hung with decorated hagoita battledores sold for New Year; shoppers in winter coats. No sky.",
+   "holidays": [
+    "year_end"
+   ]
   }
  },
  {
@@ -51008,7 +51079,10 @@
    },
    "place": null,
    "fuji": false,
-   "evidence": "Bright clouds in a blue sky over gabled houses and strollers in a square; an invented American town."
+   "evidence": "Bright clouds in a blue sky over gabled houses and strollers in a square; an invented American town.",
+   "holidays": [
+    "independence_day_us"
+   ]
   }
  },
  {
@@ -51828,7 +51902,10 @@
     "precision_km": 5
    },
    "fuji": false,
-   "evidence": "A harbour with a green lighthouse and tall ships, as imagined; clear sky, red horizon. Complete triptych."
+   "evidence": "A harbour with a green lighthouse and tall ships, as imagined; clear sky, red horizon. Complete triptych.",
+   "holidays": [
+    "bastille_day"
+   ]
   }
  },
  {
@@ -52472,7 +52549,10 @@
    },
    "place": null,
    "fuji": false,
-   "evidence": "Balloons rise over a blue bay while a flag streams; clear sky with a faint red horizon. Complete triptych."
+   "evidence": "Balloons rise over a blue bay while a flag streams; clear sky with a faint red horizon. Complete triptych.",
+   "holidays": [
+    "independence_day_us"
+   ]
   }
  },
  {
@@ -52552,7 +52632,10 @@
    },
    "place": null,
    "fuji": false,
-   "evidence": "Large flakes against a dark blue sky; the pine, the ground and the rider's coat carry snow."
+   "evidence": "Large flakes against a dark blue sky; the pine, the ground and the rider's coat carry snow.",
+   "holidays": [
+    "christmas"
+   ]
   }
  },
  {
@@ -52635,7 +52718,10 @@
     "precision_km": 300
    },
    "fuji": false,
-   "evidence": "Grey night sky over dark mountains, a last orange gleam in the valley; palms and a steam engine, as imagined. Complete triptych."
+   "evidence": "Grey night sky over dark mountains, a last orange gleam in the valley; palms and a steam engine, as imagined. Complete triptych.",
+   "holidays": [
+    "bastille_day"
+   ]
   }
  },
  {
@@ -52716,6 +52802,3851 @@
    },
    "fuji": false,
    "evidence": "A great bridge with lantern towers over the Thames, crowds and carriages; clear sky, pink horizon. Complete triptych."
+  }
+ },
+ {
+  "id": "mia-61371",
+  "design_id": "utagawa-hiroshige-sparrows-and-nandina-in-snow",
+  "title": "Sparrows and Nandina in Snow",
+  "artist": "Utagawa Hiroshige",
+  "date": "1830s",
+  "series": "Birds and Flowers",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/61371",
+  "image_url": "https://img.artsmia.org/web_objects_cache/061000/300/70/61371/mia_34670a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   979,
+   2917
+  ],
+  "crop": [
+   0.012,
+   0.006,
+   0.976,
+   0.985
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#a8a090",
+   "#bab39f",
+   "#897c70"
+  ],
+  "colors": {
+   "paper": "#f5edd3",
+   "accent_light": "#947062",
+   "accent_dark": "#947062",
+   "palette": [
+    "#f5edd3",
+    "#b0a997",
+    "#f1e8cd",
+    "#a69e8f",
+    "#bdb39f",
+    "#9f9486"
+   ]
+  },
+  "era": "edo",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "flora_fauna",
+   "weather": {
+    "snowfall": 1.0
+   },
+   "wind": 0.1,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": null,
+   "place": null,
+   "fuji": false,
+   "evidence": "Snow falls thickly on red-berried nandina while two sparrows tumble past.",
+   "holidays": [
+    "christmas"
+   ]
+  }
+ },
+ {
+  "id": "mia-7504",
+  "design_id": "ch-ki-a-beauty-looking-at-the-first-sunrise",
+  "title": "A Beauty Looking at the First Sunrise",
+  "artist": "Eishōsai Chōki",
+  "date": "late 1790s",
+  "series": "Untitled series of Beauties in the Four Seasons",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/7504",
+  "image_url": "https://img.artsmia.org/web_objects_cache/007000/500/00/7504/mia_37242a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1871,
+   2848
+  ],
+  "crop": [
+   0.013,
+   0.007,
+   0.977,
+   0.986
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#555052",
+   "#8e857b",
+   "#c3b29d"
+  ],
+  "colors": {
+   "paper": "#d2bda4",
+   "accent_light": "#413e40",
+   "accent_dark": "#d4b29b",
+   "palette": [
+    "#d2bda4",
+    "#e1d3ba",
+    "#a29a8c",
+    "#88887d",
+    "#585557",
+    "#525052"
+   ]
+  },
+  "era": "edo",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.1,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dawn": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 0.7,
+    "spring": 0.3
+   },
+   "seasonal_markers": [
+    "new_year"
+   ],
+   "environment": {
+    "settlement": {
+     "town": 0.5,
+     "rural": 0.5
+    },
+    "water": {
+     "sea": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "The first sun of the year half risen over the sea, last dark of night above, a woman by the shore.",
+   "holidays": [
+    "new_year"
+   ]
+  }
+ },
+ {
+  "id": "mia-62350",
+  "design_id": "shibata-zeshin-the-seven-gods-of-good-fortune-in-treasure-sh",
+  "title": "The Seven Gods of Good Fortune in the Treasure Ship",
+  "artist": "Shibata Zeshin",
+  "date": "c. 1887",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/62350",
+  "image_url": "https://img.artsmia.org/web_objects_cache/062000/300/50/62350/mia_44784a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2065,
+   1975
+  ],
+  "crop": [
+   0.013,
+   0.01,
+   0.976,
+   0.98
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#dcccad",
+   "#caba9d",
+   "#9e8973"
+  ],
+  "colors": {
+   "paper": "#e0d2b6",
+   "accent_light": "#696155",
+   "accent_dark": "#a5785e",
+   "palette": [
+    "#e0d2b6",
+    "#9c917a",
+    "#e1d4b8",
+    "#dfd1b4",
+    "#baac92",
+    "#696155"
+   ]
+  },
+  "era": "meiji",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.2,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dawn": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 0.6,
+    "spring": 0.4
+   },
+   "seasonal_markers": [
+    "new_year"
+   ],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "sea": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "The treasure ship with the Seven Gods rides the waves before a red rising sun and a crane.",
+   "holidays": [
+    "new_year",
+    "lunar_new_year"
+   ]
+  }
+ },
+ {
+  "id": "mia-81829",
+  "design_id": "totoya-hokkei-sunrise-on-new-year-s-day-at-kanazawa",
+  "title": "Sunrise on New Year's Day at Kanazawa",
+  "artist": "Totoya Hokkei",
+  "date": "1810s–1830s",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/81829",
+  "image_url": "https://img.artsmia.org/web_objects_cache/081000/800/20/81829/mia_46446a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   3797,
+   4165
+  ],
+  "crop": [
+   0.012,
+   0.013,
+   0.973,
+   0.98
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#cbbea5",
+   "#dfd5be",
+   "#938e7b"
+  ],
+  "colors": {
+   "paper": "#ece4d7",
+   "accent_light": "#686858",
+   "accent_dark": "#686858",
+   "palette": [
+    "#ece4d7",
+    "#d5c9b0",
+    "#eae2d4",
+    "#e5dcc8",
+    "#beb39c",
+    "#8c8976"
+   ]
+  },
+  "era": "edo",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.9,
+    "cloudy": 0.1
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dawn": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 0.7,
+    "spring": 0.3
+   },
+   "seasonal_markers": [
+    "new_year"
+   ],
+   "environment": {
+    "settlement": {
+     "rural": 0.9,
+     "wild": 0.1
+    },
+    "water": {
+     "sea": 1.0
+    },
+    "terrain": {
+     "hilly": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Kanazawa, near Yokohama",
+    "lat": 35.338,
+    "lon": 139.63,
+    "precision_km": 4
+   },
+   "fuji": false,
+   "evidence": "The sun just clears the horizon beyond the still bay; a tree in pale blossom by the farmhouses.",
+   "holidays": [
+    "new_year",
+    "lunar_new_year"
+   ]
+  }
+ },
+ {
+  "id": "mia-22552",
+  "design_id": "yamada-h-gyoku-bird-shaped-kites",
+  "title": "Bird-Shaped Kites",
+  "artist": "Yamada Hōgyoku",
+  "date": "1830s",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/22552",
+  "image_url": "https://img.artsmia.org/web_objects_cache/022000/500/50/22552/mia_46078a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2457,
+   1980
+  ],
+  "crop": [
+   0.013,
+   0.016,
+   0.976,
+   0.977
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#d6ceb2",
+   "#625151",
+   "#d1c6ab"
+  ],
+  "colors": {
+   "paper": "#d4ccb0",
+   "accent_light": "#34373e",
+   "accent_dark": "#ad7b6e",
+   "palette": [
+    "#d4ccb0",
+    "#3c3e43",
+    "#e6dbbc",
+    "#ad7b6e",
+    "#d8d0b5",
+    "#d5cfb3"
+   ]
+  },
+  "era": "edo",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": null,
+   "wind": 0.4,
+   "snow_ground": 0.0,
+   "time_of_day": null,
+   "moon": false,
+   "season": {
+    "winter": 0.6,
+    "spring": 0.4
+   },
+   "seasonal_markers": [
+    "new_year"
+   ],
+   "environment": null,
+   "place": null,
+   "fuji": false,
+   "evidence": "Two bird-shaped kites, a crow and a pheasant, on a fan-shaped ground; no sky to read.",
+   "holidays": [
+    "new_year",
+    "lunar_new_year"
+   ]
+  }
+ },
+ {
+  "id": "mia-60489",
+  "design_id": "utagawa-hiroshige-the-suruga-district-in-the-eastern-capital",
+  "title": "Suruga-chō in the Eastern Capital",
+  "artist": "Utagawa Hiroshige; Publisher: Tsutaya Kichizō",
+  "date": "1858, 4th month",
+  "series": "Thirty-six Views of Mount Fuji (Fuji sanjūrokkei 冨士三十六景)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/60489",
+  "image_url": "https://img.artsmia.org/web_objects_cache/060000/400/80/60489/20020516_mia341_1665_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1921,
+   2901
+  ],
+  "crop": [
+   0.03,
+   0.021,
+   0.938,
+   0.959
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#68735d",
+   "#b89f7f",
+   "#3f3940"
+  ],
+  "colors": {
+   "paper": "#baa689",
+   "accent_light": "#336f5a",
+   "accent_dark": "#7a9c94",
+   "palette": [
+    "#baa689",
+    "#91a398",
+    "#a59177",
+    "#336f5a",
+    "#797161",
+    "#152132"
+   ]
+  },
+  "era": "edo",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.1,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 0.7,
+    "spring": 0.3
+   },
+   "seasonal_markers": [
+    "new_year"
+   ],
+   "environment": {
+    "settlement": {
+     "city": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Suruga-chō, Edo",
+    "lat": 35.685,
+    "lon": 139.7737,
+    "precision_km": 1
+   },
+   "fuji": true,
+   "evidence": "New Year dancers and kites outside the Echigoya shop, Fuji under a clear blue sky.",
+   "holidays": [
+    "new_year"
+   ]
+  }
+ },
+ {
+  "id": "mia-62728",
+  "design_id": "katsushika-hokusai-the-day-before-the-beginning-of-spring",
+  "title": "Setsubun, the Eve of Spring",
+  "artist": "Katsushika Hokusai; Publisher: Tsutaya Jūzaburō",
+  "date": "c. 1790",
+  "series": "Mibu Kyōgen 壬生狂言",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/62728",
+  "image_url": "https://img.artsmia.org/web_objects_cache/062000/700/20/62728/mia_2010581_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   3500,
+   4788
+  ],
+  "crop": [
+   0.014,
+   0.015,
+   0.974,
+   0.975
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#d0ba9b",
+   "#e0ccac",
+   "#a79274"
+  ],
+  "colors": {
+   "paper": "#e5d2af",
+   "accent_light": "#797254",
+   "accent_dark": "#797254",
+   "palette": [
+    "#e5d2af",
+    "#e6d6b8",
+    "#ddc5a5",
+    "#c2af91",
+    "#e2d1b3",
+    "#ac9d81"
+   ]
+  },
+  "era": "edo",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": null,
+   "wind": null,
+   "snow_ground": 0.0,
+   "time_of_day": null,
+   "moon": false,
+   "season": {
+    "winter": 0.9,
+    "spring": 0.1
+   },
+   "seasonal_markers": [],
+   "environment": null,
+   "place": null,
+   "fuji": false,
+   "evidence": "A woman with a box of beans and a demon on the eve of spring; holly and paper streamers, no sky.",
+   "holidays": [
+    "setsubun"
+   ]
+  }
+ },
+ {
+  "id": "mia-8180",
+  "design_id": "suzuki-harunobu-lovers-under-a-single-umbrella",
+  "title": "Lovers Under a Single Umbrella",
+  "artist": "Suzuki Harunobu",
+  "date": "1766–67",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/8180",
+  "image_url": "https://img.artsmia.org/web_objects_cache/008000/100/80/8180/mia_7001695_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   5065,
+   6444
+  ],
+  "crop": [
+   0.044,
+   0.03,
+   0.916,
+   0.953
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#dcccae",
+   "#d4c2a3",
+   "#e0d4be"
+  ],
+  "colors": {
+   "paper": "#e1d5bf",
+   "accent_light": "#2d2927",
+   "accent_dark": "#2d2927",
+   "palette": [
+    "#e1d5bf",
+    "#ddcdb2",
+    "#dbc9a7",
+    "#2d2927",
+    "#dfd3bd",
+    "#aa9170"
+   ]
+  },
+  "era": "edo",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "snowfall": 0.4,
+    "cloudy": 0.6
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "rural": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Snow lies on the umbrella, the willow and the ground; the sky is plain and still.",
+   "holidays": [
+    "valentines_day"
+   ]
+  }
+ },
+ {
+  "id": "mia-89821",
+  "design_id": "utagawa-kunisada-king-and-queen-of-the-doll-s-festival",
+  "title": "Emperor and Empress of the Doll Festival",
+  "artist": "Utagawa Kunisada; Publisher: Kiya Sōjirō",
+  "date": "1853, 3rd month",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/89821",
+  "image_url": "https://img.artsmia.org/web_objects_cache/089000/800/20/89821/mia_7004243_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   5920,
+   4277
+  ],
+  "crop": [
+   0.028,
+   0.046,
+   0.943,
+   0.916
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#958573",
+   "#a1aca0",
+   "#705451"
+  ],
+  "colors": {
+   "paper": "#a1afa5",
+   "accent_light": "#7f5c58",
+   "accent_dark": "#b75d51",
+   "palette": [
+    "#a1afa5",
+    "#403a38",
+    "#9aaca3",
+    "#95a89f",
+    "#b75d51",
+    "#919f96"
+   ]
+  },
+  "era": "edo",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "spring": 1.0
+   },
+   "seasonal_markers": [
+    "cherry_blossom"
+   ],
+   "environment": null,
+   "place": null,
+   "fuji": false,
+   "evidence": "The doll couple under hanging cherry blossom on a plain blue ground.",
+   "holidays": [
+    "hina_matsuri"
+   ]
+  }
+ },
+ {
+  "id": "mia-82929",
+  "design_id": "ohara-sh-son-carp-leaping",
+  "title": "Leaping Carp",
+  "artist": "Ohara Shōson; Publisher: Kawaguchi Jirō; Carver: Maeda Kentarō; Printer: Komatsu Wasankichi",
+  "date": "c. 1928–1930",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/82929",
+  "image_url": "https://img.artsmia.org/web_objects_cache/082000/900/20/82929/mia_49116a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   3346,
+   4556
+  ],
+  "crop": [
+   0.078,
+   0.066,
+   0.854,
+   0.868
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#679295",
+   "#76a0a1",
+   "#5d6860"
+  ],
+  "colors": {
+   "paper": "#becdc5",
+   "accent_light": "#578e99",
+   "accent_dark": "#578e99",
+   "palette": [
+    "#578e99",
+    "#879281",
+    "#6499a2",
+    "#7e8372",
+    "#95b7b4",
+    "#a7beb7"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "flora_fauna",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "spring": 0.7,
+    "summer": 0.3
+   },
+   "seasonal_markers": [
+    "wisteria"
+   ],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": null,
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "A carp leaps towards white wisteria and a bee; clear blue all round, so late spring.",
+   "holidays": [
+    "childrens_day"
+   ]
+  }
+ },
+ {
+  "id": "mia-124831",
+  "design_id": "utagawa-hiroshige-miya-festival-at-atsuta-shrine",
+  "title": "Miya: Festival at Atsuta Shrine",
+  "artist": "Utagawa Hiroshige; Publisher: Takenouchi Magohachi",
+  "date": "c. 1832–33",
+  "series": "The Fifty-three Stations along the Tōkaidō (Tōkaidō gojūsan tsugi no uchi 東海道五十三次之内), also known as the First Tōkaidō or Hōeidō Tōkaidō",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/124831",
+  "image_url": "https://img.artsmia.org/web_objects_cache/124000/800/30/124831/mia_8021159_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   8528,
+   5858
+  ],
+  "crop": [
+   0.039,
+   0.076,
+   0.925,
+   0.858
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#897468",
+   "#4e4540",
+   "#ae9d89"
+  ],
+  "colors": {
+   "paper": "#c4b9a7",
+   "accent_light": "#997364",
+   "accent_dark": "#997364",
+   "palette": [
+    "#c4b9a7",
+    "#433e3b",
+    "#988272",
+    "#c2b6a3",
+    "#72645c",
+    "#bcae9a"
+   ]
+  },
+  "era": "edo",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 0.7,
+    "cloudy": 0.3
+   },
+   "wind": 0.1,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "night": 0.7,
+    "dusk": 0.3
+   },
+   "moon": false,
+   "season": {
+    "summer": 1.0
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": [
+     "temple_shrine"
+    ]
+   },
+   "place": {
+    "name": "Atsuta Shrine, Nagoya",
+    "lat": 35.128,
+    "lon": 136.909,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "Two teams race with horses past the torii; bonfires smoke against a darkening sky.",
+   "holidays": [
+    "summer_festivals"
+   ]
+  }
+ },
+ {
+  "id": "mia-62719",
+  "design_id": "utagawa-hiroshige-sumiyoshi-festival-at-tsukuda-island",
+  "title": "Sumiyoshi Festival at Tsukuda Island",
+  "artist": "Utagawa Hiroshige; Publisher: Sakanaya Eikichi",
+  "date": "1857, 7th lunar month",
+  "series": "One Hundred Famous Views of Edo (Meisho Edo hyakkei 名所江戸百景)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/62719",
+  "image_url": "https://img.artsmia.org/web_objects_cache/062000/700/10/62719/mia_46064a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1846,
+   2761
+  ],
+  "crop": [
+   0.077,
+   0.058,
+   0.88,
+   0.903
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#a6b5a1",
+   "#786860",
+   "#8b967c"
+  ],
+  "colors": {
+   "paper": "#e5d2ad",
+   "accent_light": "#9e5a56",
+   "accent_dark": "#9e5a56",
+   "palette": [
+    "#adb39c",
+    "#b5bba3",
+    "#947a6a",
+    "#e5d2ad",
+    "#58906b",
+    "#aeb9a3"
+   ]
+  },
+  "era": "edo",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.2,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 1.0
+   },
+   "moon": false,
+   "season": {
+    "summer": 1.0
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 0.7,
+     "rural": 0.3
+    },
+    "water": {
+     "sea": 0.6,
+     "river": 0.4
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": [
+     "temple_shrine"
+    ]
+   },
+   "place": {
+    "name": "Tsukuda Island, Edo",
+    "lat": 35.668,
+    "lon": 139.784,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "A great banner before a red horizon; the shrine is carried into the water under a clear sky.",
+   "holidays": [
+    "summer_festivals"
+   ]
+  }
+ },
+ {
+  "id": "mia-80734",
+  "design_id": "torii-kiyonaga-the-sann-festival-procession",
+  "title": "The Sannō Festival procession",
+  "artist": "Torii Kiyonaga; Publisher: Kōzuya Isuke",
+  "date": "c. 1788",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/80734",
+  "image_url": "https://img.artsmia.org/web_objects_cache/080000/700/30/80734/mia_43692a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2436,
+   1942
+  ],
+  "crop": [
+   0.014,
+   0.027,
+   0.975,
+   0.955
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#c4a884",
+   "#d1b78a",
+   "#9b896a"
+  ],
+  "colors": {
+   "paper": "#ccb89c",
+   "accent_light": "#756959",
+   "accent_dark": "#d7b974",
+   "palette": [
+    "#d7b974",
+    "#ccb89c",
+    "#e1ceb0",
+    "#dac6a5",
+    "#d3c0a1",
+    "#968464"
+   ]
+  },
+  "era": "edo",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "summer": 1.0
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "city": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 0.6,
+     "hilly": 0.4
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Sannō Shrine, Edo",
+    "lat": 35.674,
+    "lon": 139.74,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "A festival float passes through the crowd; fans and sun hats, open pale sky.",
+   "holidays": [
+    "sanno_festival"
+   ]
+  }
+ },
+ {
+  "id": "mia-136604",
+  "design_id": "kobayashi-kiyochika-fireworks-at-ike-no-hata",
+  "title": "Fireworks at Ikenohata",
+  "artist": "Kobayashi Kiyochika; Publisher: Fukuda Kumajirō",
+  "date": "1881",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/136604",
+  "image_url": "https://img.artsmia.org/web_objects_cache/136000/600/00/136604/mia_8026525_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   9083,
+   6182
+  ],
+  "crop": [
+   0.072,
+   0.091,
+   0.864,
+   0.829
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#5f5c59",
+   "#73716b",
+   "#45403e"
+  ],
+  "colors": {
+   "paper": "#9c998f",
+   "accent_light": "#393634",
+   "accent_dark": "#393634",
+   "palette": [
+    "#77746d",
+    "#3c3937",
+    "#71716b",
+    "#605f5c",
+    "#6f6c67",
+    "#4f4c4a"
+   ],
+   "paper_source": "tagger fallback"
+  },
+  "era": "meiji",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 0.5,
+    "cloudy": 0.5
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "night": 1.0
+   },
+   "moon": false,
+   "season": {
+    "summer": 1.0
+   },
+   "seasonal_markers": [
+    "summer_fireworks"
+   ],
+   "environment": {
+    "settlement": {
+     "city": 1.0
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Shinobazu Pond, Ueno",
+    "lat": 35.712,
+    "lon": 139.77,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Yellow streamers fall through a grey night over the pond, red lanterns and a dark crowd.",
+   "holidays": [
+    "independence_day_us",
+    "bastille_day",
+    "summer_festivals"
+   ]
+  }
+ },
+ {
+  "id": "mia-136609",
+  "design_id": "kobayashi-kiyochika-torpedo-fireworks-at-nakasu-on-the-sumid",
+  "title": "Torpedo Fireworks at Nakasu on the Sumida River",
+  "artist": "Kobayashi Kiyochika; Publisher: Fukuda Kumajirō",
+  "date": "1881",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/136609",
+  "image_url": "https://img.artsmia.org/web_objects_cache/136000/600/00/136609/mia_8026524_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   9384,
+   6211
+  ],
+  "crop": [
+   0.076,
+   0.066,
+   0.839,
+   0.822
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#a89a84",
+   "#bfb198",
+   "#bcac93"
+  ],
+  "colors": {
+   "paper": "#bcaf97",
+   "accent_light": "#44504b",
+   "accent_dark": "#44504b",
+   "palette": [
+    "#bcaf97",
+    "#a09380",
+    "#b4a38b",
+    "#44504b",
+    "#c5b59c",
+    "#bdb29a"
+   ]
+  },
+  "era": "meiji",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.5,
+    "cloudy": 0.5
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.8,
+    "dusk": 0.2
+   },
+   "moon": false,
+   "season": {
+    "summer": 1.0
+   },
+   "seasonal_markers": [
+    "summer_fireworks"
+   ],
+   "environment": {
+    "settlement": {
+     "city": 0.5,
+     "wild": 0.5
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Nakasu, Sumida River",
+    "lat": 35.683,
+    "lon": 139.79,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "A burst of white sparks before a light sky with long cloud banks; flags on a green island.",
+   "holidays": [
+    "independence_day_us",
+    "bastille_day",
+    "summer_festivals"
+   ]
+  }
+ },
+ {
+  "id": "mia-68319",
+  "design_id": "katsukawa-shunk-fireworks-at-a-summer-festival",
+  "title": "Fireworks at a Summer Festival",
+  "artist": "Katsukawa Shunkō",
+  "date": "1807",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/68319",
+  "image_url": "https://img.artsmia.org/web_objects_cache/068000/300/10/68319/mia_37388a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1854,
+   2795
+  ],
+  "crop": [
+   0.034,
+   0.028,
+   0.94,
+   0.955
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#b29477",
+   "#bea485",
+   "#4d4c49"
+  ],
+  "colors": {
+   "paper": "#b59f7f",
+   "accent_light": "#343839",
+   "accent_dark": "#b1836a",
+   "palette": [
+    "#b59f7f",
+    "#6d6e63",
+    "#9c816a",
+    "#c4ad8e",
+    "#3d4041",
+    "#c0a687"
+   ]
+  },
+  "era": "edo",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "night": 1.0
+   },
+   "moon": false,
+   "season": {
+    "summer": 1.0
+   },
+   "seasonal_markers": [
+    "summer_fireworks"
+   ],
+   "environment": {
+    "settlement": {
+     "city": 1.0
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "flat": 0.6,
+     "hilly": 0.4
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Ryōgoku Bridge, Edo",
+    "lat": 35.6935,
+    "lon": 139.788,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "A firework bursts among the stars above the bridge; crowds, lanterns and pleasure boats.",
+   "holidays": [
+    "independence_day_us",
+    "bastille_day",
+    "summer_festivals"
+   ]
+  }
+ },
+ {
+  "id": "mia-65734",
+  "design_id": "katsushika-hokusai-the-ghost-of-kohada-koheiji",
+  "title": "The Ghost of Kohada Koheiji",
+  "artist": "Katsushika Hokusai; Publisher: Tsuruya Kiemon",
+  "date": "c. 1831–32",
+  "series": "One Hundred Tales (Hyaku monogatari 百物語)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/65734",
+  "image_url": "https://img.artsmia.org/web_objects_cache/065000/700/30/65734/mia_7018434_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6187,
+   8572
+  ],
+  "crop": [
+   0.03,
+   0.019,
+   0.94,
+   0.96
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#4c5854",
+   "#374240",
+   "#af9579"
+  ],
+  "colors": {
+   "paper": "#c6b499",
+   "accent_light": "#416766",
+   "accent_dark": "#c37758",
+   "palette": [
+    "#416766",
+    "#476e6d",
+    "#3b3d3c",
+    "#c37758",
+    "#414a48",
+    "#446a6a"
+   ]
+  },
+  "era": "edo",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 0.5,
+    "cloudy": 0.5
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "night": 1.0
+   },
+   "moon": false,
+   "season": {
+    "summer": 0.8,
+    "autumn": 0.2
+   },
+   "seasonal_markers": [],
+   "environment": null,
+   "place": null,
+   "fuji": false,
+   "evidence": "A skeletal ghost pulls down a mosquito net, a summer thing, out of black night.",
+   "holidays": [
+    "obon",
+    "halloween"
+   ]
+  }
+ },
+ {
+  "id": "mia-65736",
+  "design_id": "katsushika-hokusai-the-mansion-of-the-plates",
+  "title": "The Mansion of the Plates",
+  "artist": "Katsushika Hokusai; Publisher: Tsuruya Kiemon",
+  "date": "c. 1831–32",
+  "series": "One Hundred Tales (Hyaku monogatari 百物語)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/65736",
+  "image_url": "https://img.artsmia.org/web_objects_cache/065000/700/30/65736/mia_7021714_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6120,
+   8514
+  ],
+  "crop": [
+   0.012,
+   0.014,
+   0.974,
+   0.972
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#2f4655",
+   "#3f4444",
+   "#535d5f"
+  ],
+  "colors": {
+   "paper": "#b99f84",
+   "accent_light": "#2e546d",
+   "accent_dark": "#87604c",
+   "palette": [
+    "#b28d6e",
+    "#343432",
+    "#34586d",
+    "#87604c",
+    "#2e546d",
+    "#395c6d"
+   ]
+  },
+  "era": "edo",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "night": 1.0
+   },
+   "moon": false,
+   "season": {
+    "summer": 0.7,
+    "autumn": 0.3
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Okiku's ghost rises from the well, breathing out a wisp, under a deep blue night sky.",
+   "holidays": [
+    "obon",
+    "halloween"
+   ]
+  }
+ },
+ {
+  "id": "mia-127968",
+  "design_id": "tsukioka-yoshitoshi-okiku-s-ghost-from-dish-mansion",
+  "title": "Okiku’s Ghost",
+  "artist": "Tsukioka Yoshitoshi; Publisher: Sasaki Toyokichi; Carver: Takimoto Chokuzan",
+  "date": "August 1890",
+  "series": "Collection of Thirty-six Ghosts in New Style (Shinkei sanjūrokkaisen 新形三十六怪撰)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/127968",
+  "image_url": "https://img.artsmia.org/web_objects_cache/127000/900/60/127968/mia_7012364_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   3446,
+   5027
+  ],
+  "crop": [
+   0.095,
+   0.098,
+   0.845,
+   0.85
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#a39584",
+   "#b8a994",
+   "#867b6e"
+  ],
+  "colors": {
+   "paper": "#cebfaa",
+   "accent_light": "#696057",
+   "accent_dark": "#696057",
+   "palette": [
+    "#cebfaa",
+    "#9d9080",
+    "#a39684",
+    "#908577",
+    "#c1b29d",
+    "#b4a691"
+   ]
+  },
+  "era": "meiji",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "mist": 0.6,
+    "cloudy": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "night": 1.0
+   },
+   "moon": false,
+   "season": {
+    "summer": 0.7,
+    "autumn": 0.3
+   },
+   "seasonal_markers": [
+    "willow_green"
+   ],
+   "environment": {
+    "settlement": {
+     "rural": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "A pale ghost beside a well under leafy willow branches, everything dissolving in grey.",
+   "holidays": [
+    "obon",
+    "halloween"
+   ]
+  }
+ },
+ {
+  "id": "mia-135883",
+  "design_id": "tsukioka-yoshitoshi-fox-fire-of-the-twenty-four-paragons-of-",
+  "title": "Foxfire",
+  "artist": "Tsukioka Yoshitoshi",
+  "date": "1892",
+  "series": "Collection of Thirty-six Ghosts in New Style (Shinkei sanjūrokkaisen 新形三十六怪撰)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/135883",
+  "image_url": "https://img.artsmia.org/web_objects_cache/135000/800/80/135883/mia_8026536_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6711,
+   9603
+  ],
+  "crop": [
+   0.04,
+   0.035,
+   0.93,
+   0.925
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#a99986",
+   "#cdc0ae",
+   "#757064"
+  ],
+  "colors": {
+   "paper": "#cdbfac",
+   "accent_light": "#b7433d",
+   "accent_dark": "#b7433d",
+   "palette": [
+    "#746b63",
+    "#6f675f",
+    "#a39485",
+    "#9f9384",
+    "#cdbfac",
+    "#d3c7b5"
+   ]
+  },
+  "era": "meiji",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": null,
+   "wind": 0.2,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "night": 1.0
+   },
+   "moon": false,
+   "season": {
+    "autumn": 0.6,
+    "winter": 0.4
+   },
+   "seasonal_markers": [],
+   "environment": null,
+   "place": null,
+   "fuji": false,
+   "evidence": "Fox fires hover in the dark around a dancer in a robe of chrysanthemums.",
+   "holidays": [
+    "halloween"
+   ]
+  }
+ },
+ {
+  "id": "mia-22753",
+  "design_id": "yamada-h-gyoku-bat-and-moon",
+  "title": "Bat and Moon",
+  "artist": "Yamada Hōgyoku",
+  "date": "1830s",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/22753",
+  "image_url": "https://img.artsmia.org/web_objects_cache/022000/700/50/22753/mia_46112a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2486,
+   1982
+  ],
+  "crop": [
+   0.01,
+   0.011,
+   0.981,
+   0.981
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#e2d6bf",
+   "#e5d8c2",
+   "#e6dac4"
+  ],
+  "colors": {
+   "paper": "#e1d3bb",
+   "accent_light": "#b9ab98",
+   "accent_dark": "#b9ab98",
+   "palette": [
+    "#e1d3bb",
+    "#e1d6bf",
+    "#e5d9c5",
+    "#e3d7c3",
+    "#e7ddc8",
+    "#e6dbc6"
+   ]
+  },
+  "era": "edo",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "flora_fauna",
+   "weather": {
+    "clear": 0.7,
+    "mist": 0.3
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "night": 1.0
+   },
+   "moon": true,
+   "season": {
+    "summer": 0.5,
+    "autumn": 0.5
+   },
+   "seasonal_markers": [],
+   "environment": null,
+   "place": null,
+   "fuji": false,
+   "evidence": "A bat before the faint disc of a large moon on a bare ground.",
+   "holidays": [
+    "halloween"
+   ]
+  }
+ },
+ {
+  "id": "mia-127900",
+  "design_id": "tsukioka-yoshitoshi-the-cry-of-the-fox",
+  "title": "The Cry of the Fox",
+  "artist": "Tsukioka Yoshitoshi; Publisher: Akiyama Buemon; Carver: Noguchi Enkatsu",
+  "date": "January 1886",
+  "series": "One Hundred Aspects of the Moon (Tsuki no hyakushi 月百姿)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/127900",
+  "image_url": "https://img.artsmia.org/web_objects_cache/127000/900/00/127900/mia_7012327_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   3423,
+   5016
+  ],
+  "crop": [
+   0.077,
+   0.109,
+   0.838,
+   0.84
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#7f7364",
+   "#544e47",
+   "#998a77"
+  ],
+  "colors": {
+   "paper": "#ab9d8a",
+   "accent_light": "#4b4540",
+   "accent_dark": "#4b4540",
+   "palette": [
+    "#ab9d8a",
+    "#4e4a44",
+    "#8d7f6f",
+    "#c4b8a6",
+    "#534d46",
+    "#827668"
+   ]
+  },
+  "era": "meiji",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.1,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "night": 1.0
+   },
+   "moon": true,
+   "season": {
+    "autumn": 1.0
+   },
+   "seasonal_markers": [
+    "autumn_grasses"
+   ],
+   "environment": {
+    "settlement": {
+     "rural": 0.5,
+     "wild": 0.5
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "A fox in a priest's robe among pampas grass, a thin crescent in a clear dark sky.",
+   "holidays": [
+    "halloween"
+   ]
+  }
+ },
+ {
+  "id": "mia-62179",
+  "design_id": "utagawa-kunisada-bamboo-rakes-as-speciality-from-the-torinom",
+  "title": "Lucky Rakes from the Tori no Ichi Fair",
+  "artist": "Utagawa Kunisada; Utagawa Hiroshige II; Publisher: Hiranoya Shinzō; Carver: Ōta Tashichi",
+  "date": "1864, 7th lunar month",
+  "series": "Pride of Edo: Thirty-six Amusements (Edo jiman sanjūrokkyō 江戸自慢三十六興)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/62179",
+  "image_url": "https://img.artsmia.org/web_objects_cache/062000/100/70/62179/mia_31818a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1746,
+   2591
+  ],
+  "crop": [
+   0.007,
+   0.022,
+   0.985,
+   0.951
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#77726b",
+   "#2a3033",
+   "#9e9789"
+  ],
+  "colors": {
+   "paper": "#cabda5",
+   "accent_light": "#08343a",
+   "accent_dark": "#8a7367",
+   "palette": [
+    "#cabda5",
+    "#868178",
+    "#dccab4",
+    "#27333e",
+    "#87867e",
+    "#948b7e"
+   ]
+  },
+  "era": "edo",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.6,
+    "dusk": 0.4
+   },
+   "moon": false,
+   "season": {
+    "autumn": 0.5,
+    "winter": 0.5
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 0.7,
+     "town": 0.3
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": [
+     "temple_shrine"
+    ]
+   },
+   "place": {
+    "name": "Ōtori Shrine, Asakusa",
+    "lat": 35.7233,
+    "lon": 139.791,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "A lucky rake carried home over dry fields; blue sky paling to pink at the horizon.",
+   "holidays": [
+    "tori_no_ichi"
+   ]
+  }
+ },
+ {
+  "id": "mia-63114",
+  "design_id": "torii-kiyonaga-twelfth-month",
+  "title": "The Twelfth Month",
+  "artist": "Torii Kiyonaga; Publisher: Izumiya Ichibei",
+  "date": "c. 1784",
+  "series": "Fashionable Monthly Pilgrimages in the Four Seasons (Fūryū shiki no tsuki mōde 風流四季の月詣)",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/63114",
+  "image_url": "https://img.artsmia.org/web_objects_cache/063000/100/10/63114/mia_39602a_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1871,
+   2504
+  ],
+  "crop": [
+   0.012,
+   0.012,
+   0.965,
+   0.975
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#b49e84",
+   "#dacba5",
+   "#6a574e"
+  ],
+  "colors": {
+   "paper": "#d8c8a3",
+   "accent_light": "#75574e",
+   "accent_dark": "#6a574e",
+   "palette": [
+    "#d8c8a3",
+    "#dccda7",
+    "#383735",
+    "#75574e",
+    "#ddd1ac",
+    "#a0917c"
+   ]
+  },
+  "era": "edo",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": null,
+   "wind": null,
+   "snow_ground": 0.0,
+   "time_of_day": null,
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "city": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Women in black hoods beside a seller of New Year ropes and ornaments; plain yellow ground.",
+   "holidays": [
+    "year_end"
+   ]
+  }
+ },
+ {
+  "id": "cma-1940.989",
+  "design_id": "utagawa-hiroshige-the-snowy-garden",
+  "title": "The Snowy Garden",
+  "artist": "Utagawa Hiroshige and Utagawa Kunisada",
+  "date": "1854",
+  "series": null,
+  "source": "Cleveland Museum of Art",
+  "rights": "CC0",
+  "object_url": "https://clevelandart.org/art/1940.989",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1940.989/1940.989_web.jpg",
+  "local_image": null,
+  "pixel_size": [
+   900,
+   440
+  ],
+  "crop": [
+   0.014,
+   0.025,
+   0.972,
+   0.945
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#847d6d",
+   "#56574f",
+   "#a69b86"
+  ],
+  "colors": {
+   "paper": "#cbb99c",
+   "accent_light": "#393c37",
+   "accent_dark": "#393c37",
+   "palette": [
+    "#cbb99c",
+    "#595d55",
+    "#888170",
+    "#a39782",
+    "#4d5754",
+    "#7c7b6c"
+   ]
+  },
+  "era": "edo",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 0.8,
+    "cloudy": 0.2
+   },
+   "wind": 0.0,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "night": 0.8,
+    "dusk": 0.2
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "town": 0.6,
+     "rural": 0.4
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "hilly": 0.7,
+     "flat": 0.3
+    },
+    "flags": [
+     "garden_park"
+    ]
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Women roll a giant snow rabbit in a white garden; dark clear sky and a deep blue stream.",
+   "holidays": [
+    "christmas"
+   ]
+  }
+ },
+ {
+  "id": "cma-2016.546",
+  "design_id": "ohara-koson-dancing-fox",
+  "title": "Dancing Fox",
+  "artist": "Ohara Koson",
+  "date": "1900–1910s",
+  "series": null,
+  "source": "Cleveland Museum of Art",
+  "rights": "CC0",
+  "object_url": "https://clevelandart.org/art/2016.546",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2016.546/2016.546_web.jpg",
+  "local_image": null,
+  "pixel_size": [
+   469,
+   900
+  ],
+  "crop": [
+   0.034,
+   0.096,
+   0.936,
+   0.863
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#9d907f",
+   "#b9aa98",
+   "#7c7267"
+  ],
+  "colors": {
+   "paper": "#c6b49e",
+   "accent_light": "#5a554e",
+   "accent_dark": "#e8a75e",
+   "palette": [
+    "#9e9082",
+    "#998c7e",
+    "#928477",
+    "#c6b49e",
+    "#bfb09d",
+    "#e8a75e"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "flora_fauna",
+   "weather": {
+    "mist": 0.4,
+    "cloudy": 0.6
+   },
+   "wind": 0.1,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "night": 0.6,
+    "dusk": 0.4
+   },
+   "moon": false,
+   "season": {
+    "autumn": 0.8,
+    "summer": 0.2
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "wetland": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "A fox dances with a lotus leaf on its head among thin reeds, grey dusk all round.",
+   "holidays": [
+    "halloween"
+   ]
+  }
+ },
+ {
+  "id": "rijks-RP-P-1968-272",
+  "design_id": "tsukioka-yoshitoshi-mentioned-on-object-de-maan-van-het-bon-",
+  "title": "The Moon of the Bon Festival",
+  "artist": "Tsukioka Yoshitoshi (mentioned on object); Tsukioka Yoshitoshi (vermeld op object)",
+  "date": "January 1887",
+  "series": "One Hundred Aspects of the Moon 月百姿",
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1968-272",
+  "image_url": "https://iiif.micr.io/bJrTb/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4264,
+   6090
+  ],
+  "crop": [
+   0.061,
+   0.089,
+   0.849,
+   0.877
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#a49f90",
+   "#abb1a8",
+   "#716862"
+  ],
+  "colors": {
+   "paper": "#ded1b5",
+   "accent_light": "#6e514f",
+   "accent_dark": "#9db1b3",
+   "palette": [
+    "#a79c8a",
+    "#9db1b3",
+    "#ded1b5",
+    "#c8b59b",
+    "#9aaeb0",
+    "#49464d"
+   ]
+  },
+  "era": "meiji",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 0.5,
+    "night": 0.5
+   },
+   "moon": true,
+   "season": {
+    "summer": 1.0
+   },
+   "seasonal_markers": [],
+   "environment": null,
+   "place": null,
+   "fuji": false,
+   "evidence": "Dancers with fans under the full moon of the Bon festival; blue sky without a cloud.",
+   "holidays": [
+    "obon"
+   ]
+  }
+ },
+ {
+  "id": "rijks-RP-P-1999-561",
+  "design_id": "ohara-koson-mentioned-on-object-konijn-bij-volle-maan",
+  "title": "Rabbit under a Full Moon",
+  "artist": "Ohara Koson (mentioned on object); Ohara Koson (vermeld op object)",
+  "date": "1900–1930",
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1999-561",
+  "image_url": "https://iiif.micr.io/fjmGv/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   3504,
+   6466
+  ],
+  "crop": [
+   0.046,
+   0.08,
+   0.912,
+   0.893
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#908b7f",
+   "#5c5b52",
+   "#d3caaf"
+  ],
+  "colors": {
+   "paper": "#d6ccaf",
+   "accent_light": "#4e4e46",
+   "accent_dark": "#4e4e46",
+   "palette": [
+    "#d6ccaf",
+    "#53524a",
+    "#969285",
+    "#7e7a70",
+    "#efe9ce",
+    "#bbb49e"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "flora_fauna",
+   "weather": {
+    "clear": 0.5,
+    "cloudy": 0.5
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "night": 1.0
+   },
+   "moon": true,
+   "season": {
+    "autumn": 1.0
+   },
+   "seasonal_markers": [
+    "autumn_grasses"
+   ],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "river": 0.5,
+     "lake": 0.5
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "A white rabbit looks up at the full moon, half freed from cloud, among burnet flowers.",
+   "holidays": [
+    "harvest_moon"
+   ]
+  }
+ },
+ {
+  "id": "rijks-RP-P-1956-760",
+  "design_id": "utagawa-hiroshige-i-mentioned-on-object-karper-opzwemmend-te",
+  "title": "Carp Swimming up a Waterfall",
+  "artist": "Utagawa Hiroshige (I) (mentioned on object); Utagawa Hiroshige (I) (vermeld op object)",
+  "date": "1852",
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1956-760",
+  "image_url": "https://iiif.micr.io/vymMu/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   3277,
+   6317
+  ],
+  "crop": [
+   0.112,
+   0.027,
+   0.795,
+   0.913
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#b09e8c",
+   "#5b534c",
+   "#d3bca4"
+  ],
+  "colors": {
+   "paper": "#e3ccb1",
+   "accent_light": "#3a3632",
+   "accent_dark": "#3a3632",
+   "palette": [
+    "#e3ccb1",
+    "#e1c8af",
+    "#b7a694",
+    "#4d4742",
+    "#d6bfa7",
+    "#e5cfb4"
+   ]
+  },
+  "era": "edo",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "flora_fauna",
+   "weather": null,
+   "wind": null,
+   "snow_ground": 0.0,
+   "time_of_day": null,
+   "moon": false,
+   "season": {
+    "spring": 0.5,
+    "summer": 0.5
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": [
+     "waterfall"
+    ]
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "A carp forces its way up a waterfall, the sign of strength for boys in May.",
+   "holidays": [
+    "childrens_day"
+   ]
+  }
+ },
+ {
+  "id": "rijks-RP-P-2008-203",
+  "design_id": "utagawa-hiroshige-i-mentioned-on-object-asakusa-ricefields-a",
+  "title": "Asakusa Rice Fields and the Torinomachi Festival",
+  "artist": "Utagawa Hiroshige (I) (mentioned on object); Utagawa Hiroshige (I) (vermeld op object)",
+  "date": "November 1857",
+  "series": "One Hundred Famous Views of Edo",
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2008-203",
+  "image_url": "https://iiif.micr.io/kjgyh/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4358,
+   6414
+  ],
+  "crop": [
+   0.066,
+   0.06,
+   0.893,
+   0.906
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#a49480",
+   "#c4c3b2",
+   "#5a585a"
+  ],
+  "colors": {
+   "paper": "#a3b2b1",
+   "accent_light": "#44454c",
+   "accent_dark": "#c19883",
+   "palette": [
+    "#5a5f61",
+    "#a3b2b1",
+    "#eadec1",
+    "#8b9c85",
+    "#c19883",
+    "#b38c79"
+   ]
+  },
+  "era": "edo",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 0.5,
+    "autumn": 0.5
+   },
+   "seasonal_markers": [
+    "wild_geese"
+   ],
+   "environment": {
+    "settlement": {
+     "town": 0.5,
+     "rural": 0.5
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": [
+     "temple_shrine"
+    ]
+   },
+   "place": {
+    "name": "Asakusa, Edo",
+    "lat": 35.7245,
+    "lon": 139.795,
+    "precision_km": 1
+   },
+   "fuji": true,
+   "evidence": "A cat at the window watches the procession far across the fields; red horizon, Fuji, geese in line.",
+   "holidays": [
+    "tori_no_ichi"
+   ]
+  }
+ },
+ {
+  "id": "rijks-RP-P-1988-385",
+  "design_id": "toyohara-kunichika-mentioned-on-object-genietend-van-het-avo",
+  "title": "Enjoying the Evening Cool during the Fireworks at Ryōgoku",
+  "artist": "Toyohara Kunichika (mentioned on object); Toyohara Kunichika (vermeld op object)",
+  "date": "April 1887",
+  "series": null,
+  "source": "Rijksmuseum",
+  "rights": "Public Domain Mark 1.0",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1988-385",
+  "image_url": "https://iiif.micr.io/YXJIR/full/800,/0/default.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4456,
+   2328
+  ],
+  "crop": [
+   0.007,
+   0.017,
+   0.983,
+   0.972
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#cdc8ac",
+   "#111414",
+   "#6e6f5d"
+  ],
+  "colors": {
+   "paper": "#f5eaca",
+   "accent_light": "#442624",
+   "accent_dark": "#abb098",
+   "palette": [
+    "#232621",
+    "#403c34",
+    "#151919",
+    "#f5eaca",
+    "#5f5d50",
+    "#c0b99c"
+   ]
+  },
+  "era": "meiji",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "night": 1.0
+   },
+   "moon": false,
+   "season": {
+    "summer": 1.0
+   },
+   "seasonal_markers": [
+    "summer_fireworks"
+   ],
+   "environment": {
+    "settlement": {
+     "city": 1.0
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Ryōgoku, Tokyo",
+    "lat": 35.6935,
+    "lon": 139.788,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Three women in summer robes cool off by the river; sparks trail down a black sky.",
+   "holidays": [
+    "independence_day_us",
+    "bastille_day",
+    "summer_festivals"
+   ]
+  }
+ },
+ {
+  "id": "wmc-santa-1914",
+  "design_id": "kodomo-no-tomo-magazine-santa-claus",
+  "title": "Santa Claus",
+  "artist": "Kodomo no Tomo magazine",
+  "date": "December 1914",
+  "series": null,
+  "source": "Wikimedia Commons",
+  "rights": "Public domain",
+  "object_url": "https://commons.wikimedia.org/wiki/File:1914_Santa_Claus.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/1914_Santa_Claus.jpg",
+  "local_image": null,
+  "pixel_size": [
+   915,
+   635
+  ],
+  "crop": [
+   0.007,
+   0.006,
+   0.988,
+   0.986
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#7b6852",
+   "#5e3c2f",
+   "#b49c74"
+  ],
+  "colors": {
+   "paper": "#e8d8ae",
+   "accent_light": "#b43923",
+   "accent_dark": "#b43923",
+   "palette": [
+    "#e8d8ae",
+    "#35453d",
+    "#cdb786",
+    "#ba6b46",
+    "#846c4e",
+    "#b43923"
+   ]
+  },
+  "era": "modern",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": null,
+   "wind": null,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "night": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [],
+   "environment": null,
+   "place": null,
+   "fuji": false,
+   "evidence": "Santa Claus by the fireplace with a sack of toys, two children awake in bed; indoors at night.",
+   "holidays": [
+    "christmas"
+   ],
+   "holiday_only": true
+  }
+ },
+ {
+  "id": "wmc-sanno-festival",
+  "design_id": "utagawa-hiroshige-the-sann-festival-procession-at-k-jimachi",
+  "title": "The Sannō Festival Procession at Kōjimachi",
+  "artist": "Utagawa Hiroshige",
+  "date": "1856",
+  "series": "One Hundred Famous Views of Edo",
+  "source": "Brooklyn Museum, via Wikimedia Commons",
+  "rights": "Public domain",
+  "object_url": "https://commons.wikimedia.org/wiki/File:100_views_edo_065.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/100_views_edo_065.jpg",
+  "local_image": null,
+  "pixel_size": [
+   790,
+   1200
+  ],
+  "crop": [
+   0.055,
+   0.055,
+   0.924,
+   0.913
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#41323a",
+   "#6f8c86",
+   "#8d9186"
+  ],
+  "colors": {
+   "paper": "#d8c095",
+   "accent_light": "#7d3d2d",
+   "accent_dark": "#5b888b",
+   "palette": [
+    "#83908c",
+    "#40374a",
+    "#5b888b",
+    "#788886",
+    "#6f736b",
+    "#d8c095"
+   ]
+  },
+  "era": "edo",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.8,
+    "cloudy": 0.2
+   },
+   "wind": 0.1,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.5,
+    "dawn": 0.5
+   },
+   "moon": false,
+   "season": {
+    "summer": 1.0
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "city": 0.7,
+     "rural": 0.3
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "hilly": 1.0
+    },
+    "flags": [
+     "castle"
+    ]
+   },
+   "place": {
+    "name": "Kōjimachi, Edo",
+    "lat": 35.6837,
+    "lon": 139.742,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "A purple-draped float with a drum enters from the left above the castle moat; red horizon.",
+   "holidays": [
+    "sanno_festival"
+   ]
+  }
+ },
+ {
+  "id": "wmc-fox-women",
+  "design_id": "bertha-lum-fox-women",
+  "title": "Fox Women",
+  "artist": "Bertha Lum",
+  "date": "1908",
+  "series": null,
+  "source": "Library of Congress, via Wikimedia Commons",
+  "rights": "Public domain",
+  "object_url": "https://commons.wikimedia.org/wiki/File:Bertha_Boynton_Lum,_Fox_women,_1908.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Bertha_Boynton_Lum%2C_Fox_women%2C_1908.jpg/960px-Bertha_Boynton_Lum%2C_Fox_women%2C_1908.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2493,
+   3735
+  ],
+  "crop": [
+   0.014,
+   0.009,
+   0.972,
+   0.974
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#0d1522",
+   "#323c3b",
+   "#575e4c"
+  ],
+  "colors": {
+   "paper": "#d9ca97",
+   "accent_light": "#878967",
+   "accent_dark": "#878967",
+   "palette": [
+    "#324143",
+    "#0b1321",
+    "#0d1624",
+    "#555946",
+    "#131b26",
+    "#707b62"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 0.8,
+    "cloudy": 0.2
+   },
+   "wind": 0.1,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "night": 1.0
+   },
+   "moon": true,
+   "season": {
+    "autumn": 0.6,
+    "summer": 0.4
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 0.5,
+     "rural": 0.5
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Fox women dance hand in hand before a huge low moon, lanterns in deep blue shadow.",
+   "holidays": [
+    "halloween"
+   ]
+  }
+ },
+ {
+  "id": "wmc-kites",
+  "design_id": "bertha-lum-kites",
+  "title": "Kites",
+  "artist": "Bertha Lum",
+  "date": "1913",
+  "series": null,
+  "source": "Library of Congress, via Wikimedia Commons",
+  "rights": "Public domain",
+  "object_url": "https://commons.wikimedia.org/wiki/File:Bertha_Boynton_Lum,_Kites,_1913.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Bertha_Boynton_Lum%2C_Kites%2C_1913.jpg/960px-Bertha_Boynton_Lum%2C_Kites%2C_1913.jpg",
+  "local_image": null,
+  "pixel_size": [
+   3345,
+   1873
+  ],
+  "crop": [
+   0.006,
+   0.009,
+   0.986,
+   0.981
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#f2d28b",
+   "#a58a4a",
+   "#e3c175"
+  ],
+  "colors": {
+   "paper": "#efd8a4",
+   "accent_light": "#9d7f3b",
+   "accent_dark": "#f1ce77",
+   "palette": [
+    "#f4d799",
+    "#f1ce77",
+    "#e8c88d",
+    "#d9bb7f",
+    "#a28645",
+    "#9d7f3b"
+   ],
+   "paper_source": "tagger fallback"
+  },
+  "era": "shin_hanga",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 0.8,
+    "cloudy": 0.2
+   },
+   "wind": 0.5,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 0.5,
+    "day": 0.5
+   },
+   "moon": false,
+   "season": {
+    "winter": 0.6,
+    "spring": 0.4
+   },
+   "seasonal_markers": [
+    "new_year"
+   ],
+   "environment": {
+    "settlement": {
+     "rural": 0.8,
+     "wild": 0.2
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "flat": 0.7,
+     "hilly": 0.3
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Children lean back on their kite strings beside a pine; golden sky, a bridge over water.",
+   "holidays": [
+    "new_year",
+    "lunar_new_year"
+   ]
+  }
+ },
+ {
+  "id": "wmc-snowballs",
+  "design_id": "bertha-lum-snowballs",
+  "title": "Snowballs",
+  "artist": "Bertha Lum",
+  "date": "c. 1913",
+  "series": null,
+  "source": "Library of Congress, via Wikimedia Commons",
+  "rights": "Public domain",
+  "object_url": "https://commons.wikimedia.org/wiki/File:Bertha_Boynton_Lum,_Snow_balls,_ca._1913.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Bertha_Boynton_Lum%2C_Snow_balls%2C_ca._1913.jpg/960px-Bertha_Boynton_Lum%2C_Snow_balls%2C_ca._1913.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2733,
+   3301
+  ],
+  "crop": [
+   0.015,
+   0.023,
+   0.974,
+   0.966
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#cfc2ab",
+   "#e4dab9",
+   "#99867e"
+  ],
+  "colors": {
+   "paper": "#f8eec7",
+   "accent_light": "#604851",
+   "accent_dark": "#927e79",
+   "palette": [
+    "#f8eec7",
+    "#c3b7a4",
+    "#e8dab1",
+    "#e0d9c2",
+    "#ece0ba",
+    "#927e79"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "snowfall": 0.8,
+    "cloudy": 0.2
+   },
+   "wind": 0.2,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "rural": 0.8,
+     "town": 0.2
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "hilly": 0.5,
+     "flat": 0.5
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Boys roll giant snowballs under trees loaded with snow, a few flakes in a grey-blue sky.",
+   "holidays": [
+    "christmas"
+   ]
+  }
+ },
+ {
+  "id": "wmc-tanabata-fuji",
+  "design_id": "utagawa-hiroshige-the-tanabata-festival-in-edo",
+  "title": "The Tanabata Festival in Edo",
+  "artist": "Utagawa Hiroshige",
+  "date": "1852",
+  "series": "Thirty-six Views of Mount Fuji",
+  "source": "Wikimedia Commons",
+  "rights": "Public domain",
+  "object_url": "https://commons.wikimedia.org/wiki/File:Tanabata_Festival_in_Edo_(Hiroshige,_1852).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Tanabata_Festival_in_Edo_%28Hiroshige%2C_1852%29.jpg",
+  "local_image": null,
+  "pixel_size": [
+   831,
+   580
+  ],
+  "crop": [
+   0.01,
+   0.009,
+   0.957,
+   0.978
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#767a6c",
+   "#3e4446",
+   "#aeb79a"
+  ],
+  "colors": {
+   "paper": "#f7dfae",
+   "accent_light": "#548183",
+   "accent_dark": "#f5d9a7",
+   "palette": [
+    "#88735e",
+    "#f7dfae",
+    "#968a71",
+    "#d1cea6",
+    "#ecd9aa",
+    "#f5d9a7"
+   ]
+  },
+  "era": "edo",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.3,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.5,
+    "dusk": 0.5
+   },
+   "moon": false,
+   "season": {
+    "summer": 1.0
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "city": 1.0
+    },
+    "water": {
+     "sea": 0.5,
+     "none": 0.5
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Edo",
+    "lat": 35.683,
+    "lon": 139.777,
+    "precision_km": 3
+   },
+   "fuji": true,
+   "evidence": "Bamboo with paper streamers sways above the roofs, Fuji behind; blue to yellow clear sky.",
+   "holidays": [
+    "tanabata"
+   ]
+  }
+ },
+ {
+  "id": "wmc-lantern-ghost",
+  "design_id": "katsushika-hokusai-the-lantern-ghost-oiwa",
+  "title": "The Lantern Ghost, Oiwa",
+  "artist": "Katsushika Hokusai",
+  "date": "c. 1831–32",
+  "series": "One Hundred Ghost Stories",
+  "source": "Wikimedia Commons",
+  "rights": "Public domain",
+  "object_url": "https://commons.wikimedia.org/wiki/File:Katsushika_Hokusai_-_The_Lantern_Ghost,_Iwa_-_Google_Art_Project.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Katsushika_Hokusai_-_The_Lantern_Ghost%2C_Iwa_-_Google_Art_Project.jpg/960px-Katsushika_Hokusai_-_The_Lantern_Ghost%2C_Iwa_-_Google_Art_Project.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1842,
+   2545
+  ],
+  "crop": [
+   0.004,
+   0.005,
+   0.992,
+   0.988
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#988b75",
+   "#d7c3a2",
+   "#202127"
+  ],
+  "colors": {
+   "paper": "#ded0af",
+   "accent_light": "#162432",
+   "accent_dark": "#dcb78e",
+   "palette": [
+    "#162432",
+    "#1d2c38",
+    "#2d2424",
+    "#ded0af",
+    "#938975",
+    "#9e8c74"
+   ]
+  },
+  "era": "edo",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "night": 1.0
+   },
+   "moon": false,
+   "season": {
+    "summer": 0.8,
+    "autumn": 0.2
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "The ghost of Oiwa looks out of a torn paper lantern in a dark blue night.",
+   "holidays": [
+    "obon",
+    "halloween"
+   ]
+  }
+ },
+ {
+  "id": "wmc-tanabata-city",
+  "design_id": "utagawa-hiroshige-the-city-flourishing-tanabata-festival",
+  "title": "The City Flourishing, Tanabata Festival",
+  "artist": "Utagawa Hiroshige",
+  "date": "1857",
+  "series": "One Hundred Famous Views of Edo",
+  "source": "Metropolitan Museum of Art, via Wikimedia Commons",
+  "rights": "CC0",
+  "object_url": "https://commons.wikimedia.org/wiki/File:%E5%90%8D%E6%89%80%E6%B1%9F%E6%88%B8%E7%99%BE%E6%99%AF_%E5%B8%82%E4%B8%AD%E7%B9%81%E6%A0%84%E4%B8%83%E5%A4%95%E7%A5%AD-The_Tanabata_Festival,_from_the_series_One_Hundred_Famous_Views_of_Edo_MET_DP121512.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/%E5%90%8D%E6%89%80%E6%B1%9F%E6%88%B8%E7%99%BE%E6%99%AF_%E5%B8%82%E4%B8%AD%E7%B9%81%E6%A0%84%E4%B8%83%E5%A4%95%E7%A5%AD-The_Tanabata_Festival%2C_from_the_series_One_Hundred_Famous_Views_of_Edo_MET_DP121512.jpg/960px-%E5%90%8D%E6%89%80%E6%B1%9F%E6%88%B8%E7%99%BE%E6%99%AF_%E5%B8%82%E4%B8%AD%E7%B9%81%E6%A0%84%E4%B8%83%E5%A4%95%E7%A5%AD-The_Tanabata_Festival%2C_from_the_series_One_Hundred_Famous_Views_of_Edo_MET_DP121512.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2691,
+   3866
+  ],
+  "crop": [
+   0.067,
+   0.037,
+   0.877,
+   0.921
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#a5c2bc",
+   "#8a7a70",
+   "#a6a595"
+  ],
+  "colors": {
+   "paper": "#f3e0cb",
+   "accent_light": "#8a7a70",
+   "accent_dark": "#af7466",
+   "palette": [
+    "#f3e0cb",
+    "#b4c9c1",
+    "#acc7c0",
+    "#757e74",
+    "#a9a594",
+    "#919689"
+   ]
+  },
+  "era": "edo",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.3,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.6,
+    "dawn": 0.4
+   },
+   "moon": false,
+   "season": {
+    "summer": 1.0
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "city": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Edo",
+    "lat": 35.683,
+    "lon": 139.777,
+    "precision_km": 3
+   },
+   "fuji": true,
+   "evidence": "Streamers and paper charms fly from bamboo poles over storehouses; clear sky, red horizon, Fuji.",
+   "holidays": [
+    "tanabata"
+   ]
+  }
+ },
+ {
+  "id": "wmc-winter-lum",
+  "design_id": "bertha-lum-winter",
+  "title": "Winter",
+  "artist": "Bertha Lum",
+  "date": "1909",
+  "series": null,
+  "source": "Library of Congress, via Wikimedia Commons",
+  "rights": "Public domain",
+  "object_url": "https://commons.wikimedia.org/wiki/File:Winter_-_Bertha_Lum._LCCN90707177.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Winter_-_Bertha_Lum._LCCN90707177.jpg/960px-Winter_-_Bertha_Lum._LCCN90707177.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1536,
+   912
+  ],
+  "crop": [
+   0.005,
+   0.016,
+   0.986,
+   0.956
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#92989d",
+   "#5a5d71",
+   "#c2c1ac"
+  ],
+  "colors": {
+   "paper": "#a7b1b5",
+   "accent_light": "#25284d",
+   "accent_dark": "#6b7185",
+   "palette": [
+    "#a7b1b5",
+    "#9fa6a8",
+    "#ddded0",
+    "#8c96a1",
+    "#e7e8da",
+    "#838a95"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "snowfall": 0.9,
+    "cloudy": 0.1
+   },
+   "wind": 0.3,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "rural": 0.5,
+     "town": 0.5
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Figures bend under yellow umbrellas through falling snow, white trees behind.",
+   "holidays": [
+    "christmas"
+   ]
+  }
+ },
+ {
+  "id": "wmc-procession",
+  "design_id": "bertha-lum-the-procession",
+  "title": "The Procession",
+  "artist": "Bertha Lum",
+  "date": "1918",
+  "series": null,
+  "source": "Library of Congress, via Wikimedia Commons",
+  "rights": "Public domain",
+  "object_url": "https://commons.wikimedia.org/wiki/File:The_procession)_-_Bertha_Lum_LCCN90712796.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/The_procession%29_-_Bertha_Lum_LCCN90712796.jpg/960px-The_procession%29_-_Bertha_Lum_LCCN90712796.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1536,
+   980
+  ],
+  "crop": [
+   0.022,
+   0.011,
+   0.971,
+   0.972
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#838a8d",
+   "#504a52",
+   "#abb6af"
+  ],
+  "colors": {
+   "paper": "#c3d2cb",
+   "accent_light": "#2a2630",
+   "accent_dark": "#7b8993",
+   "palette": [
+    "#c3d2cb",
+    "#707881",
+    "#a3b5b6",
+    "#919b9b",
+    "#bbc7bd",
+    "#7b8993"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "mist": 0.6,
+    "clear": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 0.5,
+    "night": 0.5
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 0.7,
+     "wild": 0.3
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": [
+     "forest"
+    ]
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "A long procession with lanterns glows between tall pines in blue mist.",
+   "holidays": [
+    "summer_festivals",
+    "obon"
+   ]
+  }
+ },
+ {
+  "id": "wmc-tanabata-lum",
+  "design_id": "bertha-lum-tanabata",
+  "title": "Tanabata",
+  "artist": "Bertha Lum",
+  "date": "1913",
+  "series": null,
+  "source": "Library of Congress, via Wikimedia Commons",
+  "rights": "Public domain",
+  "object_url": "https://commons.wikimedia.org/wiki/File:Tanabata)_-_Bertha_Lum_LCCN90712841.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Tanabata%29_-_Bertha_Lum_LCCN90712841.jpg",
+  "local_image": null,
+  "pixel_size": [
+   753,
+   1536
+  ],
+  "crop": [
+   0.027,
+   0.019,
+   0.958,
+   0.946
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#c3c2b7",
+   "#564b4e",
+   "#9a938f"
+  ],
+  "colors": {
+   "paper": "#c5c5bb",
+   "accent_light": "#443b39",
+   "accent_dark": "#443b39",
+   "palette": [
+    "#7f767a",
+    "#c5c5bb",
+    "#a6a4a5",
+    "#5e5664",
+    "#6c6675",
+    "#54484b"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 0.6,
+    "mist": 0.4
+   },
+   "wind": 0.2,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "night": 1.0
+   },
+   "moon": false,
+   "season": {
+    "summer": 1.0
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "The Weaver star with a glowing lantern crosses over still water in a violet night.",
+   "holidays": [
+    "tanabata"
+   ]
+  }
+ },
+ {
+  "id": "wmc-snowy-day",
+  "design_id": "helen-hyde-a-snowy-day",
+  "title": "A Snowy Day",
+  "artist": "Helen Hyde",
+  "date": "1901",
+  "series": null,
+  "source": "Smithsonian American Art Museum, via Wikimedia Commons",
+  "rights": "CC0",
+  "object_url": "https://commons.wikimedia.org/wiki/File:A_Snowy_Day_SAAM-1992.13.25_1.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/A_Snowy_Day_SAAM-1992.13.25_1.jpg/960px-A_Snowy_Day_SAAM-1992.13.25_1.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2352,
+   2043
+  ],
+  "crop": [
+   0.037,
+   0.042,
+   0.922,
+   0.897
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#c8b79b",
+   "#d5c6b0",
+   "#d1c2a9"
+  ],
+  "colors": {
+   "paper": "#d4c6b4",
+   "accent_light": "#54514b",
+   "accent_dark": "#54514b",
+   "palette": [
+    "#d4c6b4",
+    "#c9baa3",
+    "#cfc1a7",
+    "#816f5f",
+    "#dfd2bf",
+    "#dacab2"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "snowfall": 0.9,
+    "cloudy": 0.1
+   },
+   "wind": 0.2,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "rural": 0.7,
+     "town": 0.3
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Women in high clogs and hoods under paper umbrellas, light snow and a white field.",
+   "holidays": [
+    "christmas"
+   ]
+  }
+ },
+ {
+  "id": "wmc-casting-out-bad-luck",
+  "design_id": "helen-hyde-casting-out-bad-luck",
+  "title": "Casting Out Bad Luck",
+  "artist": "Helen Hyde",
+  "date": "1904",
+  "series": null,
+  "source": "Smithsonian American Art Museum, via Wikimedia Commons",
+  "rights": "CC0",
+  "object_url": "https://commons.wikimedia.org/wiki/File:Casting_Out_Bad_Luck_SAAM-1992.13.33_1.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Casting_Out_Bad_Luck_SAAM-1992.13.33_1.jpg/1280px-Casting_Out_Bad_Luck_SAAM-1992.13.33_1.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1633,
+   2649
+  ],
+  "crop": [
+   0.124,
+   0.068,
+   0.754,
+   0.863
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#d0b694",
+   "#624a3a",
+   "#b79677"
+  ],
+  "colors": {
+   "paper": "#d2b896",
+   "accent_light": "#8c6049",
+   "accent_dark": "#bc8c6c",
+   "palette": [
+    "#d2b896",
+    "#ceb492",
+    "#c19e7e",
+    "#8c6049",
+    "#d1b592",
+    "#563e2f"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": null,
+   "wind": null,
+   "snow_ground": 0.0,
+   "time_of_day": null,
+   "moon": false,
+   "season": {
+    "winter": 0.9,
+    "spring": 0.1
+   },
+   "seasonal_markers": [],
+   "environment": null,
+   "place": null,
+   "fuji": false,
+   "evidence": "A boy flings roasted beans at the demons on the eve of spring; plain ground.",
+   "holidays": [
+    "setsubun"
+   ]
+  }
+ },
+ {
+  "id": "wmc-three-friends-of-winter",
+  "design_id": "helen-hyde-three-friends-of-winter",
+  "title": "Three Friends of Winter",
+  "artist": "Helen Hyde",
+  "date": "1913",
+  "series": null,
+  "source": "Smithsonian American Art Museum, via Wikimedia Commons",
+  "rights": "CC0",
+  "object_url": "https://commons.wikimedia.org/wiki/File:Three_Friends_of_Winter_SAAM-1992.13.87_1.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Three_Friends_of_Winter_SAAM-1992.13.87_1.jpg/960px-Three_Friends_of_Winter_SAAM-1992.13.87_1.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1784,
+   2950
+  ],
+  "crop": [
+   0.081,
+   0.045,
+   0.833,
+   0.896
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#98876c",
+   "#342f24",
+   "#776a52"
+  ],
+  "colors": {
+   "paper": "#c5b293",
+   "accent_light": "#12120d",
+   "accent_dark": "#12120d",
+   "palette": [
+    "#a89977",
+    "#9a876d",
+    "#12120d",
+    "#9f8a71",
+    "#9b916c",
+    "#3b3a2c"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": null,
+   "wind": null,
+   "snow_ground": 0.0,
+   "time_of_day": null,
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "new_year"
+   ],
+   "environment": null,
+   "place": null,
+   "fuji": false,
+   "evidence": "A child carries a potted pine and plum indoors, bamboo on the screen, a kettle on the brazier.",
+   "holidays": [
+    "new_year"
+   ]
+  }
+ },
+ {
+  "id": "wmc-furious-dragon",
+  "design_id": "helen-hyde-the-furious-dragon",
+  "title": "The Furious Dragon",
+  "artist": "Helen Hyde",
+  "date": "1914",
+  "series": null,
+  "source": "Smithsonian American Art Museum, via Wikimedia Commons",
+  "rights": "CC0",
+  "object_url": "https://commons.wikimedia.org/wiki/File:The_Furious_Dragon_SAAM-1992.13.93_1.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/The_Furious_Dragon_SAAM-1992.13.93_1.jpg/960px-The_Furious_Dragon_SAAM-1992.13.93_1.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1861,
+   1824
+  ],
+  "crop": [
+   0.02,
+   0.075,
+   0.955,
+   0.87
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#cdb9a0",
+   "#4a3b28",
+   "#a78a62"
+  ],
+  "colors": {
+   "paper": "#cebba2",
+   "accent_light": "#af7d45",
+   "accent_dark": "#af7d45",
+   "palette": [
+    "#cebba2",
+    "#ccb89b",
+    "#af7d45",
+    "#d5c1a7",
+    "#ccb99f",
+    "#d8c5ab"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": null,
+   "wind": null,
+   "snow_ground": 0.0,
+   "time_of_day": null,
+   "moon": false,
+   "season": {
+    "winter": 0.7,
+    "spring": 0.3
+   },
+   "seasonal_markers": [],
+   "environment": null,
+   "place": null,
+   "fuji": false,
+   "evidence": "Two children in Chinese dress ride a green dragon in a ring of clouds; plain ground.",
+   "holidays": [
+    "lunar_new_year"
+   ]
+  }
+ },
+ {
+  "id": "wmc-holiday-clothes",
+  "design_id": "helen-hyde-in-their-holiday-clothes",
+  "title": "In Their Holiday Clothes",
+  "artist": "Helen Hyde",
+  "date": "1914",
+  "series": null,
+  "source": "Smithsonian American Art Museum, via Wikimedia Commons",
+  "rights": "CC0",
+  "object_url": "https://commons.wikimedia.org/wiki/File:In_Their_Holiday_Clothes_SAAM-1992.13.94_1.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/In_Their_Holiday_Clothes_SAAM-1992.13.94_1.jpg/960px-In_Their_Holiday_Clothes_SAAM-1992.13.94_1.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1249,
+   3000
+  ],
+  "crop": [
+   0.068,
+   0.03,
+   0.878,
+   0.945
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#191510",
+   "#957a6f",
+   "#624944"
+  ],
+  "colors": {
+   "paper": "#ba9c83",
+   "accent_light": "#714a4c",
+   "accent_dark": "#a07672",
+   "palette": [
+    "#15120d",
+    "#13100b",
+    "#48342f",
+    "#ba9c83",
+    "#9e9981",
+    "#a07672"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": null,
+   "wind": null,
+   "snow_ground": 0.0,
+   "time_of_day": null,
+   "moon": false,
+   "season": {
+    "winter": 0.7,
+    "spring": 0.3
+   },
+   "seasonal_markers": [],
+   "environment": null,
+   "place": null,
+   "fuji": false,
+   "evidence": "A Chinese father with two children in padded, embroidered best clothes; indoors.",
+   "holidays": [
+    "lunar_new_year"
+   ]
+  }
+ },
+ {
+  "id": "wmc-new-years-day-tokyo",
+  "design_id": "helen-hyde-new-year-s-day-in-tokyo",
+  "title": "New Year's Day in Tokyo",
+  "artist": "Helen Hyde",
+  "date": "1914",
+  "series": null,
+  "source": "Smithsonian American Art Museum, via Wikimedia Commons",
+  "rights": "CC0",
+  "object_url": "https://commons.wikimedia.org/wiki/File:New_Year%27s_Day_in_Tokyo_SAAM-1992.13.96_1.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/New_Year%27s_Day_in_Tokyo_SAAM-1992.13.96_1.jpg/960px-New_Year%27s_Day_in_Tokyo_SAAM-1992.13.96_1.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2976,
+   1471
+  ],
+  "crop": [
+   0.024,
+   0.045,
+   0.955,
+   0.91
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#977f60",
+   "#564534",
+   "#d6bd97"
+  ],
+  "colors": {
+   "paper": "#d2b790",
+   "accent_light": "#7c5d47",
+   "accent_dark": "#7c5d47",
+   "palette": [
+    "#d2b790",
+    "#e7d0ac",
+    "#5e553c",
+    "#8e7b5d",
+    "#aa916e",
+    "#4d3f2f"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r12-holiday",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.2,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "winter": 0.8,
+    "spring": 0.2
+   },
+   "seasonal_markers": [
+    "new_year"
+   ],
+   "environment": {
+    "settlement": {
+     "city": 0.8,
+     "town": 0.2
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Tokyo",
+    "lat": 35.69,
+    "lon": 139.75,
+    "precision_km": 8
+   },
+   "fuji": false,
+   "evidence": "Girls play battledore between New Year pines, kites and a puppy; bright, open ground.",
+   "holidays": [
+    "new_year"
+   ]
   }
  }
 ]

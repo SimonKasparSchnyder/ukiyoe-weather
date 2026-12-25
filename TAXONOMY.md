@@ -199,6 +199,12 @@ Dates are approximate for the Kantō region today. Use only these IDs; if someth
 | `autumn_maples` | Momiji | 20 Nov | 15 days |
 | `snow` | Snow at the scene's level | 25 Jan | 35 days |
 
+### Holidays
+
+Some prints belong to a feast rather than a season: New Year, Setsubun, Valentine's Day, Lunar New Year, Hina Matsuri, Children's Day, the Sannō Festival, the Fourth of July, Tanabata, Bastille Day, summer festivals, Obon, the harvest moon, Halloween, Tori no Ichi, Christmas and the year's end. `pilot/data/holidays.json` lists the prints for each; `web/config/holidays.json` holds the dates (same local dates in both hemispheres; moving feasts are listed by year up to 2036, so add years after that).
+
+Holidays are not part of the score, so ordinary days are unchanged. On a holiday about one pick in three (`share` 0.35) comes from that day's prints; weather and time of day still decide which, but loosely. A holiday print shown among the last 8 designs is skipped, so days with only one or two prints get fewer. Prints under `_only` (Santa Claus) never show on other days; all others also show whenever they fit the weather.
+
 *Later:* shift the marker peaks by local climate (cherry blossoms are in January in Okinawa and mid-April in Zurich); in the tropics, where seasons mean little, reduce the season weight automatically.
 
 ## 6. Environment

@@ -41,11 +41,20 @@ DUPLICATE_OF = {
     "rijks-RP-P-1956-750": "mia-60694",  # Fujikawa: Yamanaka Village (Famous Sights of the Fifty-Three Stations)
 }
 # Prints the museum itself marks "In Copyright" (rightsstatements.org InC, no Public Domain Mark): left out.
-# Kawase Hasui died in 1957, so his work is still in copyright in Japan; found by a rights audit in round 9.
+# Kawase Hasui died in 1957, so his work is protected in the EU until the end of 2027; found by a rights audit in round 9.
 IN_COPYRIGHT = {"rijks-RP-P-1968-276"}  # Hasui, Mount Fuji from Narusawa
 # hand corrections to titles, series, artist names and dates (translations, typos, macrons); the app tidies the rest
 TITLE_FIXES = {k: v for k, v in json.loads((PROJECT / "pilot" / "data" / "title_fixes.json").read_text()).items()
                if not k.startswith("_")}
+# holidays each print suits (dates in web/config/holidays.json)
+_H = json.loads((PROJECT / "pilot" / "data" / "holidays.json").read_text())
+HOLIDAY_ONLY = set(_H["_only"])
+HOLIDAYS = {}
+for _name, _ids in _H.items():
+    for _id in _ids if not _name.startswith("_") else ():
+        HOLIDAYS.setdefault(_id, []).append(_name)
+_known = {h["id"] for h in json.loads((PROJECT / "web" / "config" / "holidays.json").read_text())["list"]}
+assert {x for v in HOLIDAYS.values() for x in v} == _known, "holidays.json files disagree"
 # scans that need turning (degrees, clockwise), found during tagging
 ROTATION = {"rijks-RP-P-1952-193": 180}  # Toyoharu, Meguro Fudō: scanned upside down
 
@@ -113,8 +122,12 @@ for rec in json.loads(SRC.read_text()):
         "group": m.get("group"),
         "tags": {k: t.get(k) for k in (
             "genre", "weather", "wind", "snow_ground", "time_of_day", "moon", "season",
-            "seasonal_markers", "environment", "place", "fuji", "evidence")},
+            "seasonal_markers", "environment", "place", "fuji", "evidence")}
+        | ({"holidays": HOLIDAYS[m["id"]]} if m["id"] in HOLIDAYS else {})
+        | ({"holiday_only": True} if m["id"] in HOLIDAY_ONLY else {}),
     })
 
+lost = set(HOLIDAYS) - {p["id"] for p in index}
+assert not lost, f"holiday prints missing from the index: {sorted(lost)}"
 OUT.write_text(json.dumps(index, ensure_ascii=False, indent=1))
 print(f"{len(index)} prints -> {OUT}")

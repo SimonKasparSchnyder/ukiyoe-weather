@@ -1,4 +1,4 @@
-import { loadConfig, rankPrints, pickPrint, timeVectorFromSun, croppedAspect } from "./lib/scoring.js";
+import { loadConfig, rankPrints, pickPrint, timeVectorFromSun, croppedAspect, holidaysOn } from "./lib/scoring.js";
 import { sunElevation, isMorning, moonInfo } from "./lib/sky.js";
 import { fetchWeatherRace, mapWeather, describe, currentHourIndex } from "./lib/weather.js";
 import { getEnvironment, cachedEnvironment, searchPlaces, warmPlaceSearch, placeName, coarse } from "./lib/environment.js";
@@ -161,7 +161,7 @@ function buildConditions(place, weatherData, env) {
   const doy = Math.floor((d - new Date(d.getFullYear(), 0, 0)) / 86400000) - 1;
   return {
     weather: w.weather, wind: w.wind, snow_ground: w.snow_ground,
-    time_of_day: time, moon: moonVisible, day_of_year: doy, southern_hemisphere: place.lat < 0,
+    time_of_day: time, moon: moonVisible, day_of_year: doy, holidays: holidaysOn(localDate, cfg), southern_hemisphere: place.lat < 0,
     environment: { settlement: env?.settlement ?? null, water: env?.water ?? null, terrain: env?.terrain ?? null, flags: env?.flags ?? [] },
     location: { lat: place.lat, lon: place.lon },
     window_aspect: room().vw / room().vh,
@@ -177,7 +177,7 @@ function choosePrint(force = false) {
   const best = state.ranked[0]?.total ?? 0;
   const topK = state.ranked.slice(0, cfg.selection.top_k).filter((r) => r.total >= best - (cfg.selection.max_gap ?? Infinity));
   if (!force && currentId) {
-    const keep = topK.find((r) => r.print.id === currentId);
+    const keep = [...topK, ...state.ranked.filter((r) => r.holiday)].find((r) => r.print.id === currentId);
     if (keep) return keep;
   }
   const avoid = force && state.chosen ? state.chosen.print.design_id : null;
@@ -192,18 +192,20 @@ function choosePrint(force = false) {
 // Museums whose IIIF image servers give any width: the Rijksmuseum (up to the scan's own width) and Chicago (up to
 // 1686 px, the largest size its server is known to give; first 843 px, the size it recommends and keeps cached).
 // Minneapolis offers only 800 px or its full scan (often 7–15 MB), so its prints stay at 800 px.
-// Wikimedia Commons serves thumbnails only in fixed widths, and only below the scan's own width. Cleveland's prints
-// stay at the size it offers for the web (about 1250 px).
+// Wikimedia Commons serves thumbnails only in fixed widths, and only below the scan's own width. Cleveland
+// offers one larger size: 3400 px on the long side (about 2 MB).
 const IIIF = [
   { host: "iiif.micr.io", first: 800, max: Infinity }, { host: "artic.edu/iiif", first: 843, max: 1686 },
-  { host: "wikimedia.org/wikipedia/commons/thumb/", steps: [960, 1280, 1920], max: 1920 }];
+  { host: "wikimedia.org/wikipedia/commons/thumb/", steps: [960, 1280, 1920], max: 1920 },
+  { host: "openaccess-cdn.clevelandart.org", print: true }];
 const iiifOf = (print) => IIIF.find((x) => (print.image_url || "").includes(x.host));
 /** Width of the first, small image. */
-const firstWidth = (print) => iiifOf(print)?.first || +(/\/(?:lossy-page1-)?(\d+)px-[^/]*$/.exec(print.image_url || "")?.[1] || 800);
+const firstWidth = (print) => iiifOf(print)?.first || (iiifOf(print)?.print && print.pixel_size?.[0]) || +(/\/(?:lossy-page1-)?(\d+)px-[^/]*$/.exec(print.image_url || "")?.[1] || 800);
 
 /** The print's image at width `w`; without one, the small first image (about 800 px), so it shows quickly. */
 function imageUrl(print, w) {
   const u = print.image_url || "", iiif = iiifOf(print);
+  if (iiif?.print) return w ? u.replace(/_web\.jpg$/, "_print.jpg") : u;
   if (iiif?.steps) return w ? u.replace(/\/((?:lossy-page1-)?)\d+px-([^/]*)$/, `/$1${w}px-$2`) : u;
   return iiif ? u.replace(/\/full\/\d+,\//, `/full/${w || iiif.first},/`) : u;
 }
@@ -216,12 +218,12 @@ function imageUrl(print, w) {
 let sharpenTimer;
 function sharpenPrint() {
   const img = $("printimg"), p = state.chosen?.print, iiif = p && iiifOf(p);
-  if (!iiif || img.dataset.id !== p.id || !img.classList.contains("loaded") || !/\/full\/|\/thumb\//.test(img.currentSrc)) return;
+  if (!iiif || img.dataset.id !== p.id || !img.classList.contains("loaded") || !/\/full\/|\/thumb\/|_web\.jpg$/.test(img.currentSrc)) return;
   const c = navigator.connection;
   if (c && (c.saveData || /2g|3g/.test(c.effectiveType || ""))) return;
   const need = $("printbox").offsetWidth / (p.crop?.[2] || 1) * (window.devicePixelRatio || 1);
   const scan = p.pixel_size?.[0] || Infinity, steps = iiif.steps?.filter((x) => x < scan);
-  const w = steps ? steps.find((x) => x >= need) || steps.at(-1) || 0 : Math.min(Math.ceil(need / 200) * 200, iiif.max, scan);
+  const w = iiif.print ? (need > scan * 1.15 ? Math.round(3400 * Math.min(1, scan / p.pixel_size[1])) : 0) : steps ? steps.find((x) => x >= need) || steps.at(-1) || 0 : Math.min(Math.ceil(need / 200) * 200, iiif.max, scan);
   if (w <= (+img.dataset.w || 800) * 1.15) return; // sharp enough already
   const hi = new Image();
   hi.src = imageUrl(p, w);
@@ -689,7 +691,7 @@ function renderWhy(r) {
     .sort((a, b) => b[1].contribution - a[1].contribution).slice(0, 4);
   const rank = state.ranked.indexOf(r) + 1;
   $("why-body").innerHTML = `
-    <ul>${parts.map(([k, p]) => `<li>${LABELS[k] || k}: ${Math.round(p.s * 100)}% match</li>`).join("")}</ul>
+    <ul>${r.holiday ? `<li>for ${esc(cfg.holidays.list.find((h) => h.id === r.holiday).name)}</li>` : ""}${parts.map(([k, p]) => `<li>${LABELS[k] || k}: ${Math.round(p.s * 100)}% match</li>`).join("")}</ul>
     <p class="evidence">${esc(t.evidence || "")}</p>
     <div class="conds">Now: ${esc(vecText(c.weather))} · ${esc(vecText(c.time_of_day))}${c.moon ? " · moon up" : ""}
       ${["settlement", "water", "terrain"].filter((g) => c.environment[g]).map((g) => " · " + esc(vecText(c.environment[g]))).join("")}
@@ -768,8 +770,9 @@ function rotateIfDue() {
   state.ranked = rankPrints(index, state.cur, cfg);
   const best = state.ranked[0]?.total ?? 0;
   const current = state.chosen.print.design_id;
-  const others = state.ranked.slice(0, cfg.selection.top_k)
-    .filter((r) => r.total >= best - cfg.selection.max_gap && r.print.design_id !== current);
+  const recent = storage.getJSON(K.recent, []);
+  const others = state.ranked.filter((r, i) => r.print.design_id !== current
+    && ((r.holiday && !recent.includes(r.print.design_id)) || (i < cfg.selection.top_k && r.total >= best - cfg.selection.max_gap)));
   if (others.length) rescore(true);
   else state.shownAt = Date.now(); // nothing else fits well enough: keep this one, look again next round
 }

@@ -1,0 +1,137 @@
+{
+ "_comment": "Print ids per holiday; the dates are in web/config/holidays.json. export_index.py writes them into the index as tags.holidays. '_only' lists prints that never show outside their holiday.",
+ "_only": [
+  "wmc-santa-1914"
+ ],
+ "new_year": [
+  "mia-7504",
+  "mia-62350",
+  "mia-81829",
+  "mia-22552",
+  "mia-60489",
+  "mia-61545",
+  "mia-61639",
+  "mia-9183",
+  "mia-81827",
+  "aic-24690",
+  "rijks-RP-P-1958-577",
+  "wmc-new-years-day-tokyo",
+  "wmc-kites",
+  "wmc-three-friends-of-winter"
+ ],
+ "setsubun": [
+  "mia-62728",
+  "wmc-casting-out-bad-luck"
+ ],
+ "valentines_day": [
+  "mia-8180"
+ ],
+ "lunar_new_year": [
+  "wmc-furious-dragon",
+  "wmc-holiday-clothes",
+  "mia-62350",
+  "mia-22552",
+  "mia-81829",
+  "wmc-kites"
+ ],
+ "hina_matsuri": [
+  "mia-89821"
+ ],
+ "childrens_day": [
+  "mia-82929",
+  "rijks-RP-P-1956-760",
+  "mia-22476"
+ ],
+ "sanno_festival": [
+  "wmc-sanno-festival",
+  "mia-80734"
+ ],
+ "independence_day_us": [
+  "wmc-america-balloons",
+  "wmc-america-prosperity",
+  "mia-136604",
+  "mia-136609",
+  "mia-68319",
+  "mia-64870",
+  "rijks-RP-P-1956-742",
+  "rijks-RP-P-1988-385"
+ ],
+ "tanabata": [
+  "wmc-tanabata-city",
+  "wmc-tanabata-fuji",
+  "wmc-tanabata-lum"
+ ],
+ "bastille_day": [
+  "wmc-paris",
+  "wmc-france-dusk",
+  "mia-136604",
+  "mia-136609",
+  "mia-68319",
+  "mia-64870",
+  "rijks-RP-P-1956-742",
+  "rijks-RP-P-1988-385"
+ ],
+ "summer_festivals": [
+  "mia-62719",
+  "mia-124831",
+  "mia-62278",
+  "wmc-procession",
+  "mia-136604",
+  "mia-136609",
+  "mia-68319",
+  "mia-64870",
+  "rijks-RP-P-1956-742",
+  "rijks-RP-P-1988-385"
+ ],
+ "obon": [
+  "rijks-RP-P-1968-272",
+  "wmc-procession",
+  "mia-65734",
+  "mia-65736",
+  "mia-127968",
+  "wmc-lantern-ghost"
+ ],
+ "harvest_moon": [
+  "rijks-RP-P-1999-561",
+  "mia-91671",
+  "mia-61742",
+  "rijks-RP-P-1956-737",
+  "mia-67101",
+  "mia-63339",
+  "mia-22661",
+  "mia-22625",
+  "mia-64055",
+  "mia-62037"
+ ],
+ "halloween": [
+  "mia-65734",
+  "mia-65736",
+  "mia-127968",
+  "wmc-lantern-ghost",
+  "mia-135883",
+  "mia-22753",
+  "mia-91665",
+  "mia-91660",
+  "mia-127900",
+  "wmc-fox-women",
+  "cma-2016.546"
+ ],
+ "tori_no_ichi": [
+  "rijks-RP-P-2008-203",
+  "mia-62179"
+ ],
+ "christmas": [
+  "wmc-santa-1914",
+  "mia-61371",
+  "wmc-snowballs",
+  "wmc-winter-lum",
+  "wmc-snowy-day",
+  "wmc-america-snow",
+  "cma-1940.989"
+ ],
+ "year_end": [
+  "mia-63114",
+  "rijks-RP-P-2022-107-303",
+  "mia-9183"
+ ]
+}

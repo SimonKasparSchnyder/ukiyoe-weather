@@ -2,7 +2,7 @@
 // All numbers come from web/config/*.json; see TAXONOMY.md for the rules.
 
 export async function loadConfig(base = "config/") {
-  const names = ["weights", "weather", "time", "season", "environment", "proximity", "selection", "layout"];
+  const names = ["weights", "weather", "time", "season", "environment", "proximity", "selection", "layout", "holidays"];
   const entries = await Promise.all(
     names.map(async (n) => [n, await (await fetch(`${base}${n}.json`)).json()])
   );
@@ -174,11 +174,41 @@ export function regionFactor(index, location, cfg) {
   return Math.min(1, k / Math.max(1, near));
 }
 
+/** Ids of the holidays on a local date ("YYYY-MM-DD"); dates in config/holidays.json. */
+export function holidaysOn(date, cfg) {
+  const day = (iso) => Date.parse(iso + "T00:00:00Z") / 86400000, today = day(date), year = +date.slice(0, 4), md = date.slice(5);
+  return cfg.holidays.list.filter((h) => (h.from
+    ? md >= h.from && md <= h.to
+    : (h.days[year] || []).some((d) => today >= day(`${year}-${d}`) - h.before && today <= day(`${year}-${d}`) + h.after)
+  )).map((h) => h.id);
+}
+
+/** Scores and sorts the prints. Those for one of today's holidays (cur.holidays) get `holiday`: its id. */
 export function rankPrints(index, cur, cfg, weights) {
   if (cur.location && cur.region_factor == null) cur = { ...cur, region_factor: regionFactor(index, cur.location, cfg) };
+  const today = cur.holidays || [];
   return index
-    .map((print) => ({ print, ...scorePrint(print, cur, cfg, weights) }))
+    .map((print) => ({ print, holiday: today.find((h) => print.tags.holidays?.includes(h)), ...scorePrint(print, cur, cfg, weights) }))
+    .filter((r) => r.holiday || !r.print.tags.holiday_only) // Santa Claus stays away until Christmas
     .sort((a, b) => b.total - a.total);
+}
+
+/**
+ * On a holiday, one pick in about three (holidays.share; always, if nothing else fits) comes from that day's prints. The weather still decides
+ * which of them, but loosely, and none returns while it was shown recently.
+ */
+function pickHoliday(ranked, cfg, recentDesigns, rng, mustAvoid, share) {
+  const { top_k, temperature } = cfg.holidays;
+  const pool = ranked.filter((r) => r.holiday && r.print.design_id !== mustAvoid && !recentDesigns.includes(r.print.design_id)).slice(0, top_k);
+  return pool.length && rng() < share ? softPick(pool, temperature, rng) : null;
+}
+
+/** Weighted random pick from a list sorted by score. */
+function softPick(pool, temperature, rng) {
+  const w = pool.map((r) => Math.exp((r.total - pool[0].total) / temperature));
+  let x = rng() * w.reduce((a, b) => a + b, 0);
+  for (let i = 0; i < pool.length; i++) { x -= w[i]; if (x <= 0) return pool[i]; }
+  return pool[pool.length - 1];
 }
 
 /**
@@ -192,13 +222,11 @@ export function pickPrint(ranked, cfg, recentDesigns = [], rng = Math.random, mu
   const best = ranked[0]?.total ?? 0;
   // candidates: among the top k AND close to the best score, so variety never costs relevance
   let top = ranked.slice(0, top_k).filter((r) => key(r) !== mustAvoid && r.total >= best - max_gap);
+  const festive = pickHoliday(ranked, cfg, recentDesigns, rng, mustAvoid, top.length ? cfg.holidays.share : 1);
+  if (festive) return festive;
   if (!top.length) top = ranked.filter((r) => key(r) !== mustAvoid).slice(0, 1); // "Another print": next best
   const fresh = top.filter((r) => !recentDesigns.includes(key(r)));
   const pool = fresh.length ? fresh : top;
   if (!pool.length) return ranked[0];
-  const max = pool[0].total;
-  const w = pool.map((r) => Math.exp((r.total - max) / temperature));
-  let x = rng() * w.reduce((a, b) => a + b, 0);
-  for (let i = 0; i < pool.length; i++) { x -= w[i]; if (x <= 0) return pool[i]; }
-  return pool[pool.length - 1];
+  return softPick(pool, temperature, rng);
 }

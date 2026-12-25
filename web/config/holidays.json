@@ -1,0 +1,25 @@
+{
+  "_comment": "Local calendar dates, the same in both hemispheres. from/to: every year. days: moving feasts, listed by year (add years after 2036), widened by before/after days.",
+  "share": 0.35,
+  "top_k": 8,
+  "temperature": 0.4,
+  "list": [
+    {"id": "new_year", "name": "New Year", "from": "01-01", "to": "01-07"},
+    {"id": "setsubun", "name": "Setsubun", "from": "02-01", "to": "02-04"},
+    {"id": "valentines_day", "name": "Valentine’s Day", "from": "02-14", "to": "02-14"},
+    {"id": "lunar_new_year", "name": "Lunar New Year", "days": {"2026": ["02-17"], "2027": ["02-06"], "2028": ["01-26"], "2029": ["02-13"], "2030": ["02-03"], "2031": ["01-23"], "2032": ["02-11"], "2033": ["01-31"], "2034": ["02-19"], "2035": ["02-08"], "2036": ["01-28"]}, "before": 1, "after": 2},
+    {"id": "hina_matsuri", "name": "Hina Matsuri", "from": "03-01", "to": "03-03"},
+    {"id": "childrens_day", "name": "Children’s Day", "from": "05-03", "to": "05-05"},
+    {"id": "sanno_festival", "name": "Sannō Festival", "from": "06-10", "to": "06-16"},
+    {"id": "independence_day_us", "name": "Fourth of July", "from": "07-04", "to": "07-04"},
+    {"id": "tanabata", "name": "Tanabata", "from": "07-05", "to": "07-07"},
+    {"id": "bastille_day", "name": "Bastille Day", "from": "07-14", "to": "07-14"},
+    {"id": "summer_festivals", "name": "summer festivals", "from": "07-15", "to": "07-31"},
+    {"id": "obon", "name": "Obon", "from": "08-13", "to": "08-16"},
+    {"id": "harvest_moon", "name": "harvest moon", "days": {"2026": ["09-25"], "2027": ["09-15"], "2028": ["10-03"], "2029": ["09-22"], "2030": ["09-12"], "2031": ["10-01"], "2032": ["09-19"], "2033": ["09-08"], "2034": ["09-27"], "2035": ["09-16"], "2036": ["10-04"]}, "before": 1, "after": 1},
+    {"id": "halloween", "name": "Halloween", "from": "10-29", "to": "10-31"},
+    {"id": "tori_no_ichi", "name": "Tori no Ichi", "days": {"2026": ["11-07", "11-19"], "2027": ["11-02", "11-14", "11-26"], "2028": ["11-08", "11-20"], "2029": ["11-03", "11-15", "11-27"], "2030": ["11-10", "11-22"], "2031": ["11-05", "11-17", "11-29"], "2032": ["11-11", "11-23"], "2033": ["11-06", "11-18", "11-30"], "2034": ["11-01", "11-13", "11-25"], "2035": ["11-08", "11-20"], "2036": ["11-02", "11-14", "11-26"]}, "before": 0, "after": 0},
+    {"id": "christmas", "name": "Christmas", "from": "12-20", "to": "12-26"},
+    {"id": "year_end", "name": "year’s end", "from": "12-28", "to": "12-31"}
+  ]
+}

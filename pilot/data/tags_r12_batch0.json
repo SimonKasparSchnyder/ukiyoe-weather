@@ -1,0 +1,3107 @@
+[
+ {
+  "id": "mia-61371",
+  "genre": "flora_fauna",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "snowfall": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.1,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": null,
+  "environment_null_reason": "not_applicable",
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.012,
+   0.006,
+   0.976,
+   0.985
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#a8a090",
+   "#bab39f",
+   "#897c70"
+  ],
+  "confidence": {
+   "weather": 0.7,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "Snow falls thickly on red-berried nandina while two sparrows tumble past.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-7504",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.1,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dawn": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "title",
+  "moon": false,
+  "season": {
+   "winter": 0.7,
+   "spring": 0.3
+  },
+  "season_null_reason": null,
+  "season_source": "title",
+  "seasonal_markers": [
+   "new_year"
+  ],
+  "environment": {
+   "settlement": {
+    "town": 0.5,
+    "rural": 0.5
+   },
+   "water": {
+    "sea": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.013,
+   0.007,
+   0.977,
+   0.986
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#555052",
+   "#8e857b",
+   "#c3b29d"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "The first sun of the year half risen over the sea, last dark of night above, a woman by the shore.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-62350",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "meiji",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.2,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dawn": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 0.6,
+   "spring": 0.4
+  },
+  "season_null_reason": null,
+  "season_source": "title",
+  "seasonal_markers": [
+   "new_year"
+  ],
+  "environment": {
+   "settlement": {
+    "wild": 1.0
+   },
+   "water": {
+    "sea": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.013,
+   0.01,
+   0.976,
+   0.98
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#dcccad",
+   "#caba9d",
+   "#9e8973"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "The treasure ship with the Seven Gods rides the waves before a red rising sun and a crane.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-81829",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.9,
+   "cloudy": 0.1
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dawn": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "title",
+  "moon": false,
+  "season": {
+   "winter": 0.7,
+   "spring": 0.3
+  },
+  "season_null_reason": null,
+  "season_source": "title",
+  "seasonal_markers": [
+   "new_year"
+  ],
+  "environment": {
+   "settlement": {
+    "rural": 0.9,
+    "wild": 0.1
+   },
+   "water": {
+    "sea": 1.0
+   },
+   "terrain": {
+    "hilly": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Kanazawa, near Yokohama",
+   "lat": 35.338,
+   "lon": 139.63,
+   "precision_km": 4
+  },
+  "fuji": false,
+  "crop": [
+   0.012,
+   0.013,
+   0.973,
+   0.98
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#cbbea5",
+   "#dfd5be",
+   "#938e7b"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "The sun just clears the horizon beyond the still bay; a tree in pale blossom by the farmhouses.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-22552",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": null,
+  "weather_null_reason": "no_cue",
+  "wind": 0.4,
+  "snow_ground": 0.0,
+  "time_of_day": null,
+  "time_null_reason": "no_cue",
+  "time_source": null,
+  "moon": false,
+  "season": {
+   "winter": 0.6,
+   "spring": 0.4
+  },
+  "season_null_reason": null,
+  "season_source": "convention",
+  "seasonal_markers": [
+   "new_year"
+  ],
+  "environment": null,
+  "environment_null_reason": "not_applicable",
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.013,
+   0.016,
+   0.976,
+   0.977
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#d6ceb2",
+   "#625151",
+   "#d1c6ab"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Two bird-shaped kites, a crow and a pheasant, on a fan-shaped ground; no sky to read.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-60489",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.1,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 0.7,
+   "spring": 0.3
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [
+   "new_year"
+  ],
+  "environment": {
+   "settlement": {
+    "city": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Suruga-chō, Edo",
+   "lat": 35.685,
+   "lon": 139.7737,
+   "precision_km": 1
+  },
+  "fuji": true,
+  "crop": [
+   0.03,
+   0.021,
+   0.938,
+   0.959
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#68735d",
+   "#b89f7f",
+   "#3f3940"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "New Year dancers and kites outside the Echigoya shop, Fuji under a clear blue sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-62728",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": null,
+  "weather_null_reason": "no_cue",
+  "wind": null,
+  "snow_ground": 0.0,
+  "time_of_day": null,
+  "time_null_reason": "no_cue",
+  "time_source": null,
+  "moon": false,
+  "season": {
+   "winter": 0.9,
+   "spring": 0.1
+  },
+  "season_null_reason": null,
+  "season_source": "title",
+  "seasonal_markers": [],
+  "environment": null,
+  "environment_null_reason": "not_applicable",
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.014,
+   0.015,
+   0.974,
+   0.975
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#d0ba9b",
+   "#e0ccac",
+   "#a79274"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "A woman with a box of beans and a demon on the eve of spring; holly and paper streamers, no sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-8180",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "snowfall": 0.4,
+   "cloudy": 0.6
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": {
+   "settlement": {
+    "rural": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.044,
+   0.03,
+   0.916,
+   0.953
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#dcccae",
+   "#d4c2a3",
+   "#e0d4be"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "Snow lies on the umbrella, the willow and the ground; the sky is plain and still.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-89821",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "spring": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "title",
+  "seasonal_markers": [
+   "cherry_blossom"
+  ],
+  "environment": null,
+  "environment_null_reason": "not_applicable",
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.028,
+   0.046,
+   0.943,
+   0.916
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#958573",
+   "#a1aca0",
+   "#705451"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "The doll couple under hanging cherry blossom on a plain blue ground.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-82929",
+  "genre": "flora_fauna",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "spring": 0.7,
+   "summer": 0.3
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [
+   "wisteria"
+  ],
+  "environment": {
+   "settlement": {
+    "wild": 1.0
+   },
+   "water": {
+    "lake": 1.0
+   },
+   "terrain": null,
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.078,
+   0.066,
+   0.854,
+   0.868
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#679295",
+   "#76a0a1",
+   "#5d6860"
+  ],
+  "confidence": {
+   "weather": 0.7,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "A carp leaps towards white wisteria and a bee; clear blue all round, so late spring.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-124831",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.7,
+   "cloudy": 0.3
+  },
+  "weather_null_reason": null,
+  "wind": 0.1,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "night": 0.7,
+   "dusk": 0.3
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "summer": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "title",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "town": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": [
+    "temple_shrine"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Atsuta Shrine, Nagoya",
+   "lat": 35.128,
+   "lon": 136.909,
+   "precision_km": 2
+  },
+  "fuji": false,
+  "crop": [
+   0.039,
+   0.076,
+   0.925,
+   0.858
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#897468",
+   "#4e4540",
+   "#ae9d89"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "Two teams race with horses past the torii; bonfires smoke against a darkening sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-62719",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.2,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dusk": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "summer": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "title",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "town": 0.7,
+    "rural": 0.3
+   },
+   "water": {
+    "sea": 0.6,
+    "river": 0.4
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": [
+    "temple_shrine"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Tsukuda Island, Edo",
+   "lat": 35.668,
+   "lon": 139.784,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.077,
+   0.058,
+   0.88,
+   0.903
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#a6b5a1",
+   "#786860",
+   "#8b967c"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "A great banner before a red horizon; the shrine is carried into the water under a clear sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-80734",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "summer": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "title",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "city": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 0.6,
+    "hilly": 0.4
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Sannō Shrine, Edo",
+   "lat": 35.674,
+   "lon": 139.74,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.014,
+   0.027,
+   0.975,
+   0.955
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#c4a884",
+   "#d1b78a",
+   "#9b896a"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "A festival float passes through the crowd; fans and sun hats, open pale sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-136604",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "meiji",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.5,
+   "cloudy": 0.5
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "night": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "summer": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [
+   "summer_fireworks"
+  ],
+  "environment": {
+   "settlement": {
+    "city": 1.0
+   },
+   "water": {
+    "lake": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Shinobazu Pond, Ueno",
+   "lat": 35.712,
+   "lon": 139.77,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.072,
+   0.091,
+   0.864,
+   0.829
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#5f5c59",
+   "#73716b",
+   "#45403e"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "Yellow streamers fall through a grey night over the pond, red lanterns and a dark crowd.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-136609",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "meiji",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.5,
+   "cloudy": 0.5
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 0.8,
+   "dusk": 0.2
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "summer": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "convention",
+  "seasonal_markers": [
+   "summer_fireworks"
+  ],
+  "environment": {
+   "settlement": {
+    "city": 0.5,
+    "wild": 0.5
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Nakasu, Sumida River",
+   "lat": 35.683,
+   "lon": 139.79,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.076,
+   0.066,
+   0.839,
+   0.822
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#a89a84",
+   "#bfb198",
+   "#bcac93"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "A burst of white sparks before a light sky with long cloud banks; flags on a green island.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-68319",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "night": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "summer": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [
+   "summer_fireworks"
+  ],
+  "environment": {
+   "settlement": {
+    "city": 1.0
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "flat": 0.6,
+    "hilly": 0.4
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Ryōgoku Bridge, Edo",
+   "lat": 35.6935,
+   "lon": 139.788,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.034,
+   0.028,
+   0.94,
+   0.955
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#b29477",
+   "#bea485",
+   "#4d4c49"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "A firework bursts among the stars above the bridge; crowds, lanterns and pleasure boats.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-65734",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.5,
+   "cloudy": 0.5
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "night": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "summer": 0.8,
+   "autumn": 0.2
+  },
+  "season_null_reason": null,
+  "season_source": "convention",
+  "seasonal_markers": [],
+  "environment": null,
+  "environment_null_reason": "not_applicable",
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.03,
+   0.019,
+   0.94,
+   0.96
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#4c5854",
+   "#374240",
+   "#af9579"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "A skeletal ghost pulls down a mosquito net, a summer thing, out of black night.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-65736",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "night": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "summer": 0.7,
+   "autumn": 0.3
+  },
+  "season_null_reason": null,
+  "season_source": "convention",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "rural": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.012,
+   0.014,
+   0.974,
+   0.972
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#2f4655",
+   "#3f4444",
+   "#535d5f"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Okiku's ghost rises from the well, breathing out a wisp, under a deep blue night sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-127968",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "meiji",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "mist": 0.6,
+   "cloudy": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "night": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "summer": 0.7,
+   "autumn": 0.3
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [
+   "willow_green"
+  ],
+  "environment": {
+   "settlement": {
+    "rural": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.095,
+   0.098,
+   0.845,
+   0.85
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#a39584",
+   "#b8a994",
+   "#867b6e"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "A pale ghost beside a well under leafy willow branches, everything dissolving in grey.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-135883",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "meiji",
+  "edition": "original",
+  "fragment": "none",
+  "weather": null,
+  "weather_null_reason": "no_cue",
+  "wind": 0.2,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "night": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "autumn": 0.6,
+   "winter": 0.4
+  },
+  "season_null_reason": null,
+  "season_source": "convention",
+  "seasonal_markers": [],
+  "environment": null,
+  "environment_null_reason": "not_applicable",
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.04,
+   0.035,
+   0.93,
+   0.925
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#a99986",
+   "#cdc0ae",
+   "#757064"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Fox fires hover in the dark around a dancer in a robe of chrysanthemums.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-22753",
+  "genre": "flora_fauna",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.7,
+   "mist": 0.3
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "night": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "title",
+  "moon": true,
+  "season": {
+   "summer": 0.5,
+   "autumn": 0.5
+  },
+  "season_null_reason": null,
+  "season_source": "convention",
+  "seasonal_markers": [],
+  "environment": null,
+  "environment_null_reason": "not_applicable",
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.01,
+   0.011,
+   0.981,
+   0.981
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#e2d6bf",
+   "#e5d8c2",
+   "#e6dac4"
+  ],
+  "confidence": {
+   "weather": 0.7,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "A bat before the faint disc of a large moon on a bare ground.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-127900",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "meiji",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.1,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "night": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": true,
+  "season": {
+   "autumn": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [
+   "autumn_grasses"
+  ],
+  "environment": {
+   "settlement": {
+    "rural": 0.5,
+    "wild": 0.5
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.077,
+   0.109,
+   0.838,
+   0.84
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#7f7364",
+   "#544e47",
+   "#998a77"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "A fox in a priest's robe among pampas grass, a thin crescent in a clear dark sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-62179",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 0.6,
+   "dusk": 0.4
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "autumn": 0.5,
+   "winter": 0.5
+  },
+  "season_null_reason": null,
+  "season_source": "title",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "rural": 0.7,
+    "town": 0.3
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": [
+    "temple_shrine"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Ōtori Shrine, Asakusa",
+   "lat": 35.7233,
+   "lon": 139.791,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.007,
+   0.022,
+   0.985,
+   0.951
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#77726b",
+   "#2a3033",
+   "#9e9789"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "A lucky rake carried home over dry fields; blue sky paling to pink at the horizon.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-63114",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": null,
+  "weather_null_reason": "no_cue",
+  "wind": null,
+  "snow_ground": 0.0,
+  "time_of_day": null,
+  "time_null_reason": "no_cue",
+  "time_source": null,
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "title",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "city": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.012,
+   0.012,
+   0.965,
+   0.975
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#b49e84",
+   "#dacba5",
+   "#6a574e"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "Women in black hoods beside a seller of New Year ropes and ornaments; plain yellow ground.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "cma-1940.989",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.8,
+   "cloudy": 0.2
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "night": 0.8,
+   "dusk": 0.2
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": {
+   "settlement": {
+    "town": 0.6,
+    "rural": 0.4
+   },
+   "water": {
+    "lake": 1.0
+   },
+   "terrain": {
+    "hilly": 0.7,
+    "flat": 0.3
+   },
+   "flags": [
+    "garden_park"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.014,
+   0.025,
+   0.972,
+   0.945
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#847d6d",
+   "#56574f",
+   "#a69b86"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "Women roll a giant snow rabbit in a white garden; dark clear sky and a deep blue stream.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "cma-2016.546",
+  "genre": "flora_fauna",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "mist": 0.4,
+   "cloudy": 0.6
+  },
+  "weather_null_reason": null,
+  "wind": 0.1,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "night": 0.6,
+   "dusk": 0.4
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "autumn": 0.8,
+   "summer": 0.2
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "wild": 1.0
+   },
+   "water": {
+    "wetland": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.034,
+   0.096,
+   0.936,
+   0.863
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#9d907f",
+   "#b9aa98",
+   "#7c7267"
+  ],
+  "confidence": {
+   "weather": 0.7,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "A fox dances with a lotus leaf on its head among thin reeds, grey dusk all round.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-1968-272",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "meiji",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dusk": 0.5,
+   "night": 0.5
+  },
+  "time_null_reason": null,
+  "time_source": "title",
+  "moon": true,
+  "season": {
+   "summer": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "title",
+  "seasonal_markers": [],
+  "environment": null,
+  "environment_null_reason": "not_applicable",
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.061,
+   0.089,
+   0.849,
+   0.877
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#a49f90",
+   "#abb1a8",
+   "#716862"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "Dancers with fans under the full moon of the Bon festival; blue sky without a cloud.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-1999-561",
+  "genre": "flora_fauna",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.5,
+   "cloudy": 0.5
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "night": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": true,
+  "season": {
+   "autumn": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [
+   "autumn_grasses"
+  ],
+  "environment": {
+   "settlement": {
+    "wild": 1.0
+   },
+   "water": {
+    "river": 0.5,
+    "lake": 0.5
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.046,
+   0.08,
+   0.912,
+   0.893
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#908b7f",
+   "#5c5b52",
+   "#d3caaf"
+  ],
+  "confidence": {
+   "weather": 0.7,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "A white rabbit looks up at the full moon, half freed from cloud, among burnet flowers.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-1956-760",
+  "genre": "flora_fauna",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": null,
+  "weather_null_reason": "no_cue",
+  "wind": null,
+  "snow_ground": 0.0,
+  "time_of_day": null,
+  "time_null_reason": "no_cue",
+  "time_source": null,
+  "moon": false,
+  "season": {
+   "spring": 0.5,
+   "summer": 0.5
+  },
+  "season_null_reason": null,
+  "season_source": "convention",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "wild": 1.0
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "mountain": 1.0
+   },
+   "flags": [
+    "waterfall"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.112,
+   0.027,
+   0.795,
+   0.913
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#b09e8c",
+   "#5b534c",
+   "#d3bca4"
+  ],
+  "confidence": {
+   "weather": 0.7,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "A carp forces its way up a waterfall, the sign of strength for boys in May.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-2008-203",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dusk": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 0.5,
+   "autumn": 0.5
+  },
+  "season_null_reason": null,
+  "season_source": "title",
+  "seasonal_markers": [
+   "wild_geese"
+  ],
+  "environment": {
+   "settlement": {
+    "town": 0.5,
+    "rural": 0.5
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": [
+    "temple_shrine"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Asakusa, Edo",
+   "lat": 35.7245,
+   "lon": 139.795,
+   "precision_km": 1
+  },
+  "fuji": true,
+  "crop": [
+   0.066,
+   0.06,
+   0.893,
+   0.906
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#a49480",
+   "#c4c3b2",
+   "#5a585a"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "A cat at the window watches the procession far across the fields; red horizon, Fuji, geese in line.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "rijks-RP-P-1988-385",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "meiji",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "night": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "title",
+  "moon": false,
+  "season": {
+   "summer": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "title",
+  "seasonal_markers": [
+   "summer_fireworks"
+  ],
+  "environment": {
+   "settlement": {
+    "city": 1.0
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Ryōgoku, Tokyo",
+   "lat": 35.6935,
+   "lon": 139.788,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.007,
+   0.017,
+   0.983,
+   0.972
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#cdc8ac",
+   "#111414",
+   "#6e6f5d"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "Three women in summer robes cool off by the river; sparks trail down a black sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-santa-1914",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "modern",
+  "edition": "original",
+  "fragment": "none",
+  "weather": null,
+  "weather_null_reason": "no_cue",
+  "wind": null,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "night": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "title",
+  "seasonal_markers": [],
+  "environment": null,
+  "environment_null_reason": "not_applicable",
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.007,
+   0.006,
+   0.988,
+   0.986
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#7b6852",
+   "#5e3c2f",
+   "#b49c74"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "Santa Claus by the fireplace with a sack of toys, two children awake in bed; indoors at night.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-sanno-festival",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.8,
+   "cloudy": 0.2
+  },
+  "weather_null_reason": null,
+  "wind": 0.1,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 0.5,
+   "dawn": 0.5
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "summer": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "title",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "city": 0.7,
+    "rural": 0.3
+   },
+   "water": {
+    "lake": 1.0
+   },
+   "terrain": {
+    "hilly": 1.0
+   },
+   "flags": [
+    "castle"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Kōjimachi, Edo",
+   "lat": 35.6837,
+   "lon": 139.742,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.055,
+   0.055,
+   0.924,
+   0.913
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#41323a",
+   "#6f8c86",
+   "#8d9186"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "A purple-draped float with a drum enters from the left above the castle moat; red horizon.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-fox-women",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.8,
+   "cloudy": 0.2
+  },
+  "weather_null_reason": null,
+  "wind": 0.1,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "night": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": true,
+  "season": {
+   "autumn": 0.6,
+   "summer": 0.4
+  },
+  "season_null_reason": null,
+  "season_source": "convention",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "town": 0.5,
+    "rural": 0.5
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.014,
+   0.009,
+   0.972,
+   0.974
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#0d1522",
+   "#323c3b",
+   "#575e4c"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Fox women dance hand in hand before a huge low moon, lanterns in deep blue shadow.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-kites",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.8,
+   "cloudy": 0.2
+  },
+  "weather_null_reason": null,
+  "wind": 0.5,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dusk": 0.5,
+   "day": 0.5
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 0.6,
+   "spring": 0.4
+  },
+  "season_null_reason": null,
+  "season_source": "convention",
+  "seasonal_markers": [
+   "new_year"
+  ],
+  "environment": {
+   "settlement": {
+    "rural": 0.8,
+    "wild": 0.2
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "flat": 0.7,
+    "hilly": 0.3
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.006,
+   0.009,
+   0.986,
+   0.981
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#f2d28b",
+   "#a58a4a",
+   "#e3c175"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Children lean back on their kite strings beside a pine; golden sky, a bridge over water.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-snowballs",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "snowfall": 0.8,
+   "cloudy": 0.2
+  },
+  "weather_null_reason": null,
+  "wind": 0.2,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": {
+   "settlement": {
+    "rural": 0.8,
+    "town": 0.2
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "hilly": 0.5,
+    "flat": 0.5
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.015,
+   0.023,
+   0.974,
+   0.966
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#cfc2ab",
+   "#e4dab9",
+   "#99867e"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "Boys roll giant snowballs under trees loaded with snow, a few flakes in a grey-blue sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-tanabata-fuji",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.3,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 0.5,
+   "dusk": 0.5
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "summer": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "title",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "city": 1.0
+   },
+   "water": {
+    "sea": 0.5,
+    "none": 0.5
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Edo",
+   "lat": 35.683,
+   "lon": 139.777,
+   "precision_km": 3
+  },
+  "fuji": true,
+  "crop": [
+   0.01,
+   0.009,
+   0.957,
+   0.978
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#767a6c",
+   "#3e4446",
+   "#aeb79a"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "Bamboo with paper streamers sways above the roofs, Fuji behind; blue to yellow clear sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-lantern-ghost",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "night": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "summer": 0.8,
+   "autumn": 0.2
+  },
+  "season_null_reason": null,
+  "season_source": "convention",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "rural": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.004,
+   0.005,
+   0.992,
+   0.988
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#988b75",
+   "#d7c3a2",
+   "#202127"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "The ghost of Oiwa looks out of a torn paper lantern in a dark blue night.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-tanabata-city",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.3,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 0.6,
+   "dawn": 0.4
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "summer": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "title",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "city": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Edo",
+   "lat": 35.683,
+   "lon": 139.777,
+   "precision_km": 3
+  },
+  "fuji": true,
+  "crop": [
+   0.067,
+   0.037,
+   0.877,
+   0.921
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#a5c2bc",
+   "#8a7a70",
+   "#a6a595"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "Streamers and paper charms fly from bamboo poles over storehouses; clear sky, red horizon, Fuji.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-winter-lum",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "snowfall": 0.9,
+   "cloudy": 0.1
+  },
+  "weather_null_reason": null,
+  "wind": 0.3,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "title",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": {
+   "settlement": {
+    "rural": 0.5,
+    "town": 0.5
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.005,
+   0.016,
+   0.986,
+   0.956
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#92989d",
+   "#5a5d71",
+   "#c2c1ac"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "Figures bend under yellow umbrellas through falling snow, white trees behind.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-procession",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "mist": 0.6,
+   "clear": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dusk": 0.5,
+   "night": 0.5
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "rural": 0.7,
+    "wild": 0.3
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": [
+    "forest"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.022,
+   0.011,
+   0.971,
+   0.972
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#838a8d",
+   "#504a52",
+   "#abb6af"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "A long procession with lanterns glows between tall pines in blue mist.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-tanabata-lum",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.6,
+   "mist": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.2,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "night": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "title",
+  "moon": false,
+  "season": {
+   "summer": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "title",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "wild": 1.0
+   },
+   "water": {
+    "lake": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.027,
+   0.019,
+   0.958,
+   0.946
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#c3c2b7",
+   "#564b4e",
+   "#9a938f"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "The Weaver star with a glowing lantern crosses over still water in a violet night.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-snowy-day",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "snowfall": 0.9,
+   "cloudy": 0.1
+  },
+  "weather_null_reason": null,
+  "wind": 0.2,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "title",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "title",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": {
+   "settlement": {
+    "rural": 0.7,
+    "town": 0.3
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.037,
+   0.042,
+   0.922,
+   0.897
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#c8b79b",
+   "#d5c6b0",
+   "#d1c2a9"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "Women in high clogs and hoods under paper umbrellas, light snow and a white field.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-casting-out-bad-luck",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": null,
+  "weather_null_reason": "no_cue",
+  "wind": null,
+  "snow_ground": 0.0,
+  "time_of_day": null,
+  "time_null_reason": "no_cue",
+  "time_source": null,
+  "moon": false,
+  "season": {
+   "winter": 0.9,
+   "spring": 0.1
+  },
+  "season_null_reason": null,
+  "season_source": "title",
+  "seasonal_markers": [],
+  "environment": null,
+  "environment_null_reason": "not_applicable",
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.124,
+   0.068,
+   0.754,
+   0.863
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#d0b694",
+   "#624a3a",
+   "#b79677"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "A boy flings roasted beans at the demons on the eve of spring; plain ground.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-three-friends-of-winter",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": null,
+  "weather_null_reason": "no_cue",
+  "wind": null,
+  "snow_ground": 0.0,
+  "time_of_day": null,
+  "time_null_reason": "no_cue",
+  "time_source": null,
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "title",
+  "seasonal_markers": [
+   "new_year"
+  ],
+  "environment": null,
+  "environment_null_reason": "not_applicable",
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.081,
+   0.045,
+   0.833,
+   0.896
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#98876c",
+   "#342f24",
+   "#776a52"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "A child carries a potted pine and plum indoors, bamboo on the screen, a kettle on the brazier.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-furious-dragon",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": null,
+  "weather_null_reason": "no_cue",
+  "wind": null,
+  "snow_ground": 0.0,
+  "time_of_day": null,
+  "time_null_reason": "no_cue",
+  "time_source": null,
+  "moon": false,
+  "season": {
+   "winter": 0.7,
+   "spring": 0.3
+  },
+  "season_null_reason": null,
+  "season_source": "convention",
+  "seasonal_markers": [],
+  "environment": null,
+  "environment_null_reason": "not_applicable",
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.02,
+   0.075,
+   0.955,
+   0.87
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#cdb9a0",
+   "#4a3b28",
+   "#a78a62"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Two children in Chinese dress ride a green dragon in a ring of clouds; plain ground.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-holiday-clothes",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": null,
+  "weather_null_reason": "no_cue",
+  "wind": null,
+  "snow_ground": 0.0,
+  "time_of_day": null,
+  "time_null_reason": "no_cue",
+  "time_source": null,
+  "moon": false,
+  "season": {
+   "winter": 0.7,
+   "spring": 0.3
+  },
+  "season_null_reason": null,
+  "season_source": "convention",
+  "seasonal_markers": [],
+  "environment": null,
+  "environment_null_reason": "not_applicable",
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.068,
+   0.03,
+   0.878,
+   0.945
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#191510",
+   "#957a6f",
+   "#624944"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "A Chinese father with two children in padded, embroidered best clothes; indoors.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-new-years-day-tokyo",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.2,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "title",
+  "moon": false,
+  "season": {
+   "winter": 0.8,
+   "spring": 0.2
+  },
+  "season_null_reason": null,
+  "season_source": "title",
+  "seasonal_markers": [
+   "new_year"
+  ],
+  "environment": {
+   "settlement": {
+    "city": 0.8,
+    "town": 0.2
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Tokyo",
+   "lat": 35.69,
+   "lon": 139.75,
+   "precision_km": 8
+  },
+  "fuji": false,
+  "crop": [
+   0.024,
+   0.045,
+   0.955,
+   0.91
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#977f60",
+   "#564534",
+   "#d6bd97"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "Girls play battledore between New Year pines, kites and a puppy; bright, open ground.",
+  "taxonomy_friction": "none"
+ }
+]

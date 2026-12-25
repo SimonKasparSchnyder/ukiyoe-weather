@@ -397,3 +397,15 @@ Hand-picked views of other countries (`harvest_round11.py`, tags in `tags_r11_ba
 | Tokyo | 4% | – | 0.825 → 0.827 |
 
 → **631 prints**.
+
+## Round 12: holidays and festivals
+
+Hand-picked (`harvest_round12.py`, tags in `tags_r12_batch0.json`): 48 tagged, all added. Minneapolis gave 24, Wikimedia Commons 17, the Rijksmuseum 5, Cleveland 2. New artists include Helen Hyde (Smithsonian scans, CC0). Many are figure prints without readable weather, looser than the usual selection.
+
+- **Christmas** is nearly absent from public-domain prints. The one real Christmas picture is a Santa Claus from the children's magazine *Kodomo no Tomo*, 1914: an unsigned illustration, not a woodblock print. The other six Christmas prints are plain snow scenes. Hasui's Santa cards (about 1950) are still protected.
+- **Nothing suitable found** for Easter; one print each for Valentine's Day and Hina Matsuri.
+- 27 prints already in the index were given a holiday too (carp streamers, moon viewing, fireworks, New Year).
+- Eisen's carp (Cleveland) was left out: its web image is only 318 px wide. Cleveland's 3400 px copies now load in the background on big screens.
+- **Picking rule:** see "Holidays" in TAXONOMY.md. In a simulated day (1440 picks) holiday prints took 34–37% on most holidays, 17% where there are two prints, 9% where there is one, and up to 66% where they also match the weather (New Year in sunshine).
+
+→ **679 prints**.
