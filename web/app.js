@@ -192,12 +192,19 @@ function choosePrint(force = false) {
 // Museums whose IIIF image servers give any width: the Rijksmuseum (up to the scan's own width) and Chicago (up to
 // 1686 px, the largest size its server is known to give; first 843 px, the size it recommends and keeps cached).
 // Minneapolis offers only 800 px or its full scan (often 7–15 MB), so its prints stay at 800 px.
-const IIIF = [{ host: "iiif.micr.io", first: 800, max: Infinity }, { host: "artic.edu/iiif", first: 843, max: 1686 }];
+// Wikimedia Commons serves thumbnails only in fixed widths, and only below the scan's own width. Cleveland's prints
+// stay at the size it offers for the web (about 1250 px).
+const IIIF = [
+  { host: "iiif.micr.io", first: 800, max: Infinity }, { host: "artic.edu/iiif", first: 843, max: 1686 },
+  { host: "wikimedia.org/wikipedia/commons/thumb/", steps: [960, 1280, 1920], max: 1920 }];
 const iiifOf = (print) => IIIF.find((x) => (print.image_url || "").includes(x.host));
+/** Width of the first, small image. */
+const firstWidth = (print) => iiifOf(print)?.first || +(/\/(?:lossy-page1-)?(\d+)px-[^/]*$/.exec(print.image_url || "")?.[1] || 800);
 
 /** The print's image at width `w`; without one, the small first image (about 800 px), so it shows quickly. */
 function imageUrl(print, w) {
   const u = print.image_url || "", iiif = iiifOf(print);
+  if (iiif?.steps) return w ? u.replace(/\/((?:lossy-page1-)?)\d+px-([^/]*)$/, `/$1${w}px-$2`) : u;
   return iiif ? u.replace(/\/full\/\d+,\//, `/full/${w || iiif.first},/`) : u;
 }
 
@@ -209,11 +216,12 @@ function imageUrl(print, w) {
 let sharpenTimer;
 function sharpenPrint() {
   const img = $("printimg"), p = state.chosen?.print, iiif = p && iiifOf(p);
-  if (!iiif || img.dataset.id !== p.id || !img.classList.contains("loaded") || !img.currentSrc.includes("/full/")) return;
+  if (!iiif || img.dataset.id !== p.id || !img.classList.contains("loaded") || !/\/full\/|\/thumb\//.test(img.currentSrc)) return;
   const c = navigator.connection;
   if (c && (c.saveData || /2g|3g/.test(c.effectiveType || ""))) return;
   const need = $("printbox").offsetWidth / (p.crop?.[2] || 1) * (window.devicePixelRatio || 1);
-  const w = Math.min(Math.ceil(need / 200) * 200, iiif.max, p.pixel_size?.[0] || Infinity);
+  const scan = p.pixel_size?.[0] || Infinity, steps = iiif.steps?.filter((x) => x < scan);
+  const w = steps ? steps.find((x) => x >= need) || steps.at(-1) || 0 : Math.min(Math.ceil(need / 200) * 200, iiif.max, scan);
   if (w <= (+img.dataset.w || 800) * 1.15) return; // sharp enough already
   const hi = new Image();
   hi.src = imageUrl(p, w);
@@ -635,7 +643,7 @@ function showPrint(r) {
     img.classList.remove("loaded");
     img.dataset.id = p.id;
     img.dataset.fallback = p.local_image || "";
-    img.dataset.w = iiifOf(p)?.first || 800;
+    img.dataset.w = firstWidth(p);
     const a = cleanArtist(p.artist);
     img.alt = `${splitTitle(p).title}${a ? ", " + a : ""}`;
     img.onload = () => {

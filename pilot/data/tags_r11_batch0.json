@@ -1,0 +1,3246 @@
+[
+ {
+  "id": "mia-58679",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.6,
+   "cloudy": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "town": 0.6,
+    "rural": 0.4
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 0.8,
+    "hilly": 0.2
+   },
+   "flags": [
+    "temple_shrine"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Northern Mausoleum (Beiling), Shenyang",
+   "lat": 41.851,
+   "lon": 123.427,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.052,
+   0.075,
+   0.872,
+   0.859
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#9f816d",
+   "#926552",
+   "#b9a591"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Red gate hall with a tiled roof in even daylight; soft grey sky with a bluish bank of cloud low down.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-82893",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "night": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "title",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "city": 0.6,
+    "wild": 0.4
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "hilly": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Acropolis, Athens",
+   "lat": 37.9715,
+   "lon": 23.7267,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.048,
+   0.081,
+   0.834,
+   0.871
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#3b606c",
+   "#4f7672",
+   "#3d5257"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "The Parthenon pale green in the dark, points of light in the city below, deep blue cloudless sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-83104",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 0.8,
+   "dusk": 0.2
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "town": 0.7,
+    "city": 0.3
+   },
+   "water": {
+    "lake": 1.0
+   },
+   "terrain": {
+    "hilly": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "City Palace, Udaipur",
+   "lat": 24.576,
+   "lon": 73.683,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.099,
+   0.072,
+   0.843,
+   0.884
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#94877b",
+   "#aca18d",
+   "#7a7168"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Through a shaded arch, sunlit palace walls over still water; clear pale yellow sky, leaf shadows on the stone.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-83091",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 0.6,
+   "dawn": 0.4
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "town": 0.6,
+    "rural": 0.4
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Taj Mahal, Agra",
+   "lat": 27.175,
+   "lon": 78.042,
+   "precision_km": 2
+  },
+  "fuji": false,
+  "crop": [
+   0.058,
+   0.116,
+   0.868,
+   0.825
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#baa692",
+   "#c0ae99",
+   "#c0b5a1"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "The Taj in low, rosy light across the broad sand of the Yamuna; clear sky with a warm horizon.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-83097",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.7,
+   "cloudy": 0.3
+  },
+  "weather_null_reason": null,
+  "wind": 0.1,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "rural": 0.5,
+    "town": 0.5
+   },
+   "water": {
+    "sea": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Singapore",
+   "lat": 1.29,
+   "lon": 103.85,
+   "precision_km": 10
+  },
+  "fuji": false,
+  "crop": [
+   0.09,
+   0.058,
+   0.854,
+   0.892
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#90836b",
+   "#756858",
+   "#aea183"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Coconut palms and a stilt house by the sea; light cloud in a pale sky, sharp shadows. Tropical, so no season.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-117512",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.8,
+   "cloudy": 0.2
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dusk": 0.7,
+   "dawn": 0.3
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "town": 0.7,
+    "city": 0.3
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "hilly": 0.7,
+    "flat": 0.3
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Taedong Gate, Pyongyang",
+   "lat": 39.019,
+   "lon": 125.755,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.055,
+   0.083,
+   0.865,
+   0.854
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#958075",
+   "#79635a",
+   "#baa999"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Violet-rose sky, brighter near the horizon, over the gate and the river where women do the washing.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-62371",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "night": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "title",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "wild": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 0.8,
+    "hilly": 0.2
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.048,
+   0.079,
+   0.91,
+   0.866
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#72857a",
+   "#676559",
+   "#70796d"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Camels and drivers in one blue-green tone with a few stars; the moon itself is not shown.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-83111",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "wild": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 0.7,
+    "hilly": 0.3
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.052,
+   0.12,
+   0.869,
+   0.826
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#946d4f",
+   "#b99573",
+   "#ceb48f"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Loaded camels in strong light on a stony plain, short shadows, cloudless pale sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-83098",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "wild": 0.6,
+    "town": 0.4
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "hilly": 0.5,
+    "mountain": 0.5
+   },
+   "flags": [
+    "temple_shrine"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Kailasa Temple, Ellora",
+   "lat": 20.0239,
+   "lon": 75.1793,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.085,
+   0.076,
+   0.853,
+   0.88
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#7e6c69",
+   "#b39884",
+   "#594848"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Bright sun falls into the rock-cut court between deep violet shadows; hardly any sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-83120",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "city": 0.5,
+    "town": 0.5
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.048,
+   0.127,
+   0.88,
+   0.82
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#956f58",
+   "#a0957d",
+   "#726253"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "A crowd watches snake charmers; dappled sunlight on the wall and strong shadows.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-117513",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "spring": 0.8,
+   "summer": 0.2
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "city": 0.8,
+    "town": 0.2
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": [
+    "garden_park"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Changgyeong Palace, Seoul",
+   "lat": 37.579,
+   "lon": 126.995,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.065,
+   0.07,
+   0.858,
+   0.868
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#68443d",
+   "#734740",
+   "#785449"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "Dark red hall with an open door on fresh green and pink trees in sunlight, so spring.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "mia-37797",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dusk": 0.7,
+   "night": 0.3
+  },
+  "time_null_reason": null,
+  "time_source": "title",
+  "moon": true,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "town": 0.5,
+    "rural": 0.5
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "flat": 0.7,
+    "hilly": 0.3
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Taj Mahal, Agra",
+   "lat": 27.175,
+   "lon": 78.042,
+   "precision_km": 2
+  },
+  "fuji": false,
+  "crop": [
+   0.045,
+   0.071,
+   0.912,
+   0.869
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#446a73",
+   "#786852",
+   "#a28b66"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Full moon and its glitter on the Yamuna, orange glow at the horizon, deep blue above.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "cma-1940.828",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "night": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "wild": 0.5,
+    "town": 0.5
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "hilly": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Agra",
+   "lat": 27.17,
+   "lon": 78.04,
+   "precision_km": 3
+  },
+  "fuji": false,
+  "crop": [
+   0.003,
+   0.003,
+   0.994,
+   0.994
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#3d5b5f",
+   "#606d62",
+   "#1e4355"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "A camel caravan under a dark blue sky; pale moonlit sand and domes, the moon not shown.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "cma-1940.829",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dusk": 0.5,
+   "day": 0.5
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "town": 0.8,
+    "wild": 0.2
+   },
+   "water": {
+    "lake": 1.0
+   },
+   "terrain": {
+    "hilly": 0.7,
+    "mountain": 0.3
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Lake Pichola, Udaipur",
+   "lat": 24.572,
+   "lon": 73.679,
+   "precision_km": 2
+  },
+  "fuji": false,
+  "crop": [
+   0.003,
+   0.003,
+   0.994,
+   0.994
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#b4a57e",
+   "#667160",
+   "#133f5b"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Warm light on the garden wall and a figure in red in a kiosk above deep blue water.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "cma-1940.830",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dusk": 0.5,
+   "night": 0.5
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "town": 0.7,
+    "city": 0.3
+   },
+   "water": {
+    "lake": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": [
+    "garden_park"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Taj Mahal garden, Agra",
+   "lat": 27.173,
+   "lon": 78.0421,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.003,
+   0.003,
+   0.994,
+   0.994
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#3c4742",
+   "#6d8a85",
+   "#576d67"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "The dome stands pale against a green-blue darkening sky; cypresses in shadow beside the canal.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "cma-1940.831",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.6,
+   "mist": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dawn": 0.6,
+   "day": 0.4
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "town": 0.5,
+    "rural": 0.5
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Taj Mahal, Agra",
+   "lat": 27.175,
+   "lon": 78.042,
+   "precision_km": 2
+  },
+  "fuji": false,
+  "crop": [
+   0.003,
+   0.003,
+   0.994,
+   0.994
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#c0bcaa",
+   "#c8c4b1",
+   "#b3ad9b"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Everything pale and hazy, the Taj faint across mirror-still water; early light is likely.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "cma-1940.832",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.6,
+   "mist": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dawn": 0.5,
+   "dusk": 0.5
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "wild": 0.6,
+    "rural": 0.4
+   },
+   "water": {
+    "lake": 1.0
+   },
+   "terrain": {
+    "mountain": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Dal Lake, Srinagar",
+   "lat": 34.11,
+   "lon": 74.87,
+   "precision_km": 4
+  },
+  "fuji": false,
+  "crop": [
+   0.003,
+   0.003,
+   0.994,
+   0.994
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#335d68",
+   "#4f6c6b",
+   "#8aa598"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Mist lies between the mountains and the lake; a pink peak catches low sun behind a passenger boat.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-amritsar-entrance",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "city": 0.8,
+    "town": 0.2
+   },
+   "water": {
+    "none": 0.6,
+    "lake": 0.4
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": [
+    "temple_shrine"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Golden Temple, Amritsar",
+   "lat": 31.62,
+   "lon": 74.877,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.035,
+   0.067,
+   0.935,
+   0.892
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#3b7666",
+   "#a9ae97",
+   "#86886f"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Bright sun and tree shadows in a busy court, parasols up, blue sky between the leaves.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-amritsar-golden-temple",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 0.7,
+   "dusk": 0.3
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "city": 1.0
+   },
+   "water": {
+    "lake": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": [
+    "temple_shrine"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Golden Temple, Amritsar",
+   "lat": 31.62,
+   "lon": 74.877,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.023,
+   0.04,
+   0.952,
+   0.924
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#42524f",
+   "#92ab8f",
+   "#877859"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Long shadows of trees and seated visitors, the gilded temple shining across the pool, clear blue sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-benares",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dawn": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "title",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "rural": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 0.6,
+    "hilly": 0.4
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Varanasi",
+   "lat": 25.318,
+   "lon": 82.99,
+   "precision_km": 8
+  },
+  "fuji": false,
+  "crop": [
+   0.051,
+   0.075,
+   0.89,
+   0.864
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#cbac5e",
+   "#757275",
+   "#af9967"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Ox carts on golden ground; violet-blue sky paling to cream at the horizon in the early morning.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-surf-rider",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.6,
+   "cloudy": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.3,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 0.5,
+   "dusk": 0.5
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "wild": 1.0
+   },
+   "water": {
+    "sea": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Waikiki, Honolulu",
+   "lat": 21.276,
+   "lon": -157.83,
+   "precision_km": 3
+  },
+  "fuji": false,
+  "crop": [
+   0.009,
+   0.018,
+   0.981,
+   0.95
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#c5ca8f",
+   "#4b5264",
+   "#889b88"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "A surfer dark against a halo of low sun and spray; yellow cumulus on the horizon, breaking wave.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-ming-tombs",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.5,
+   "cloudy": 0.5
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dusk": 0.8,
+   "dawn": 0.2
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "wild": 0.5,
+    "rural": 0.5
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 0.6,
+    "mountain": 0.4
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Ming Tombs, Beijing",
+   "lat": 40.249,
+   "lon": 116.216,
+   "precision_km": 3
+  },
+  "fuji": false,
+  "crop": [
+   0.025,
+   0.035,
+   0.957,
+   0.928
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#a78f57",
+   "#756144",
+   "#897a4f"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Orange glow through the arches under a dull brown, streaked sky; camels pass the gateway.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-udaipur-prayers",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dusk": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "title",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "town": 0.9,
+    "wild": 0.1
+   },
+   "water": {
+    "lake": 1.0
+   },
+   "terrain": {
+    "hilly": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Lake Pichola, Udaipur",
+   "lat": 24.576,
+   "lon": 73.68,
+   "precision_km": 2
+  },
+  "fuji": false,
+  "crop": [
+   0.029,
+   0.041,
+   0.944,
+   0.918
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#1a3f75",
+   "#6e838a",
+   "#9ca8a2"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "White figures under a lakeside arcade; deep blue cloudless sky and long reflections.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-sanchi",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "wild": 0.5,
+    "rural": 0.5
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "hilly": 1.0
+   },
+   "flags": [
+    "temple_shrine"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Great Stupa, Sanchi",
+   "lat": 23.4795,
+   "lon": 77.7397,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.044,
+   0.021,
+   0.922,
+   0.951
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#705348",
+   "#beb4a6",
+   "#a48a7a"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Carved gateway in strong side light under a plain blue sky; pilgrims rest in the sun.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-california-port",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.7,
+   "cloudy": 0.3
+  },
+  "weather_null_reason": null,
+  "wind": 0.5,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 0.7,
+   "dusk": 0.3
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "city": 0.6,
+    "town": 0.4
+   },
+   "water": {
+    "sea": 1.0
+   },
+   "terrain": {
+    "flat": 0.8,
+    "hilly": 0.2
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "San Francisco Bay (imagined)",
+   "lat": 37.8,
+   "lon": -122.41,
+   "precision_km": 100
+  },
+  "fuji": false,
+  "crop": [
+   0.011,
+   0.034,
+   0.974,
+   0.94
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#597478",
+   "#9aaea3",
+   "#92877e"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Sails bellying over a choppy blue sea, steamer smoke, townspeople waving from the quay. Complete triptych.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-america-prosperity",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.6,
+   "cloudy": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "town": 0.6,
+    "city": 0.4
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.16,
+   0.128,
+   0.65,
+   0.748
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#715c3e",
+   "#513623",
+   "#837d5f"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Bright clouds in a blue sky over gabled houses and strollers in a square; an invented American town.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-point-lobos",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.8,
+   "cloudy": 0.2
+  },
+  "weather_null_reason": null,
+  "wind": 0.4,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 0.6,
+   "dusk": 0.4
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "wild": 1.0
+   },
+   "water": {
+    "sea": 1.0
+   },
+   "terrain": {
+    "hilly": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Point Lobos, California",
+   "lat": 36.517,
+   "lon": -121.944,
+   "precision_km": 2
+  },
+  "fuji": false,
+  "crop": [
+   0.018,
+   0.012,
+   0.967,
+   0.962
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#aca27d",
+   "#33381f",
+   "#80795b"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "A wind-shaped cypress leans over pale crags; streaked sky, yellow light above the sea.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-wetterhorn",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.6,
+   "cloudy": 0.4
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "spring": 0.7,
+   "summer": 0.3
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [
+   "lingering_snow"
+  ],
+  "environment": {
+   "settlement": {
+    "rural": 0.6,
+    "wild": 0.4
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "mountain": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Wetterhorn, Grindelwald",
+   "lat": 46.639,
+   "lon": 8.1,
+   "precision_km": 6
+  },
+  "fuji": false,
+  "crop": [
+   0.067,
+   0.052,
+   0.89,
+   0.907
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#e5e2d5",
+   "#9fa4b3",
+   "#d0cbbb"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "A tree in white blossom below the snow-streaked mountain and its glacier; pinkish clouds in a blue sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-lugano",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.8,
+   "mist": 0.2
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "town": 1.0
+   },
+   "water": {
+    "lake": 1.0
+   },
+   "terrain": {
+    "mountain": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Lugano",
+   "lat": 46.005,
+   "lon": 8.951,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.04,
+   0.056,
+   0.92,
+   0.902
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#584846",
+   "#a09d92",
+   "#977b6d"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Sunlit red roofs stepping down to the blue lake; hazy grey-blue mountains fill the background.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-ceylon",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.9,
+   "cloudy": 0.1
+  },
+  "weather_null_reason": null,
+  "wind": 0.1,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dusk": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "title",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "wild": 0.7,
+    "rural": 0.3
+   },
+   "water": {
+    "sea": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Sri Lanka",
+   "lat": 6.93,
+   "lon": 79.84,
+   "precision_km": 100
+  },
+  "fuji": false,
+  "crop": [
+   0.018,
+   0.025,
+   0.966,
+   0.951
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#182232",
+   "#9d805e",
+   "#5d5249"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "The sun sinks red behind outrigger boats with filled sails; palms dark against an orange sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-rangoon",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dusk": 0.7,
+   "day": 0.3
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "city": 0.5,
+    "rural": 0.5
+   },
+   "water": {
+    "lake": 1.0
+   },
+   "terrain": {
+    "flat": 0.7,
+    "hilly": 0.3
+   },
+   "flags": [
+    "temple_shrine"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Shwedagon Pagoda, Yangon",
+   "lat": 16.798,
+   "lon": 96.15,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.042,
+   0.068,
+   0.906,
+   0.875
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#956842",
+   "#565047",
+   "#cab39c"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Low orange light on the pagoda and trees while the foreground lies in shadow; buffalo by the pond.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-amritsar-yoshida",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dusk": 0.5,
+   "day": 0.5
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "city": 1.0
+   },
+   "water": {
+    "lake": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": [
+    "temple_shrine"
+   ]
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Golden Temple, Amritsar",
+   "lat": 31.62,
+   "lon": 74.877,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.037,
+   0.081,
+   0.912,
+   0.878
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#b5957d",
+   "#917465",
+   "#c4a78f"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "The temple mirrored in completely still water under an even violet-pink sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-hawaiian-fisherman",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.4,
+   "cloudy": 0.6
+  },
+  "weather_null_reason": null,
+  "wind": 0.1,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dusk": 0.6,
+   "dawn": 0.4
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "wild": 1.0
+   },
+   "water": {
+    "sea": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Hawaii",
+   "lat": 21.3,
+   "lon": -157.8,
+   "precision_km": 100
+  },
+  "fuji": false,
+  "crop": [
+   0.004,
+   0.004,
+   0.992,
+   0.992
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#6d7671",
+   "#7d897e",
+   "#525959"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Rows of grey-blue cloud with a yellow glow above the sea; a net fisher walks the foam's edge.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-port-of-london",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 0.7,
+   "dusk": 0.3
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "city": 1.0
+   },
+   "water": {
+    "sea": 0.5,
+    "river": 0.5
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "London",
+   "lat": 51.505,
+   "lon": -0.08,
+   "precision_km": 5
+  },
+  "fuji": false,
+  "crop": [
+   0.024,
+   0.045,
+   0.945,
+   0.925
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#decfae",
+   "#637774",
+   "#8d8e7e"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Ships and St Paul's across the water, carriages in front; clear sky with a red horizon. Complete triptych.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-weihaiwei-junks",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "cloudy": 0.5,
+   "mist": 0.5
+  },
+  "weather_null_reason": null,
+  "wind": 0.1,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 0.8,
+   "dawn": 0.2
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "wild": 1.0
+   },
+   "water": {
+    "sea": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Weihai",
+   "lat": 37.51,
+   "lon": 122.12,
+   "precision_km": 5
+  },
+  "fuji": false,
+  "crop": [
+   0.093,
+   0.054,
+   0.825,
+   0.793
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#979172",
+   "#5d4627",
+   "#bcb991"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Junks drift in a yellowish haze, their dark sails mirrored in swirling water.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-paris",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 0.7,
+   "dusk": 0.3
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "city": 1.0
+   },
+   "water": {
+    "sea": 0.6,
+    "river": 0.4
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Paris",
+   "lat": 48.857,
+   "lon": 2.35,
+   "precision_km": 5
+  },
+  "fuji": false,
+  "crop": [
+   0.019,
+   0.055,
+   0.96,
+   0.91
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#8a927e",
+   "#b9ab8b",
+   "#6b6361"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "A harbour with a green lighthouse and tall ships, as imagined; clear sky, red horizon. Complete triptych.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-silk-merchants",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "town": 1.0
+   },
+   "water": {
+    "lake": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.003,
+   0.004,
+   0.994,
+   0.99
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#43442d",
+   "#5d6045",
+   "#969481"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Merchants in the dappled shade of great trees by a bright, still lake.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-surf-riders-honolulu",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.8,
+   "cloudy": 0.2
+  },
+  "weather_null_reason": null,
+  "wind": 0.3,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 0.7,
+   "dusk": 0.3
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "wild": 1.0
+   },
+   "water": {
+    "sea": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Waikiki, Honolulu",
+   "lat": 21.276,
+   "lon": -157.83,
+   "precision_km": 3
+  },
+  "fuji": false,
+  "crop": [
+   0.077,
+   0.145,
+   0.834,
+   0.708
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#33637b",
+   "#17355b",
+   "#548188"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Surfers on a breaking wave in deep blue water; a small cloud in a yellow and blue sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-taj-mahal-sunset",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "dusk": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "title",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "town": 0.6,
+    "rural": 0.4
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "flat": 0.8,
+    "hilly": 0.2
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Taj Mahal, Agra",
+   "lat": 27.175,
+   "lon": 78.042,
+   "precision_km": 2
+  },
+  "fuji": false,
+  "crop": [
+   0.02,
+   0.022,
+   0.966,
+   0.958
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#34585d",
+   "#a57a49",
+   "#dac5a4"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Peach light on the dome and sand, sky from cream to deep blue without cloud.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-roman-forum",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.5,
+   "cloudy": 0.5
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 1.0
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "city": 1.0
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 0.8,
+    "hilly": 0.2
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Roman Forum, Rome",
+   "lat": 41.892,
+   "lon": 12.485,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.01,
+   0.018,
+   0.977,
+   0.962
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#a9907b",
+   "#805e4f",
+   "#c6b098"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Dark drifting clouds in a light sky over temples, the Colosseum and Trajan's Column.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-venice",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.9,
+   "cloudy": 0.1
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 0.6,
+   "dusk": 0.4
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "city": 1.0
+   },
+   "water": {
+    "sea": 0.5,
+    "river": 0.5
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Grand Canal, Venice",
+   "lat": 45.441,
+   "lon": 12.326,
+   "precision_km": 1
+  },
+  "fuji": false,
+  "crop": [
+   0.015,
+   0.058,
+   0.971,
+   0.899
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#d3bf9d",
+   "#a6866a",
+   "#c2aa87"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Gondolas on the canal, a red band low in a pale sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-colossus-of-rhodes",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.7,
+   "cloudy": 0.3
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 0.6,
+   "dusk": 0.4
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "wild": 0.7,
+    "town": 0.3
+   },
+   "water": {
+    "sea": 1.0
+   },
+   "terrain": {
+    "hilly": 0.6,
+    "mountain": 0.4
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Rhodes",
+   "lat": 36.45,
+   "lon": 28.226,
+   "precision_km": 2
+  },
+  "fuji": false,
+  "crop": [
+   0.068,
+   0.108,
+   0.825,
+   0.79
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#ba937f",
+   "#413445",
+   "#966b5f"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "The giant straddles the harbour mouth holding a smoking lamp; cloud banks over a dim, pinkish sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-grand-canyon",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "shin_hanga",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.9,
+   "mist": 0.1
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 0.6,
+   "dusk": 0.4
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "wild": 1.0
+   },
+   "water": {
+    "none": 0.9,
+    "river": 0.1
+   },
+   "terrain": {
+    "mountain": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "Grand Canyon",
+   "lat": 36.06,
+   "lon": -112.11,
+   "precision_km": 5
+  },
+  "fuji": false,
+  "crop": [
+   0.03,
+   0.014,
+   0.935,
+   0.955
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#393d45",
+   "#c6b2a2",
+   "#958782"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Low warm light on the far terraces and blue shadow in the gorge; pale hazy sky.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-america-balloons",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.9,
+   "cloudy": 0.1
+  },
+  "weather_null_reason": null,
+  "wind": 0.1,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 0.8,
+   "dusk": 0.2
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "town": 0.7,
+    "city": 0.3
+   },
+   "water": {
+    "sea": 0.5,
+    "river": 0.5
+   },
+   "terrain": {
+    "flat": 0.6,
+    "hilly": 0.4
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.027,
+   0.055,
+   0.95,
+   0.918
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#5c636d",
+   "#c9d0ba",
+   "#a89e8d"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Balloons rise over a blue bay while a flag streams; clear sky with a faint red horizon. Complete triptych.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-america-snow",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "snowfall": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.2,
+  "snow_ground": 1.0,
+  "time_of_day": {
+   "day": 0.6,
+   "night": 0.4
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": {
+   "winter": 1.0
+  },
+  "season_null_reason": null,
+  "season_source": "image",
+  "seasonal_markers": [
+   "snow"
+  ],
+  "environment": {
+   "settlement": {
+    "rural": 0.5,
+    "wild": 0.5
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": null,
+  "fuji": false,
+  "crop": [
+   0.07,
+   0.045,
+   0.895,
+   0.92
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#76524a",
+   "#4b5050",
+   "#8f9586"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.8,
+   "environment": 0.8
+  },
+  "evidence": "Large flakes against a dark blue sky; the pine, the ground and the rider's coat carry snow.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-france-dusk",
+  "genre": "figures_in_landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 0.5,
+   "cloudy": 0.3,
+   "mist": 0.2
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "night": 0.6,
+   "dusk": 0.4
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "town": 0.6,
+    "rural": 0.4
+   },
+   "water": {
+    "none": 1.0
+   },
+   "terrain": {
+    "mountain": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "France",
+   "lat": 48.86,
+   "lon": 2.35,
+   "precision_km": 300
+  },
+  "fuji": false,
+  "crop": [
+   0.028,
+   0.052,
+   0.945,
+   0.915
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#7a807a",
+   "#5c5e61",
+   "#808a80"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "Grey night sky over dark mountains, a last orange gleam in the valley; palms and a steam engine, as imagined. Complete triptych.",
+  "taxonomy_friction": "none"
+ },
+ {
+  "id": "wmc-london",
+  "genre": "landscape",
+  "include": true,
+  "exclude_reason": null,
+  "era": "edo",
+  "edition": "original",
+  "fragment": "none",
+  "weather": {
+   "clear": 1.0
+  },
+  "weather_null_reason": null,
+  "wind": 0.0,
+  "snow_ground": 0.0,
+  "time_of_day": {
+   "day": 0.8,
+   "dusk": 0.2
+  },
+  "time_null_reason": null,
+  "time_source": "image",
+  "moon": false,
+  "season": null,
+  "season_null_reason": "no_cue",
+  "season_source": "none",
+  "seasonal_markers": [],
+  "environment": {
+   "settlement": {
+    "city": 1.0
+   },
+   "water": {
+    "river": 1.0
+   },
+   "terrain": {
+    "flat": 1.0
+   },
+   "flags": []
+  },
+  "environment_null_reason": null,
+  "place": {
+   "name": "London",
+   "lat": 51.505,
+   "lon": -0.08,
+   "precision_km": 5
+  },
+  "fuji": false,
+  "crop": [
+   0.008,
+   0.045,
+   0.98,
+   0.93
+  ],
+  "crop_shape": "rect",
+  "crop_note": "auto-detected sheet edge or hand-set picture edge, checked on review sheet",
+  "fading": false,
+  "palette": [
+   "#a19f8c",
+   "#836d6d",
+   "#c0bda5"
+  ],
+  "confidence": {
+   "weather": 0.85,
+   "time_of_day": 0.6,
+   "season": 0.4,
+   "environment": 0.8
+  },
+  "evidence": "A great bridge with lantern towers over the Thames, crowds and carriages; clear sky, pink horizon. Complete triptych.",
+  "taxonomy_friction": "none"
+ }
+]

@@ -377,3 +377,23 @@ Hand-picked from Minneapolis and the Rijksmuseum with hot-spring towns first, th
 Ranking checks (top 8 over 5 weather types × 4 times of day × 3 winter dates): near Yuzawa the new prints take 17% of the places and the mean weather match rises from 0.895 to 0.902; in Tokyo they take 3% (0.887 → 0.889), as most show mountains.
 
 → **584 prints**.
+
+## Round 11: places outside Japan
+
+Hand-picked views of other countries (`harvest_round11.py`, tags in `tags_r11_batch0.json`): 47 tagged, all added. Mostly shin hanga (Yoshida Hiroshi, Charles W. Bartlett, Bertha Lum), plus eleven Edo and early Meiji views of the West, several of them imagined.
+
+- **Sources.** Minneapolis gave 12, the Rijksmuseum none worth adding. Two sources are new: the Cleveland Museum of Art (5 Bartletts, CC0) and Wikimedia Commons (30), which holds scans from the Metropolitan Museum, the Library of Congress, the Swiss National Library and others. The Met's own API was switched off (410) and the Library of Congress refuses scripts (403).
+- **Commons images** come only in fixed widths (960, 1280, 1920 px …) and only below the scan's own width. Its API answers 429 to parallel requests: ask one at a time.
+- **Rights:** artists who died by 1955 only. Elizabeth Keith and Urushibara's prints after Frank Brangwyn (Bruges, the Loire) are left out: Keith and Brangwyn died in 1956. Bartlett's "Hour of Prayer" is left out because its scan has no named source.
+- Yoshida's "New York" is left out: the picture is so small on the sheet that the 800 px image is blurry once cropped.
+
+| Top 8 over 5 weather types × 4 times of day × 2 dates | New prints | Views of the place | Weather match |
+|---|---|---|---|
+| Agra | 25% | 26% | 0.834 → 0.824 |
+| Honolulu | 23% | 15% | 0.838 → 0.833 |
+| Amritsar | 22% | 13% | 0.839 → 0.836 |
+| London, Paris, Venice | 16–17% | 6–8% | 0.838 → 0.837–0.841 |
+| Singapore, Rome, Athens, Yangon, San Francisco | 13–14% | 3–5% | 0.838–0.839 → 0.836–0.840 |
+| Tokyo | 4% | – | 0.825 → 0.827 |
+
+→ **631 prints**.

@@ -48899,5 +48899,3823 @@
    "fuji": true,
    "evidence": "Clear morning after snowfall; women in a tea house look over white roofs to Fuji."
   }
+ },
+ {
+  "id": "mia-58679",
+  "design_id": "yoshida-hiroshi-self-published-hokuryo",
+  "title": "Hokuryō, the Northern Mausoleum at Shenyang",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1937",
+  "series": "Untitled series known as Korea and Manchuria",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/58679",
+  "image_url": "https://img.artsmia.org/web_objects_cache/058000/600/70/58679/mia_7007085_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   7102,
+   4739
+  ],
+  "crop": [
+   0.052,
+   0.075,
+   0.872,
+   0.859
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#9f816d",
+   "#926552",
+   "#b9a591"
+  ],
+  "colors": {
+   "paper": "#d0bfad",
+   "accent_light": "#a15f49",
+   "accent_dark": "#b37056",
+   "palette": [
+    "#8b7767",
+    "#ab9986",
+    "#d0bfad",
+    "#7a695a",
+    "#c5b4a2",
+    "#d2c2af"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.6,
+    "cloudy": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 0.6,
+     "rural": 0.4
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 0.8,
+     "hilly": 0.2
+    },
+    "flags": [
+     "temple_shrine"
+    ]
+   },
+   "place": {
+    "name": "Northern Mausoleum (Beiling), Shenyang",
+    "lat": 41.851,
+    "lon": 123.427,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Red gate hall with a tiled roof in even daylight; soft grey sky with a bluish bank of cloud low down."
+  }
+ },
+ {
+  "id": "mia-82893",
+  "design_id": "yoshida-hiroshi-self-published-the-acropolis-ruins-at-night",
+  "title": "The Acropolis Ruins at Night",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1925",
+  "series": "Untitled series known as Europe",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/82893",
+  "image_url": "https://img.artsmia.org/web_objects_cache/082000/800/90/82893/mia_7007134_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   7383,
+   4790
+  ],
+  "crop": [
+   0.048,
+   0.081,
+   0.834,
+   0.871
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#3b606c",
+   "#4f7672",
+   "#3d5257"
+  ],
+  "colors": {
+   "paper": "#859c94",
+   "accent_light": "#225475",
+   "accent_dark": "#59827c",
+   "palette": [
+    "#3a5157",
+    "#225475",
+    "#476c6a",
+    "#59827c",
+    "#356178",
+    "#353e41"
+   ],
+   "paper_source": "tagger fallback"
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "night": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "city": 0.6,
+     "wild": 0.4
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "hilly": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Acropolis, Athens",
+    "lat": 37.9715,
+    "lon": 23.7267,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "The Parthenon pale green in the dark, points of light in the city below, deep blue cloudless sky."
+  }
+ },
+ {
+  "id": "mia-83104",
+  "design_id": "yoshida-hiroshi-self-published-the-palace-of-udaipur",
+  "title": "The Palace of Udaipur",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1931",
+  "series": "Untitled series known as India and Southeast Asia",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/83104",
+  "image_url": "https://img.artsmia.org/web_objects_cache/083000/100/00/83104/mia_7007154_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4841,
+   7034
+  ],
+  "crop": [
+   0.099,
+   0.072,
+   0.843,
+   0.884
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#94877b",
+   "#aca18d",
+   "#7a7168"
+  ],
+  "colors": {
+   "paper": "#cbc0a5",
+   "accent_light": "#846f65",
+   "accent_dark": "#846f65",
+   "palette": [
+    "#93897f",
+    "#85796f",
+    "#cbc0a5",
+    "#d4c5a8",
+    "#b5a08a",
+    "#887f75"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.8,
+    "dusk": 0.2
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 0.7,
+     "city": 0.3
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "hilly": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "City Palace, Udaipur",
+    "lat": 24.576,
+    "lon": 73.683,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Through a shaded arch, sunlit palace walls over still water; clear pale yellow sky, leaf shadows on the stone."
+  }
+ },
+ {
+  "id": "mia-83091",
+  "design_id": "yoshida-hiroshi-self-published-the-outskirts-of-agra-no-3",
+  "title": "The Outskirts of Agra",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1932",
+  "series": "Untitled series known as India and Southeast Asia",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/83091",
+  "image_url": "https://img.artsmia.org/web_objects_cache/083000/000/90/83091/mia_7007158_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   7187,
+   4960
+  ],
+  "crop": [
+   0.058,
+   0.116,
+   0.868,
+   0.825
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#baa692",
+   "#c0ae99",
+   "#c0b5a1"
+  ],
+  "colors": {
+   "paper": "#bdb5a1",
+   "accent_light": "#8e6e64",
+   "accent_dark": "#bd947e",
+   "palette": [
+    "#bdb5a1",
+    "#bfad98",
+    "#c8b8a2",
+    "#bba794",
+    "#b4a18f",
+    "#b8a592"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.6,
+    "dawn": 0.4
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 0.6,
+     "rural": 0.4
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Taj Mahal, Agra",
+    "lat": 27.175,
+    "lon": 78.042,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "The Taj in low, rosy light across the broad sand of the Yamuna; clear sky with a warm horizon."
+  }
+ },
+ {
+  "id": "mia-83097",
+  "design_id": "yoshida-hiroshi-self-published-singapore",
+  "title": "Singapore",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1931",
+  "series": "Untitled series known as India and Southeast Asia",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/83097",
+  "image_url": "https://img.artsmia.org/web_objects_cache/083000/000/90/83097/mia_7007152_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4790,
+   7000
+  ],
+  "crop": [
+   0.09,
+   0.058,
+   0.854,
+   0.892
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#90836b",
+   "#756858",
+   "#aea183"
+  ],
+  "colors": {
+   "paper": "#d7c6ad",
+   "accent_light": "#7e6357",
+   "accent_dark": "#a48773",
+   "palette": [
+    "#93856d",
+    "#696c53",
+    "#d7c6ad",
+    "#bdae91",
+    "#c3bca7",
+    "#9f9679"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.7,
+    "cloudy": 0.3
+   },
+   "wind": 0.1,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 0.5,
+     "town": 0.5
+    },
+    "water": {
+     "sea": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Singapore",
+    "lat": 1.29,
+    "lon": 103.85,
+    "precision_km": 10
+   },
+   "fuji": false,
+   "evidence": "Coconut palms and a stilt house by the sea; light cloud in a pale sky, sharp shadows. Tropical, so no season."
+  }
+ },
+ {
+  "id": "mia-117512",
+  "design_id": "yoshida-hiroshi-self-published-daedong-gate",
+  "title": "Daedong Gate",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1937",
+  "series": "Untitled series known as Korea and Manchuria",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/117512",
+  "image_url": "https://img.artsmia.org/web_objects_cache/117000/500/10/117512/mia_7007087_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   7204,
+   4756
+  ],
+  "crop": [
+   0.055,
+   0.083,
+   0.865,
+   0.854
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#958075",
+   "#79635a",
+   "#baa999"
+  ],
+  "colors": {
+   "paper": "#bfab9a",
+   "accent_light": "#765952",
+   "accent_dark": "#987d73",
+   "palette": [
+    "#987d73",
+    "#bfab9a",
+    "#b4a396",
+    "#d6c3aa",
+    "#927a72",
+    "#a18778"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.8,
+    "cloudy": 0.2
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 0.7,
+    "dawn": 0.3
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 0.7,
+     "city": 0.3
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "hilly": 0.7,
+     "flat": 0.3
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Taedong Gate, Pyongyang",
+    "lat": 39.019,
+    "lon": 125.755,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Violet-rose sky, brighter near the horizon, over the gate and the river where women do the washing."
+  }
+ },
+ {
+  "id": "mia-62371",
+  "design_id": "yoshida-hiroshi-self-published-caravan-from-afghanistan-on-a",
+  "title": "Caravan from Afghanistan on a Moonlit Night",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1932",
+  "series": "Untitled series known as India and Southeast Asia",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/62371",
+  "image_url": "https://img.artsmia.org/web_objects_cache/062000/300/70/62371/mia_7007159_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   6830,
+   4756
+  ],
+  "crop": [
+   0.048,
+   0.079,
+   0.91,
+   0.866
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#72857a",
+   "#676559",
+   "#70796d"
+  ],
+  "colors": {
+   "paper": "#9ca699",
+   "accent_light": "#6f887d",
+   "accent_dark": "#6f887d",
+   "palette": [
+    "#6f887d",
+    "#738a7f",
+    "#656256",
+    "#738479",
+    "#778579",
+    "#737f73"
+   ],
+   "paper_source": "tagger fallback"
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "night": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 0.8,
+     "hilly": 0.2
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Camels and drivers in one blue-green tone with a few stars; the moon itself is not shown."
+  }
+ },
+ {
+  "id": "mia-83111",
+  "design_id": "yoshida-hiroshi-self-published-caravan-from-afganistan",
+  "title": "Caravan from Afghanistan",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1932",
+  "series": "Untitled series known as India and Southeast Asia",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/83111",
+  "image_url": "https://img.artsmia.org/web_objects_cache/083000/100/10/83111/mia_7007160_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   7170,
+   4977
+  ],
+  "crop": [
+   0.052,
+   0.12,
+   0.869,
+   0.826
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#946d4f",
+   "#b99573",
+   "#ceb48f"
+  ],
+  "colors": {
+   "paper": "#ceaf88",
+   "accent_light": "#926545",
+   "accent_dark": "#926545",
+   "palette": [
+    "#ceaf88",
+    "#d3c4a5",
+    "#d7c8aa",
+    "#cac3a7",
+    "#c7a382",
+    "#926545"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 0.7,
+     "hilly": 0.3
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Loaded camels in strong light on a stony plain, short shadows, cloudless pale sky."
+  }
+ },
+ {
+  "id": "mia-83098",
+  "design_id": "yoshida-hiroshi-self-published-kailasa-temple-at-ellora",
+  "title": "Kailasa Temple at Ellora",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1931",
+  "series": "Untitled series known as India and Southeast Asia",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/83098",
+  "image_url": "https://img.artsmia.org/web_objects_cache/083000/000/90/83098/mia_7007156_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4790,
+   7136
+  ],
+  "crop": [
+   0.085,
+   0.076,
+   0.853,
+   0.88
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#7e6c69",
+   "#b39884",
+   "#594848"
+  ],
+  "colors": {
+   "paper": "#ba997d",
+   "accent_light": "#907365",
+   "accent_dark": "#a78775",
+   "palette": [
+    "#918280",
+    "#604e4d",
+    "#ba997d",
+    "#74584f",
+    "#746a6f",
+    "#564747"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 0.6,
+     "town": 0.4
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "hilly": 0.5,
+     "mountain": 0.5
+    },
+    "flags": [
+     "temple_shrine"
+    ]
+   },
+   "place": {
+    "name": "Kailasa Temple, Ellora",
+    "lat": 20.0239,
+    "lon": 75.1793,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Bright sun falls into the rock-cut court between deep violet shadows; hardly any sky."
+  }
+ },
+ {
+  "id": "mia-83120",
+  "design_id": "yoshida-hiroshi-self-published-snake-charmers",
+  "title": "Snake Charmers",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1932",
+  "series": "Untitled series known as India and Southeast Asia",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/83120",
+  "image_url": "https://img.artsmia.org/web_objects_cache/083000/100/20/83120/mia_7007157_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   7126,
+   4994
+  ],
+  "crop": [
+   0.048,
+   0.127,
+   0.88,
+   0.82
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#956f58",
+   "#a0957d",
+   "#726253"
+  ],
+  "colors": {
+   "paper": "#caae85",
+   "accent_light": "#966c4e",
+   "accent_dark": "#966c4e",
+   "palette": [
+    "#8b7b68",
+    "#caae85",
+    "#966c4e",
+    "#6d5b4b",
+    "#deceb2",
+    "#898d7d"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "city": 0.5,
+     "town": 0.5
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "A crowd watches snake charmers; dappled sunlight on the wall and strong shadows."
+  }
+ },
+ {
+  "id": "mia-117513",
+  "design_id": "yoshida-hiroshi-self-published-changgyong-palace",
+  "title": "Changgyong Palace",
+  "artist": "Yoshida Hiroshi (self-published)",
+  "date": "1937",
+  "series": "Untitled series known as Korea and Manchuria",
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/117513",
+  "image_url": "https://img.artsmia.org/web_objects_cache/117000/500/10/117513/mia_7007086_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   7238,
+   4654
+  ],
+  "crop": [
+   0.065,
+   0.07,
+   0.858,
+   0.868
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#68443d",
+   "#734740",
+   "#785449"
+  ],
+  "colors": {
+   "paper": "#bfa47b",
+   "accent_light": "#7d5146",
+   "accent_dark": "#856559",
+   "palette": [
+    "#856559",
+    "#6d443d",
+    "#bfa47b",
+    "#7d5146",
+    "#7c6259",
+    "#6e4a41"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "spring": 0.8,
+    "summer": 0.2
+   },
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "city": 0.8,
+     "town": 0.2
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": [
+     "garden_park"
+    ]
+   },
+   "place": {
+    "name": "Changgyeong Palace, Seoul",
+    "lat": 37.579,
+    "lon": 126.995,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Dark red hall with an open door on fresh green and pink trees in sunlight, so spring."
+  }
+ },
+ {
+  "id": "mia-37797",
+  "design_id": "charles-william-bartlett-taj-mahal-twilight",
+  "title": "Taj Mahal, Twilight",
+  "artist": "Charles W. Bartlett",
+  "date": "1916",
+  "series": null,
+  "source": "Minneapolis Institute of Art",
+  "rights": "Public Domain",
+  "object_url": "https://collections.artsmia.org/art/37797",
+  "image_url": "https://img.artsmia.org/web_objects_cache/037000/700/90/37797/mia_6017131_800.jpg",
+  "local_image": null,
+  "pixel_size": [
+   9205,
+   6599
+  ],
+  "crop": [
+   0.045,
+   0.071,
+   0.912,
+   0.869
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#446a73",
+   "#786852",
+   "#a28b66"
+  ],
+  "colors": {
+   "paper": "#bba98c",
+   "accent_light": "#9a6c4f",
+   "accent_dark": "#c9a276",
+   "palette": [
+    "#4a737a",
+    "#7e664c",
+    "#899375",
+    "#c9a276",
+    "#416772",
+    "#6f8778"
+   ],
+   "paper_source": "tagger fallback"
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 0.7,
+    "night": 0.3
+   },
+   "moon": true,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 0.5,
+     "rural": 0.5
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "flat": 0.7,
+     "hilly": 0.3
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Taj Mahal, Agra",
+    "lat": 27.175,
+    "lon": 78.042,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "Full moon and its glitter on the Yamuna, orange glow at the horizon, deep blue above."
+  }
+ },
+ {
+  "id": "cma-1940.828",
+  "design_id": "charles-w-bartlett-agra",
+  "title": "Agra",
+  "artist": "Charles W. Bartlett",
+  "date": "1916",
+  "series": null,
+  "source": "Cleveland Museum of Art",
+  "rights": "CC0",
+  "object_url": "https://clevelandart.org/art/1940.828",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1940.828/1940.828_web.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1228,
+   893
+  ],
+  "crop": [
+   0.003,
+   0.003,
+   0.994,
+   0.994
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#3d5b5f",
+   "#606d62",
+   "#1e4355"
+  ],
+  "colors": {
+   "paper": "#90968a",
+   "accent_light": "#1a4254",
+   "accent_dark": "#979d7d",
+   "palette": [
+    "#686f5f",
+    "#979d7d",
+    "#929778",
+    "#345e68",
+    "#626a5b",
+    "#727563"
+   ],
+   "paper_source": "tagger fallback"
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "night": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 0.5,
+     "town": 0.5
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "hilly": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Agra",
+    "lat": 27.17,
+    "lon": 78.04,
+    "precision_km": 3
+   },
+   "fuji": false,
+   "evidence": "A camel caravan under a dark blue sky; pale moonlit sand and domes, the moon not shown."
+  }
+ },
+ {
+  "id": "cma-1940.829",
+  "design_id": "charles-w-bartlett-udaipur",
+  "title": "Udaipur",
+  "artist": "Charles W. Bartlett",
+  "date": "1916",
+  "series": null,
+  "source": "Cleveland Museum of Art",
+  "rights": "CC0",
+  "object_url": "https://clevelandart.org/art/1940.829",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1940.829/1940.829_web.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1204,
+   893
+  ],
+  "crop": [
+   0.003,
+   0.003,
+   0.994,
+   0.994
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#b4a57e",
+   "#667160",
+   "#133f5b"
+  ],
+  "colors": {
+   "paper": "#d2b98b",
+   "accent_light": "#19526f",
+   "accent_dark": "#889175",
+   "palette": [
+    "#333b38",
+    "#19526f",
+    "#44483f",
+    "#475f58",
+    "#012f57",
+    "#d2b98b"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 0.5,
+    "day": 0.5
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 0.8,
+     "wild": 0.2
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "hilly": 0.7,
+     "mountain": 0.3
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Lake Pichola, Udaipur",
+    "lat": 24.572,
+    "lon": 73.679,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "Warm light on the garden wall and a figure in red in a kiosk above deep blue water."
+  }
+ },
+ {
+  "id": "cma-1940.830",
+  "design_id": "charles-w-bartlett-taj-mahal-agra",
+  "title": "The Taj Mahal, Agra",
+  "artist": "Charles W. Bartlett",
+  "date": "1916",
+  "series": null,
+  "source": "Cleveland Museum of Art",
+  "rights": "CC0",
+  "object_url": "https://clevelandart.org/art/1940.830",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1940.830/1940.830_web.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1263,
+   880
+  ],
+  "crop": [
+   0.003,
+   0.003,
+   0.994,
+   0.994
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#3c4742",
+   "#6d8a85",
+   "#576d67"
+  ],
+  "colors": {
+   "paper": "#98a9a0",
+   "accent_light": "#578189",
+   "accent_dark": "#578189",
+   "palette": [
+    "#a4a28a",
+    "#578189",
+    "#475046",
+    "#39423c",
+    "#868d79",
+    "#7e998f"
+   ],
+   "paper_source": "tagger fallback"
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 0.5,
+    "night": 0.5
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 0.7,
+     "city": 0.3
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": [
+     "garden_park"
+    ]
+   },
+   "place": {
+    "name": "Taj Mahal garden, Agra",
+    "lat": 27.173,
+    "lon": 78.0421,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "The dome stands pale against a green-blue darkening sky; cypresses in shadow beside the canal."
+  }
+ },
+ {
+  "id": "cma-1940.831",
+  "design_id": "charles-w-bartlett-taj-mahal",
+  "title": "The Taj Mahal from across the Yamuna",
+  "artist": "Charles W. Bartlett",
+  "date": "1916",
+  "series": null,
+  "source": "Cleveland Museum of Art",
+  "rights": "CC0",
+  "object_url": "https://clevelandart.org/art/1940.831",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1940.831/1940.831_web.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1263,
+   870
+  ],
+  "crop": [
+   0.003,
+   0.003,
+   0.994,
+   0.994
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#c0bcaa",
+   "#c8c4b1",
+   "#b3ad9b"
+  ],
+  "colors": {
+   "paper": "#c3b291",
+   "accent_light": "#a4a095",
+   "accent_dark": "#a4a095",
+   "palette": [
+    "#c3b291",
+    "#d1cbb9",
+    "#cabc9e",
+    "#cbc8b6",
+    "#aeb2a9",
+    "#bbbcb1"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.6,
+    "mist": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dawn": 0.6,
+    "day": 0.4
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 0.5,
+     "rural": 0.5
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Taj Mahal, Agra",
+    "lat": 27.175,
+    "lon": 78.042,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "Everything pale and hazy, the Taj faint across mirror-still water; early light is likely."
+  }
+ },
+ {
+  "id": "cma-1940.832",
+  "design_id": "charles-w-bartlett-dal-lake-kashmir",
+  "title": "Dal Lake, Kashmir",
+  "artist": "Charles W. Bartlett",
+  "date": "1916",
+  "series": null,
+  "source": "Cleveland Museum of Art",
+  "rights": "CC0",
+  "object_url": "https://clevelandart.org/art/1940.832",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1940.832/1940.832_web.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1263,
+   870
+  ],
+  "crop": [
+   0.003,
+   0.003,
+   0.994,
+   0.994
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#335d68",
+   "#4f6c6b",
+   "#8aa598"
+  ],
+  "colors": {
+   "paper": "#9eb19f",
+   "accent_light": "#356b7b",
+   "accent_dark": "#5d817e",
+   "palette": [
+    "#85a297",
+    "#426163",
+    "#4a7377",
+    "#9eb19f",
+    "#789287",
+    "#356b7b"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.6,
+    "mist": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dawn": 0.5,
+    "dusk": 0.5
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 0.6,
+     "rural": 0.4
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Dal Lake, Srinagar",
+    "lat": 34.11,
+    "lon": 74.87,
+    "precision_km": 4
+   },
+   "fuji": false,
+   "evidence": "Mist lies between the mountains and the lake; a pink peak catches low sun behind a passenger boat."
+  }
+ },
+ {
+  "id": "wmc-amritsar-entrance",
+  "design_id": "charles-w-bartlett-entrance-to-the-golden-temple-amritsar",
+  "title": "Entrance to the Golden Temple, Amritsar",
+  "artist": "Charles W. Bartlett",
+  "date": "c. 1919",
+  "series": null,
+  "source": "Wikimedia Commons",
+  "rights": "Public domain",
+  "object_url": "https://commons.wikimedia.org/wiki/File:%22The_Entrance_to_Golden_Temple._Amritsar%22,_by_Charles_William_Bartlett,_published_by_Shozaburo_Watanabe,_Tokyo,_ca.1919.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/%22The_Entrance_to_Golden_Temple._Amritsar%22%2C_by_Charles_William_Bartlett%2C_published_by_Shozaburo_Watanabe%2C_Tokyo%2C_ca.1919.jpg/960px-%22The_Entrance_to_Golden_Temple._Amritsar%22%2C_by_Charles_William_Bartlett%2C_published_by_Shozaburo_Watanabe%2C_Tokyo%2C_ca.1919.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2667,
+   1927
+  ],
+  "crop": [
+   0.035,
+   0.067,
+   0.935,
+   0.892
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#3b7666",
+   "#a9ae97",
+   "#86886f"
+  ],
+  "colors": {
+   "paper": "#c2bfa3",
+   "accent_light": "#48886d",
+   "accent_dark": "#48886d",
+   "palette": [
+    "#b5b8a1",
+    "#a9ab93",
+    "#c2bfa3",
+    "#9f9972",
+    "#e1dbb6",
+    "#48886d"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "city": 0.8,
+     "town": 0.2
+    },
+    "water": {
+     "none": 0.6,
+     "lake": 0.4
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": [
+     "temple_shrine"
+    ]
+   },
+   "place": {
+    "name": "Golden Temple, Amritsar",
+    "lat": 31.62,
+    "lon": 74.877,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Bright sun and tree shadows in a busy court, parasols up, blue sky between the leaves."
+  }
+ },
+ {
+  "id": "wmc-amritsar-golden-temple",
+  "design_id": "charles-w-bartlett-the-golden-temple-amritsar",
+  "title": "The Golden Temple, Amritsar",
+  "artist": "Charles W. Bartlett",
+  "date": "1925",
+  "series": null,
+  "source": "Wikimedia Commons",
+  "rights": "Public domain",
+  "object_url": "https://commons.wikimedia.org/wiki/File:%22The_Golden_Temple,_Amritsar%22,_by_Charles_William_Bartlett,_published_by_Shozaburo_Watanabe,_Tokyo,_1925.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/%22The_Golden_Temple%2C_Amritsar%22%2C_by_Charles_William_Bartlett%2C_published_by_Shozaburo_Watanabe%2C_Tokyo%2C_1925.jpg/960px-%22The_Golden_Temple%2C_Amritsar%22%2C_by_Charles_William_Bartlett%2C_published_by_Shozaburo_Watanabe%2C_Tokyo%2C_1925.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2658,
+   1815
+  ],
+  "crop": [
+   0.023,
+   0.04,
+   0.952,
+   0.924
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#42524f",
+   "#92ab8f",
+   "#877859"
+  ],
+  "colors": {
+   "paper": "#cab581",
+   "accent_light": "#468383",
+   "accent_dark": "#bea36f",
+   "palette": [
+    "#bfc79e",
+    "#a7905d",
+    "#4a3934",
+    "#a6a47b",
+    "#bea36f",
+    "#a8bd9b"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.7,
+    "dusk": 0.3
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "city": 1.0
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": [
+     "temple_shrine"
+    ]
+   },
+   "place": {
+    "name": "Golden Temple, Amritsar",
+    "lat": 31.62,
+    "lon": 74.877,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Long shadows of trees and seated visitors, the gilded temple shining across the pool, clear blue sky."
+  }
+ },
+ {
+  "id": "wmc-benares",
+  "design_id": "charles-w-bartlett-benares-early-morning",
+  "title": "Benares, Early Morning",
+  "artist": "Charles W. Bartlett",
+  "date": "1919",
+  "series": null,
+  "source": "Wikimedia Commons",
+  "rights": "Public domain",
+  "object_url": "https://commons.wikimedia.org/wiki/File:%27Benaras,_Early_Morning%27_by_Charles_Bartlett,_woodblock,_1919.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/%27Benaras%2C_Early_Morning%27_by_Charles_Bartlett%2C_woodblock%2C_1919.jpg/960px-%27Benaras%2C_Early_Morning%27_by_Charles_Bartlett%2C_woodblock%2C_1919.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1000,
+   706
+  ],
+  "crop": [
+   0.051,
+   0.075,
+   0.89,
+   0.864
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#cbac5e",
+   "#757275",
+   "#af9967"
+  ],
+  "colors": {
+   "paper": "#b6aa8d",
+   "accent_light": "#c59837",
+   "accent_dark": "#dcb85b",
+   "palette": [
+    "#dcb85b",
+    "#7d7f89",
+    "#d3aa4a",
+    "#c59837",
+    "#95928d",
+    "#d7b152"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dawn": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "rural": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 0.6,
+     "hilly": 0.4
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Varanasi",
+    "lat": 25.318,
+    "lon": 82.99,
+    "precision_km": 8
+   },
+   "fuji": false,
+   "evidence": "Ox carts on golden ground; violet-blue sky paling to cream at the horizon in the early morning."
+  }
+ },
+ {
+  "id": "wmc-surf-rider",
+  "design_id": "charles-w-bartlett-hawaii-the-surf-rider",
+  "title": "Hawaii, the Surf Rider",
+  "artist": "Charles W. Bartlett",
+  "date": "1921",
+  "series": null,
+  "source": "Honolulu Museum of Art, via Wikimedia Commons",
+  "rights": "Public domain",
+  "object_url": "https://commons.wikimedia.org/wiki/File:%27Hawaii,_The_Surf_Rider%27,_woodblock_print_by_Charles_W._Bartlett,_1921,_Honolulu_Academy_of_Arts.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/%27Hawaii%2C_The_Surf_Rider%27%2C_woodblock_print_by_Charles_W._Bartlett%2C_1921%2C_Honolulu_Academy_of_Arts.jpg/960px-%27Hawaii%2C_The_Surf_Rider%27%2C_woodblock_print_by_Charles_W._Bartlett%2C_1921%2C_Honolulu_Academy_of_Arts.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1438,
+   1015
+  ],
+  "crop": [
+   0.009,
+   0.018,
+   0.981,
+   0.95
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#c5ca8f",
+   "#4b5264",
+   "#889b88"
+  ],
+  "colors": {
+   "paper": "#f2e5ab",
+   "accent_light": "#4d6072",
+   "accent_dark": "#d5d08f",
+   "palette": [
+    "#647e83",
+    "#c8cd90",
+    "#f2e5ab",
+    "#f9edb0",
+    "#4d6072",
+    "#444b62"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 0.6,
+    "cloudy": 0.4
+   },
+   "wind": 0.3,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.5,
+    "dusk": 0.5
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "sea": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Waikiki, Honolulu",
+    "lat": 21.276,
+    "lon": -157.83,
+    "precision_km": 3
+   },
+   "fuji": false,
+   "evidence": "A surfer dark against a halo of low sun and spray; yellow cumulus on the horizon, breaking wave."
+  }
+ },
+ {
+  "id": "wmc-ming-tombs",
+  "design_id": "charles-w-bartlett-peking-gateway-to-the-ming-tombs",
+  "title": "Peking, Gateway to the Ming Tombs",
+  "artist": "Charles W. Bartlett",
+  "date": "c. 1919",
+  "series": null,
+  "source": "Library of Congress, via Wikimedia Commons",
+  "rights": "Public domain",
+  "object_url": "https://commons.wikimedia.org/wiki/File:%27Peking._Gateway_to_Ming_Tombs%27_by_Charles_Bartlett,_c.1919,_woodblock.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/%27Peking._Gateway_to_Ming_Tombs%27_by_Charles_Bartlett%2C_c.1919%2C_woodblock.jpg/960px-%27Peking._Gateway_to_Ming_Tombs%27_by_Charles_Bartlett%2C_c.1919%2C_woodblock.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1316,
+   948
+  ],
+  "crop": [
+   0.025,
+   0.035,
+   0.957,
+   0.928
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#a78f57",
+   "#756144",
+   "#897a4f"
+  ],
+  "colors": {
+   "paper": "#beac82",
+   "accent_light": "#ab8b50",
+   "accent_dark": "#e4c282",
+   "palette": [
+    "#5c7c4a",
+    "#7f6243",
+    "#aa915a",
+    "#c0a668",
+    "#a08052",
+    "#ab8b50"
+   ],
+   "paper_source": "tagger fallback"
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.5,
+    "cloudy": 0.5
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 0.8,
+    "dawn": 0.2
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 0.5,
+     "rural": 0.5
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 0.6,
+     "mountain": 0.4
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Ming Tombs, Beijing",
+    "lat": 40.249,
+    "lon": 116.216,
+    "precision_km": 3
+   },
+   "fuji": false,
+   "evidence": "Orange glow through the arches under a dull brown, streaked sky; camels pass the gateway."
+  }
+ },
+ {
+  "id": "wmc-udaipur-prayers",
+  "design_id": "charles-w-bartlett-prayers-at-sunset-udaipur",
+  "title": "Prayers at Sunset, Udaipur",
+  "artist": "Charles W. Bartlett",
+  "date": "1919",
+  "series": null,
+  "source": "Honolulu Museum of Art, via Wikimedia Commons",
+  "rights": "Public domain",
+  "object_url": "https://commons.wikimedia.org/wiki/File:%27Prayers_at_Sunset,_Udaipur,_India%27,_woodblock_print_by_Charles_W._Bartlett,_1919,_Honolulu_Academy_of_Arts.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/%27Prayers_at_Sunset%2C_Udaipur%2C_India%27%2C_woodblock_print_by_Charles_W._Bartlett%2C_1919%2C_Honolulu_Academy_of_Arts.jpg",
+  "local_image": null,
+  "pixel_size": [
+   956,
+   677
+  ],
+  "crop": [
+   0.029,
+   0.041,
+   0.944,
+   0.918
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#1a3f75",
+   "#6e838a",
+   "#9ca8a2"
+  ],
+  "colors": {
+   "paper": "#cfc5b1",
+   "accent_light": "#1b457d",
+   "accent_dark": "#5d89a3",
+   "palette": [
+    "#828074",
+    "#cfc5b1",
+    "#8cafb8",
+    "#d8d0b8",
+    "#ada18c",
+    "#1b457d"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 0.9,
+     "wild": 0.1
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "hilly": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Lake Pichola, Udaipur",
+    "lat": 24.576,
+    "lon": 73.68,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "White figures under a lakeside arcade; deep blue cloudless sky and long reflections."
+  }
+ },
+ {
+  "id": "wmc-sanchi",
+  "design_id": "yoshida-hiroshi-a-gate-to-the-stupa-of-sanchi",
+  "title": "A Gate to the Stupa of Sanchi",
+  "artist": "Yoshida Hiroshi",
+  "date": "1932",
+  "series": "India and Southeast Asia",
+  "source": "Tokyo Fuji Art Museum, via Wikimedia Commons",
+  "rights": "CC0",
+  "object_url": "https://commons.wikimedia.org/wiki/File:A_Gate_to_the_Stupa_of_Sanchi,_from_the_Series_%22India_and_Southeast_Asia%22._Hiroshi_Yoshida.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/A_Gate_to_the_Stupa_of_Sanchi%2C_from_the_Series_%22India_and_Southeast_Asia%22._Hiroshi_Yoshida.jpg",
+  "local_image": null,
+  "pixel_size": [
+   950,
+   1396
+  ],
+  "crop": [
+   0.044,
+   0.021,
+   0.922,
+   0.951
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#705348",
+   "#beb4a6",
+   "#a48a7a"
+  ],
+  "colors": {
+   "paper": "#bdc0b9",
+   "accent_light": "#5b372a",
+   "accent_dark": "#b08a72",
+   "palette": [
+    "#bdc0b9",
+    "#dac0a3",
+    "#89726b",
+    "#6c4d40",
+    "#dfcdb2",
+    "#d3b99d"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 0.5,
+     "rural": 0.5
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "hilly": 1.0
+    },
+    "flags": [
+     "temple_shrine"
+    ]
+   },
+   "place": {
+    "name": "Great Stupa, Sanchi",
+    "lat": 23.4795,
+    "lon": 77.7397,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Carved gateway in strong side light under a plain blue sky; pilgrims rest in the sun."
+  }
+ },
+ {
+  "id": "wmc-california-port",
+  "design_id": "utagawa-sadahide-sailing-from-a-california-port",
+  "title": "Sailing from a California Port",
+  "artist": "Utagawa Sadahide",
+  "date": "1862",
+  "series": null,
+  "source": "Metropolitan Museum of Art, via Wikimedia Commons",
+  "rights": "CC0",
+  "object_url": "https://commons.wikimedia.org/wiki/File:Amerika_Karuhorunia_Ko_shuppan_no_zu-Sailing_from_a_California_Port_MET_DP147676.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Amerika_Karuhorunia_Ko_shuppan_no_zu-Sailing_from_a_California_Port_MET_DP147676.jpg/1280px-Amerika_Karuhorunia_Ko_shuppan_no_zu-Sailing_from_a_California_Port_MET_DP147676.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4000,
+   1956
+  ],
+  "crop": [
+   0.011,
+   0.034,
+   0.974,
+   0.94
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#597478",
+   "#9aaea3",
+   "#92877e"
+  ],
+  "colors": {
+   "paper": "#e2d4b8",
+   "accent_light": "#5f969d",
+   "accent_dark": "#5f969d",
+   "palette": [
+    "#a69687",
+    "#88b2ad",
+    "#4f4e50",
+    "#e2d4b8",
+    "#dac6a9",
+    "#6ca5a8"
+   ]
+  },
+  "era": "edo",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.7,
+    "cloudy": 0.3
+   },
+   "wind": 0.5,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.7,
+    "dusk": 0.3
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "city": 0.6,
+     "town": 0.4
+    },
+    "water": {
+     "sea": 1.0
+    },
+    "terrain": {
+     "flat": 0.8,
+     "hilly": 0.2
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "San Francisco Bay (imagined)",
+    "lat": 37.8,
+    "lon": -122.41,
+    "precision_km": 100
+   },
+   "fuji": false,
+   "evidence": "Sails bellying over a choppy blue sea, steamer smoke, townspeople waving from the quay. Complete triptych."
+  }
+ },
+ {
+  "id": "wmc-america-prosperity",
+  "design_id": "utagawa-hiroshige-ii-the-prosperity-of-america",
+  "title": "The Prosperity of America",
+  "artist": "Utagawa Hiroshige II",
+  "date": "1861",
+  "series": null,
+  "source": "Library of Congress, via Wikimedia Commons",
+  "rights": "Public domain",
+  "object_url": "https://commons.wikimedia.org/wiki/File:Amerika_nigiwai_no_zu_LCCN2002700152.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Amerika_nigiwai_no_zu_LCCN2002700152.jpg/1280px-Amerika_nigiwai_no_zu_LCCN2002700152.jpg",
+  "local_image": null,
+  "pixel_size": [
+   3572,
+   4497
+  ],
+  "crop": [
+   0.16,
+   0.128,
+   0.65,
+   0.748
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#715c3e",
+   "#513623",
+   "#837d5f"
+  ],
+  "colors": {
+   "paper": "#a7a088",
+   "accent_light": "#b6853e",
+   "accent_dark": "#b6853e",
+   "palette": [
+    "#785b3b",
+    "#5d3820",
+    "#687b75",
+    "#63756e",
+    "#d5b27a",
+    "#e0bc83"
+   ],
+   "paper_source": "tagger fallback"
+  },
+  "era": "edo",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 0.6,
+    "cloudy": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 0.6,
+     "city": 0.4
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Bright clouds in a blue sky over gabled houses and strollers in a square; an invented American town."
+  }
+ },
+ {
+  "id": "wmc-point-lobos",
+  "design_id": "bertha-lum-point-lobos",
+  "title": "Point Lobos",
+  "artist": "Bertha Lum",
+  "date": "1920",
+  "series": null,
+  "source": "Library of Congress, via Wikimedia Commons",
+  "rights": "Public domain",
+  "object_url": "https://commons.wikimedia.org/wiki/File:Bertha_Boyntom_Lum,_Point_Lobos,_1920.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Bertha_Boyntom_Lum%2C_Point_Lobos%2C_1920.jpg/960px-Bertha_Boyntom_Lum%2C_Point_Lobos%2C_1920.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2429,
+   3726
+  ],
+  "crop": [
+   0.018,
+   0.012,
+   0.967,
+   0.962
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#aca27d",
+   "#33381f",
+   "#80795b"
+  ],
+  "colors": {
+   "paper": "#dacb9a",
+   "accent_light": "#676442",
+   "accent_dark": "#a4a487",
+   "palette": [
+    "#dacb9a",
+    "#a4a487",
+    "#273019",
+    "#8f7849",
+    "#b6a06f",
+    "#757d76"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.8,
+    "cloudy": 0.2
+   },
+   "wind": 0.4,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.6,
+    "dusk": 0.4
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "sea": 1.0
+    },
+    "terrain": {
+     "hilly": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Point Lobos, California",
+    "lat": 36.517,
+    "lon": -121.944,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "A wind-shaped cypress leans over pale crags; streaked sky, yellow light above the sea."
+  }
+ },
+ {
+  "id": "wmc-wetterhorn",
+  "design_id": "yoshida-hiroshi-the-wetterhorn",
+  "title": "The Wetterhorn",
+  "artist": "Yoshida Hiroshi",
+  "date": "1925",
+  "series": "Europe",
+  "source": "Swiss National Library, via Wikimedia Commons",
+  "rights": "Public domain",
+  "object_url": "https://commons.wikimedia.org/wiki/File:CH-NB_-_Grafiken_Orts-_und_Landschaftsansichten_-_GS-GRAF-ANSI-BE-343.tif",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/CH-NB_-_Grafiken_Orts-_und_Landschaftsansichten_-_GS-GRAF-ANSI-BE-343.tif/lossy-page1-960px-CH-NB_-_Grafiken_Orts-_und_Landschaftsansichten_-_GS-GRAF-ANSI-BE-343.tif.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2796,
+   4000
+  ],
+  "crop": [
+   0.067,
+   0.052,
+   0.89,
+   0.907
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#e5e2d5",
+   "#9fa4b3",
+   "#d0cbbb"
+  ],
+  "colors": {
+   "paper": "#e9e3d5",
+   "accent_light": "#7a7476",
+   "accent_dark": "#8b93ad",
+   "palette": [
+    "#e9e3d5",
+    "#8b93ad",
+    "#a3a8ba",
+    "#d6ddd6",
+    "#c2bfba",
+    "#e6dfce"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.6,
+    "cloudy": 0.4
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": {
+    "spring": 0.7,
+    "summer": 0.3
+   },
+   "seasonal_markers": [
+    "lingering_snow"
+   ],
+   "environment": {
+    "settlement": {
+     "rural": 0.6,
+     "wild": 0.4
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Wetterhorn, Grindelwald",
+    "lat": 46.639,
+    "lon": 8.1,
+    "precision_km": 6
+   },
+   "fuji": false,
+   "evidence": "A tree in white blossom below the snow-streaked mountain and its glacier; pinkish clouds in a blue sky."
+  }
+ },
+ {
+  "id": "wmc-lugano",
+  "design_id": "yoshida-hiroshi-the-town-of-lugano",
+  "title": "The Town of Lugano",
+  "artist": "Yoshida Hiroshi",
+  "date": "1925",
+  "series": "Europe",
+  "source": "Swiss National Library, via Wikimedia Commons",
+  "rights": "Public domain",
+  "object_url": "https://commons.wikimedia.org/wiki/File:CH-NB_-_Grafiken_Orts-_und_Landschaftsansichten_-_GS-GRAF-ANSI-TI-57.tif",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/CH-NB_-_Grafiken_Orts-_und_Landschaftsansichten_-_GS-GRAF-ANSI-TI-57.tif/lossy-page1-960px-CH-NB_-_Grafiken_Orts-_und_Landschaftsansichten_-_GS-GRAF-ANSI-TI-57.tif.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4000,
+   2742
+  ],
+  "crop": [
+   0.04,
+   0.056,
+   0.92,
+   0.902
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#584846",
+   "#a09d92",
+   "#977b6d"
+  ],
+  "colors": {
+   "paper": "#97a9a7",
+   "accent_light": "#80544b",
+   "accent_dark": "#ad705a",
+   "palette": [
+    "#97a9a7",
+    "#574d4c",
+    "#969f9b",
+    "#be9d83",
+    "#ad705a",
+    "#cfc4ac"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.8,
+    "mist": 0.2
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 1.0
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Lugano",
+    "lat": 46.005,
+    "lon": 8.951,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Sunlit red roofs stepping down to the blue lake; hazy grey-blue mountains fill the background."
+  }
+ },
+ {
+  "id": "wmc-ceylon",
+  "design_id": "charles-w-bartlett-ceylon-catamarans-in-a-twilight-breeze",
+  "title": "Ceylon, Catamarans in a Twilight Breeze",
+  "artist": "Charles W. Bartlett",
+  "date": "1916",
+  "series": null,
+  "source": "Wikimedia Commons",
+  "rights": "Public domain",
+  "object_url": "https://commons.wikimedia.org/wiki/File:Ceylon_(Catamarans_in_a_Twilight_Breeze)_by_Charles_W._Bartlett,_1916,_woodblock.JPG",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Ceylon_%28Catamarans_in_a_Twilight_Breeze%29_by_Charles_W._Bartlett%2C_1916%2C_woodblock.JPG/960px-Ceylon_%28Catamarans_in_a_Twilight_Breeze%29_by_Charles_W._Bartlett%2C_1916%2C_woodblock.JPG",
+  "local_image": null,
+  "pixel_size": [
+   1146,
+   800
+  ],
+  "crop": [
+   0.018,
+   0.025,
+   0.966,
+   0.951
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#182232",
+   "#9d805e",
+   "#5d5249"
+  ],
+  "colors": {
+   "paper": "#b8a287",
+   "accent_light": "#122540",
+   "accent_dark": "#cca36e",
+   "palette": [
+    "#0e1c36",
+    "#6d5a4b",
+    "#122540",
+    "#cca36e",
+    "#c49b68",
+    "#977e5f"
+   ],
+   "paper_source": "tagger fallback"
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.9,
+    "cloudy": 0.1
+   },
+   "wind": 0.1,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 0.7,
+     "rural": 0.3
+    },
+    "water": {
+     "sea": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Sri Lanka",
+    "lat": 6.93,
+    "lon": 79.84,
+    "precision_km": 100
+   },
+   "fuji": false,
+   "evidence": "The sun sinks red behind outrigger boats with filled sails; palms dark against an orange sky."
+  }
+ },
+ {
+  "id": "wmc-rangoon",
+  "design_id": "yoshida-hiroshi-the-golden-pagoda-in-rangoon",
+  "title": "The Golden Pagoda in Rangoon",
+  "artist": "Yoshida Hiroshi",
+  "date": "1932",
+  "series": "India and Southeast Asia",
+  "source": "Hood Museum of Art, via Wikimedia Commons",
+  "rights": "Public domain",
+  "object_url": "https://commons.wikimedia.org/wiki/File:Golden_Pagoda_in_Rangoon,_by_Yoshida_Hiroshi,_1932,_from_the_Hood_Museum_of_Art_-_162.13.14759.tif",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Golden_Pagoda_in_Rangoon%2C_by_Yoshida_Hiroshi%2C_1932%2C_from_the_Hood_Museum_of_Art_-_162.13.14759.tif/lossy-page1-960px-Golden_Pagoda_in_Rangoon%2C_by_Yoshida_Hiroshi%2C_1932%2C_from_the_Hood_Museum_of_Art_-_162.13.14759.tif.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4163,
+   2813
+  ],
+  "crop": [
+   0.042,
+   0.068,
+   0.906,
+   0.875
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#956842",
+   "#565047",
+   "#cab39c"
+  ],
+  "colors": {
+   "paper": "#c8b29c",
+   "accent_light": "#ab6f46",
+   "accent_dark": "#ab6f46",
+   "palette": [
+    "#c8b29c",
+    "#ab6f46",
+    "#ccb79e",
+    "#5e5447",
+    "#8d6f48",
+    "#b58454"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 0.7,
+    "day": 0.3
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "city": 0.5,
+     "rural": 0.5
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "flat": 0.7,
+     "hilly": 0.3
+    },
+    "flags": [
+     "temple_shrine"
+    ]
+   },
+   "place": {
+    "name": "Shwedagon Pagoda, Yangon",
+    "lat": 16.798,
+    "lon": 96.15,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Low orange light on the pagoda and trees while the foreground lies in shadow; buffalo by the pond."
+  }
+ },
+ {
+  "id": "wmc-amritsar-yoshida",
+  "design_id": "yoshida-hiroshi-the-golden-temple-in-amritsar",
+  "title": "The Golden Temple in Amritsar",
+  "artist": "Yoshida Hiroshi",
+  "date": "1931",
+  "series": "India and Southeast Asia",
+  "source": "Wikimedia Commons",
+  "rights": "Public domain",
+  "object_url": "https://commons.wikimedia.org/wiki/File:Golden_Temple_in_Amritsar,_by_Yoshida_Hiroshi,_1931.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Golden_Temple_in_Amritsar%2C_by_Yoshida_Hiroshi%2C_1931.jpg/960px-Golden_Temple_in_Amritsar%2C_by_Yoshida_Hiroshi%2C_1931.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1600,
+   1103
+  ],
+  "crop": [
+   0.037,
+   0.081,
+   0.912,
+   0.878
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#b5957d",
+   "#917465",
+   "#c4a78f"
+  ],
+  "colors": {
+   "paper": "#c8a890",
+   "accent_light": "#986b56",
+   "accent_dark": "#c4916e",
+   "palette": [
+    "#c8a890",
+    "#b8a697",
+    "#c7af98",
+    "#c4916e",
+    "#897d78",
+    "#b09683"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 0.5,
+    "day": 0.5
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "city": 1.0
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": [
+     "temple_shrine"
+    ]
+   },
+   "place": {
+    "name": "Golden Temple, Amritsar",
+    "lat": 31.62,
+    "lon": 74.877,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "The temple mirrored in completely still water under an even violet-pink sky."
+  }
+ },
+ {
+  "id": "wmc-hawaiian-fisherman",
+  "design_id": "charles-w-bartlett-hawaiian-fisherman",
+  "title": "Hawaiian Fisherman",
+  "artist": "Charles W. Bartlett",
+  "date": "1919",
+  "series": null,
+  "source": "Library of Congress, via Wikimedia Commons",
+  "rights": "Public domain",
+  "object_url": "https://commons.wikimedia.org/wiki/File:Hawaiian_fisherman_11594u.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Hawaiian_fisherman_11594u.jpg/960px-Hawaiian_fisherman_11594u.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4289,
+   2956
+  ],
+  "crop": [
+   0.004,
+   0.004,
+   0.992,
+   0.992
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#6d7671",
+   "#7d897e",
+   "#525959"
+  ],
+  "colors": {
+   "paper": "#a3a89c",
+   "accent_light": "#527678",
+   "accent_dark": "#6f8d87",
+   "palette": [
+    "#716355",
+    "#85877c",
+    "#a79b7c",
+    "#938c78",
+    "#677375",
+    "#7d7262"
+   ],
+   "paper_source": "tagger fallback"
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 0.4,
+    "cloudy": 0.6
+   },
+   "wind": 0.1,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 0.6,
+    "dawn": 0.4
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "sea": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Hawaii",
+    "lat": 21.3,
+    "lon": -157.8,
+    "precision_km": 100
+   },
+   "fuji": false,
+   "evidence": "Rows of grey-blue cloud with a yellow glow above the sea; a net fisher walks the foam's edge."
+  }
+ },
+ {
+  "id": "wmc-port-of-london",
+  "design_id": "utagawa-yoshitora-the-port-of-london-england",
+  "title": "The Port of London, England",
+  "artist": "Utagawa Yoshitora",
+  "date": "1862",
+  "series": "Famous Places from All Nations",
+  "source": "Metropolitan Museum of Art, via Wikimedia Commons",
+  "rights": "Public domain",
+  "object_url": "https://commons.wikimedia.org/wiki/File:Igirisu_Rondon_no_kaiko-The_Port_of_London_England_MET_DP148061.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Igirisu_Rondon_no_kaiko-The_Port_of_London_England_MET_DP148061.jpg/1280px-Igirisu_Rondon_no_kaiko-The_Port_of_London_England_MET_DP148061.jpg",
+  "local_image": null,
+  "pixel_size": [
+   4000,
+   2001
+  ],
+  "crop": [
+   0.024,
+   0.045,
+   0.945,
+   0.925
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#decfae",
+   "#637774",
+   "#8d8e7e"
+  ],
+  "colors": {
+   "paper": "#d6c9a8",
+   "accent_light": "#628c8b",
+   "accent_dark": "#9e6c63",
+   "palette": [
+    "#676d67",
+    "#7e8d7f",
+    "#857f73",
+    "#bec6ad",
+    "#d6c9a8",
+    "#628c8b"
+   ]
+  },
+  "era": "edo",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.7,
+    "dusk": 0.3
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "city": 1.0
+    },
+    "water": {
+     "sea": 0.5,
+     "river": 0.5
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "London",
+    "lat": 51.505,
+    "lon": -0.08,
+    "precision_km": 5
+   },
+   "fuji": false,
+   "evidence": "Ships and St Paul's across the water, carriages in front; clear sky with a red horizon. Complete triptych."
+  }
+ },
+ {
+  "id": "wmc-weihaiwei-junks",
+  "design_id": "bertha-lum-junks-weihaiwei",
+  "title": "Junks, Weihaiwei",
+  "artist": "Bertha Lum",
+  "date": "1922",
+  "series": null,
+  "source": "Library of Congress, via Wikimedia Commons",
+  "rights": "Public domain",
+  "object_url": "https://commons.wikimedia.org/wiki/File:Junks,_Wei-hai-wei,_China_-_signature-_Bertha_Lum_LCCN2002721198.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Junks%2C_Wei-hai-wei%2C_China_-_signature-_Bertha_Lum_LCCN2002721198.jpg",
+  "local_image": null,
+  "pixel_size": [
+   720,
+   1536
+  ],
+  "crop": [
+   0.093,
+   0.054,
+   0.825,
+   0.793
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#979172",
+   "#5d4627",
+   "#bcb991"
+  ],
+  "colors": {
+   "paper": "#ebecd9",
+   "accent_light": "#3b2110",
+   "accent_dark": "#dfddb4",
+   "palette": [
+    "#8c9485",
+    "#dfddb4",
+    "#ebecd9",
+    "#4e3114",
+    "#806a3e",
+    "#dedfc5"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "cloudy": 0.5,
+    "mist": 0.5
+   },
+   "wind": 0.1,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.8,
+    "dawn": 0.2
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "sea": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Weihai",
+    "lat": 37.51,
+    "lon": 122.12,
+    "precision_km": 5
+   },
+   "fuji": false,
+   "evidence": "Junks drift in a yellowish haze, their dark sails mirrored in swirling water."
+  }
+ },
+ {
+  "id": "wmc-paris",
+  "design_id": "utagawa-yoshitora-paris-france",
+  "title": "Paris, France",
+  "artist": "Utagawa Yoshitora",
+  "date": "1862",
+  "series": "Famous Places from All Nations",
+  "source": "Metropolitan Museum of Art, via Wikimedia Commons",
+  "rights": "CC0",
+  "object_url": "https://commons.wikimedia.org/wiki/File:Paris,_France_MET_DP148066.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Paris%2C_France_MET_DP148066.jpg/1280px-Paris%2C_France_MET_DP148066.jpg",
+  "local_image": null,
+  "pixel_size": [
+   3717,
+   1841
+  ],
+  "crop": [
+   0.019,
+   0.055,
+   0.96,
+   0.91
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#8a927e",
+   "#b9ab8b",
+   "#6b6361"
+  ],
+  "colors": {
+   "paper": "#beac89",
+   "accent_light": "#6c8b7c",
+   "accent_dark": "#e2aa7e",
+   "palette": [
+    "#bfc2a3",
+    "#739686",
+    "#f9d9ac",
+    "#6c8b7c",
+    "#beac89",
+    "#e2aa7e"
+   ]
+  },
+  "era": "edo",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.7,
+    "dusk": 0.3
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "city": 1.0
+    },
+    "water": {
+     "sea": 0.6,
+     "river": 0.4
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Paris",
+    "lat": 48.857,
+    "lon": 2.35,
+    "precision_km": 5
+   },
+   "fuji": false,
+   "evidence": "A harbour with a green lighthouse and tall ships, as imagined; clear sky, red horizon. Complete triptych."
+  }
+ },
+ {
+  "id": "wmc-silk-merchants",
+  "design_id": "charles-w-bartlett-silk-merchants-india",
+  "title": "Silk Merchants, India",
+  "artist": "Charles W. Bartlett",
+  "date": "1920",
+  "series": null,
+  "source": "Library of Congress, via Wikimedia Commons",
+  "rights": "Public domain",
+  "object_url": "https://commons.wikimedia.org/wiki/File:Silk_merchants,_India_3g02062u.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Silk_merchants%2C_India_3g02062u.jpg/960px-Silk_merchants%2C_India_3g02062u.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1228,
+   827
+  ],
+  "crop": [
+   0.003,
+   0.004,
+   0.994,
+   0.99
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#43442d",
+   "#5d6045",
+   "#969481"
+  ],
+  "colors": {
+   "paper": "#ab9e8b",
+   "accent_light": "#626139",
+   "accent_dark": "#91947f",
+   "palette": [
+    "#90897c",
+    "#626139",
+    "#48442e",
+    "#9d9784",
+    "#75674e",
+    "#ab9e8b"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 1.0
+    },
+    "water": {
+     "lake": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Merchants in the dappled shade of great trees by a bright, still lake."
+  }
+ },
+ {
+  "id": "wmc-surf-riders-honolulu",
+  "design_id": "charles-w-bartlett-surf-riders-honolulu",
+  "title": "Surf Riders, Honolulu",
+  "artist": "Charles W. Bartlett",
+  "date": "1920",
+  "series": null,
+  "source": "Library of Congress, via Wikimedia Commons",
+  "rights": "Public domain",
+  "object_url": "https://commons.wikimedia.org/wiki/File:Surf_riders,_Honolulu_-_CWB._LCCN92513811.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Surf_riders%2C_Honolulu_-_CWB._LCCN92513811.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1024,
+   828
+  ],
+  "crop": [
+   0.077,
+   0.145,
+   0.834,
+   0.708
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#33637b",
+   "#17355b",
+   "#548188"
+  ],
+  "colors": {
+   "paper": "#c2b883",
+   "accent_light": "#143f6a",
+   "accent_dark": "#457d89",
+   "palette": [
+    "#c2b883",
+    "#3e7483",
+    "#336a80",
+    "#143f6a",
+    "#548892",
+    "#215576"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 0.8,
+    "cloudy": 0.2
+   },
+   "wind": 0.3,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.7,
+    "dusk": 0.3
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "sea": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Waikiki, Honolulu",
+    "lat": 21.276,
+    "lon": -157.83,
+    "precision_km": 3
+   },
+   "fuji": false,
+   "evidence": "Surfers on a breaking wave in deep blue water; a small cloud in a yellow and blue sky."
+  }
+ },
+ {
+  "id": "wmc-taj-mahal-sunset",
+  "design_id": "charles-w-bartlett-taj-mahal-sunset",
+  "title": "Taj Mahal, Sunset",
+  "artist": "Charles W. Bartlett",
+  "date": "1920",
+  "series": null,
+  "source": "Honolulu Museum of Art, via Wikimedia Commons",
+  "rights": "Public domain",
+  "object_url": "https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Sunset_by_Charles_Bartlett,_woodblock,_1920_(Alt.).jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Taj_Mahal%2C_Sunset_by_Charles_Bartlett%2C_woodblock%2C_1920_%28Alt.%29.jpg/960px-Taj_Mahal%2C_Sunset_by_Charles_Bartlett%2C_woodblock%2C_1920_%28Alt.%29.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1156,
+   1596
+  ],
+  "crop": [
+   0.02,
+   0.022,
+   0.966,
+   0.958
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#34585d",
+   "#a57a49",
+   "#dac5a4"
+  ],
+  "colors": {
+   "paper": "#d2b991",
+   "accent_light": "#287891",
+   "accent_dark": "#c3864f",
+   "palette": [
+    "#d2b991",
+    "#c3864f",
+    "#464a3e",
+    "#7ea9aa",
+    "#287891",
+    "#ddcaaa"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "dusk": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 0.6,
+     "rural": 0.4
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "flat": 0.8,
+     "hilly": 0.2
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Taj Mahal, Agra",
+    "lat": 27.175,
+    "lon": 78.042,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "Peach light on the dome and sand, sky from cream to deep blue without cloud."
+  }
+ },
+ {
+  "id": "wmc-roman-forum",
+  "design_id": "attributed-to-utagawa-toyoharu-the-roman-forum-titled-a-fran",
+  "title": "The Roman Forum, titled “A Franciscan Monastery in Holland”",
+  "artist": "Attributed to Utagawa Toyoharu",
+  "date": "18th century",
+  "series": null,
+  "source": "Museum of Fine Arts, Boston, via Wikimedia Commons",
+  "rights": "Public domain",
+  "object_url": "https://commons.wikimedia.org/wiki/File:Utagawa_Toyoharu_(18th_century,_attributed)_Oranda_Furansukano_garan_no_zu.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Utagawa_Toyoharu_%2818th_century%2C_attributed%29_Oranda_Furansukano_garan_no_zu.jpg/960px-Utagawa_Toyoharu_%2818th_century%2C_attributed%29_Oranda_Furansukano_garan_no_zu.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1600,
+   1070
+  ],
+  "crop": [
+   0.01,
+   0.018,
+   0.977,
+   0.962
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#a9907b",
+   "#805e4f",
+   "#c6b098"
+  ],
+  "colors": {
+   "paper": "#e1d9cd",
+   "accent_light": "#9c4a36",
+   "accent_dark": "#9c4a36",
+   "palette": [
+    "#e1d9cd",
+    "#e2dace",
+    "#d7a88d",
+    "#948774",
+    "#9c9683",
+    "#b0a88d"
+   ]
+  },
+  "era": "edo",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.5,
+    "cloudy": 0.5
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 1.0
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "city": 1.0
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 0.8,
+     "hilly": 0.2
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Roman Forum, Rome",
+    "lat": 41.892,
+    "lon": 12.485,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Dark drifting clouds in a light sky over temples, the Colosseum and Trajan's Column."
+  }
+ },
+ {
+  "id": "wmc-venice",
+  "design_id": "utagawa-toyoharu-the-grand-canal-in-venice-titled-the-bell-o",
+  "title": "The Grand Canal in Venice, titled “The Bell of the Dutch Port of Frankai”",
+  "artist": "Utagawa Toyoharu",
+  "date": "1770s",
+  "series": null,
+  "source": "Harvard Art Museums, via Wikimedia Commons",
+  "rights": "Public domain",
+  "object_url": "https://commons.wikimedia.org/wiki/File:Utagawa_Toyoharu_-_Perspective_Picture_-_The_Bell_which_Resounds_for_Ten_Thousand_Leagues_in_the_Dutch_Port_of_Furankai.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Utagawa_Toyoharu_-_Perspective_Picture_-_The_Bell_which_Resounds_for_Ten_Thousand_Leagues_in_the_Dutch_Port_of_Furankai.jpg/960px-Utagawa_Toyoharu_-_Perspective_Picture_-_The_Bell_which_Resounds_for_Ten_Thousand_Leagues_in_the_Dutch_Port_of_Furankai.jpg",
+  "local_image": null,
+  "pixel_size": [
+   2400,
+   1626
+  ],
+  "crop": [
+   0.015,
+   0.058,
+   0.971,
+   0.899
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#d3bf9d",
+   "#a6866a",
+   "#c2aa87"
+  ],
+  "colors": {
+   "paper": "#d7c5a5",
+   "accent_light": "#77766a",
+   "accent_dark": "#cb8f65",
+   "palette": [
+    "#d7c5a5",
+    "#cb8f65",
+    "#d5c2a2",
+    "#ddc9a6",
+    "#cbb795",
+    "#dac59f"
+   ]
+  },
+  "era": "edo",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.9,
+    "cloudy": 0.1
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.6,
+    "dusk": 0.4
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "city": 1.0
+    },
+    "water": {
+     "sea": 0.5,
+     "river": 0.5
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Grand Canal, Venice",
+    "lat": 45.441,
+    "lon": 12.326,
+    "precision_km": 1
+   },
+   "fuji": false,
+   "evidence": "Gondolas on the canal, a red band low in a pale sky."
+  }
+ },
+ {
+  "id": "wmc-colossus-of-rhodes",
+  "design_id": "utagawa-kunitora-dutch-ship-entering-the-harbour-of-rhodes",
+  "title": "Dutch Ship Entering the Harbour of Rhodes",
+  "artist": "Utagawa Kunitora",
+  "date": "c. 1813–35",
+  "series": null,
+  "source": "Wikimedia Commons",
+  "rights": "Public domain",
+  "object_url": "https://commons.wikimedia.org/wiki/File:UtagawaColosse.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/UtagawaColosse.jpg/1280px-UtagawaColosse.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1326,
+   945
+  ],
+  "crop": [
+   0.068,
+   0.108,
+   0.825,
+   0.79
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#ba937f",
+   "#413445",
+   "#966b5f"
+  ],
+  "colors": {
+   "paper": "#caaf9c",
+   "accent_light": "#7c544f",
+   "accent_dark": "#d5aa8f",
+   "palette": [
+    "#3d3448",
+    "#cea48b",
+    "#352e45",
+    "#d5aa8f",
+    "#cba088",
+    "#7c544f"
+   ],
+   "paper_source": "tagger fallback"
+  },
+  "era": "edo",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.7,
+    "cloudy": 0.3
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.6,
+    "dusk": 0.4
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 0.7,
+     "town": 0.3
+    },
+    "water": {
+     "sea": 1.0
+    },
+    "terrain": {
+     "hilly": 0.6,
+     "mountain": 0.4
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Rhodes",
+    "lat": 36.45,
+    "lon": 28.226,
+    "precision_km": 2
+   },
+   "fuji": false,
+   "evidence": "The giant straddles the harbour mouth holding a smoking lamp; cloud banks over a dim, pinkish sky."
+  }
+ },
+ {
+  "id": "wmc-grand-canyon",
+  "design_id": "yoshida-hiroshi-the-grand-canyon",
+  "title": "The Grand Canyon",
+  "artist": "Yoshida Hiroshi",
+  "date": "1925",
+  "series": "The United States",
+  "source": "Tokyo Fuji Art Museum, via Wikimedia Commons",
+  "rights": "CC0",
+  "object_url": "https://commons.wikimedia.org/wiki/File:The_Grand_Canyon,_from_%22The_United_States_Series%22,_Hiroshi_Yoshida.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/The_Grand_Canyon%2C_from_%22The_United_States_Series%22%2C_Hiroshi_Yoshida.jpg",
+  "local_image": null,
+  "pixel_size": [
+   950,
+   620
+  ],
+  "crop": [
+   0.03,
+   0.014,
+   0.935,
+   0.955
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#393d45",
+   "#c6b2a2",
+   "#958782"
+  ],
+  "colors": {
+   "paper": "#cfc7b4",
+   "accent_light": "#253542",
+   "accent_dark": "#d2b09c",
+   "palette": [
+    "#cfc7b4",
+    "#d3bdaa",
+    "#b19c92",
+    "#e4d8be",
+    "#c2b2a3",
+    "#1a2331"
+   ]
+  },
+  "era": "shin_hanga",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 0.9,
+    "mist": 0.1
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.6,
+    "dusk": 0.4
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "wild": 1.0
+    },
+    "water": {
+     "none": 0.9,
+     "river": 0.1
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "Grand Canyon",
+    "lat": 36.06,
+    "lon": -112.11,
+    "precision_km": 5
+   },
+   "fuji": false,
+   "evidence": "Low warm light on the far terraces and blue shadow in the gorge; pale hazy sky."
+  }
+ },
+ {
+  "id": "wmc-america-balloons",
+  "design_id": "utagawa-yoshitora-america-enjoying-hot-air-balloons",
+  "title": "America: Enjoying Hot Air Balloons",
+  "artist": "Utagawa Yoshitora",
+  "date": "1867",
+  "series": null,
+  "source": "Metropolitan Museum of Art, via Wikimedia Commons",
+  "rights": "CC0",
+  "object_url": "https://commons.wikimedia.org/wiki/File:%E3%80%8C%E4%BA%9C%E5%A2%A8%E5%88%A9%E5%8A%A0%E5%9C%8B%E3%80%8D-%E2%80%9CAmerica%E2%80%9D-_Enjoying_Hot_Air_Balloons_MET_DP148076.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/%E3%80%8C%E4%BA%9C%E5%A2%A8%E5%88%A9%E5%8A%A0%E5%9C%8B%E3%80%8D-%E2%80%9CAmerica%E2%80%9D-_Enjoying_Hot_Air_Balloons_MET_DP148076.jpg/1280px-%E3%80%8C%E4%BA%9C%E5%A2%A8%E5%88%A9%E5%8A%A0%E5%9C%8B%E3%80%8D-%E2%80%9CAmerica%E2%80%9D-_Enjoying_Hot_Air_Balloons_MET_DP148076.jpg",
+  "local_image": null,
+  "pixel_size": [
+   3879,
+   2021
+  ],
+  "crop": [
+   0.027,
+   0.055,
+   0.95,
+   0.918
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#5c636d",
+   "#c9d0ba",
+   "#a89e8d"
+  ],
+  "colors": {
+   "paper": "#d7caac",
+   "accent_light": "#426b83",
+   "accent_dark": "#cd9a84",
+   "palette": [
+    "#426b83",
+    "#d7caac",
+    "#c5ba9f",
+    "#5e5e5f",
+    "#f2e5c8",
+    "#f7ebcd"
+   ]
+  },
+  "era": "edo",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 0.9,
+    "cloudy": 0.1
+   },
+   "wind": 0.1,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.8,
+    "dusk": 0.2
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 0.7,
+     "city": 0.3
+    },
+    "water": {
+     "sea": 0.5,
+     "river": 0.5
+    },
+    "terrain": {
+     "flat": 0.6,
+     "hilly": 0.4
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Balloons rise over a blue bay while a flag streams; clear sky with a faint red horizon. Complete triptych."
+  }
+ },
+ {
+  "id": "wmc-america-snow",
+  "design_id": "utagawa-hiroshige-ii-america-a-woman-on-horseback-in-the-sno",
+  "title": "America: A Woman on Horseback in the Snow",
+  "artist": "Utagawa Hiroshige II",
+  "date": "1860",
+  "series": null,
+  "source": "Metropolitan Museum of Art, via Wikimedia Commons",
+  "rights": "CC0",
+  "object_url": "https://commons.wikimedia.org/wiki/File:%E3%80%8C%E4%BA%9E%E5%A2%A8%E5%88%A9%E5%8A%A0%E3%80%8D-America-_A_Woman_on_Horseback_in_the_Snow_MET_DP147998.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/%E3%80%8C%E4%BA%9E%E5%A2%A8%E5%88%A9%E5%8A%A0%E3%80%8D-America-_A_Woman_on_Horseback_in_the_Snow_MET_DP147998.jpg/960px-%E3%80%8C%E4%BA%9E%E5%A2%A8%E5%88%A9%E5%8A%A0%E3%80%8D-America-_A_Woman_on_Horseback_in_the_Snow_MET_DP147998.jpg",
+  "local_image": null,
+  "pixel_size": [
+   1434,
+   2000
+  ],
+  "crop": [
+   0.07,
+   0.045,
+   0.895,
+   0.92
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#76524a",
+   "#4b5050",
+   "#8f9586"
+  ],
+  "colors": {
+   "paper": "#ead1af",
+   "accent_light": "#5b7a82",
+   "accent_dark": "#5b7a82",
+   "palette": [
+    "#6b524b",
+    "#674b44",
+    "#5b7a82",
+    "#42413e",
+    "#ead1af",
+    "#d4c2a2"
+   ]
+  },
+  "era": "edo",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "snowfall": 1.0
+   },
+   "wind": 0.2,
+   "snow_ground": 1.0,
+   "time_of_day": {
+    "day": 0.6,
+    "night": 0.4
+   },
+   "moon": false,
+   "season": {
+    "winter": 1.0
+   },
+   "seasonal_markers": [
+    "snow"
+   ],
+   "environment": {
+    "settlement": {
+     "rural": 0.5,
+     "wild": 0.5
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": null,
+   "fuji": false,
+   "evidence": "Large flakes against a dark blue sky; the pine, the ground and the rider's coat carry snow."
+  }
+ },
+ {
+  "id": "wmc-france-dusk",
+  "design_id": "utagawa-yoshitora-france",
+  "title": "France",
+  "artist": "Utagawa Yoshitora",
+  "date": "1865",
+  "series": null,
+  "source": "Metropolitan Museum of Art, via Wikimedia Commons",
+  "rights": "CC0",
+  "object_url": "https://commons.wikimedia.org/wiki/File:%E4%BB%8F%E8%98%AD%E8%A5%BF%E5%9B%BD-France_(furansukoku)_MET_DP148073.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/%E4%BB%8F%E8%98%AD%E8%A5%BF%E5%9B%BD-France_%28furansukoku%29_MET_DP148073.jpg/1280px-%E4%BB%8F%E8%98%AD%E8%A5%BF%E5%9B%BD-France_%28furansukoku%29_MET_DP148073.jpg",
+  "local_image": null,
+  "pixel_size": [
+   3962,
+   1978
+  ],
+  "crop": [
+   0.028,
+   0.052,
+   0.945,
+   0.915
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#7a807a",
+   "#5c5e61",
+   "#808a80"
+  ],
+  "colors": {
+   "paper": "#d1be9f",
+   "accent_light": "#677f7a",
+   "accent_dark": "#997068",
+   "palette": [
+    "#7a827d",
+    "#677f7a",
+    "#888b81",
+    "#727f7b",
+    "#6b6768",
+    "#5c5a5d"
+   ]
+  },
+  "era": "edo",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "figures_in_landscape",
+   "weather": {
+    "clear": 0.5,
+    "cloudy": 0.3,
+    "mist": 0.2
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "night": 0.6,
+    "dusk": 0.4
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "town": 0.6,
+     "rural": 0.4
+    },
+    "water": {
+     "none": 1.0
+    },
+    "terrain": {
+     "mountain": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "France",
+    "lat": 48.86,
+    "lon": 2.35,
+    "precision_km": 300
+   },
+   "fuji": false,
+   "evidence": "Grey night sky over dark mountains, a last orange gleam in the valley; palms and a steam engine, as imagined. Complete triptych."
+  }
+ },
+ {
+  "id": "wmc-london",
+  "design_id": "utagawa-yoshitora-london-in-england",
+  "title": "London in England",
+  "artist": "Utagawa Yoshitora",
+  "date": "1866",
+  "series": null,
+  "source": "Metropolitan Museum of Art, via Wikimedia Commons",
+  "rights": "CC0",
+  "object_url": "https://commons.wikimedia.org/wiki/File:%E8%8B%B1%E5%90%89%E5%88%A9%E5%9B%BD%E5%80%AB%E6%95%A6%E5%9B%B3-Illustration_of_London_in_England_(Igirisukoku_rondon_zu)_MET_DP147701.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/%E8%8B%B1%E5%90%89%E5%88%A9%E5%9B%BD%E5%80%AB%E6%95%A6%E5%9B%B3-Illustration_of_London_in_England_%28Igirisukoku_rondon_zu%29_MET_DP147701.jpg/1280px-%E8%8B%B1%E5%90%89%E5%88%A9%E5%9B%BD%E5%80%AB%E6%95%A6%E5%9B%B3-Illustration_of_London_in_England_%28Igirisukoku_rondon_zu%29_MET_DP147701.jpg",
+  "local_image": null,
+  "pixel_size": [
+   3872,
+   1941
+  ],
+  "crop": [
+   0.008,
+   0.045,
+   0.98,
+   0.93
+  ],
+  "rotation": 0,
+  "crop_shape": "rect",
+  "palette": [
+   "#a19f8c",
+   "#836d6d",
+   "#c0bda5"
+  ],
+  "colors": {
+   "paper": "#d1c8ae",
+   "accent_light": "#5d6f7d",
+   "accent_dark": "#b06a5d",
+   "palette": [
+    "#d1c8ae",
+    "#b2a08a",
+    "#6d9e9e",
+    "#ceb495",
+    "#fbebca",
+    "#c9a17f"
+   ]
+  },
+  "era": "edo",
+  "group": "r11-foreign",
+  "tags": {
+   "genre": "landscape",
+   "weather": {
+    "clear": 1.0
+   },
+   "wind": 0.0,
+   "snow_ground": 0.0,
+   "time_of_day": {
+    "day": 0.8,
+    "dusk": 0.2
+   },
+   "moon": false,
+   "season": null,
+   "seasonal_markers": [],
+   "environment": {
+    "settlement": {
+     "city": 1.0
+    },
+    "water": {
+     "river": 1.0
+    },
+    "terrain": {
+     "flat": 1.0
+    },
+    "flags": []
+   },
+   "place": {
+    "name": "London",
+    "lat": 51.505,
+    "lon": -0.08,
+    "precision_km": 5
+   },
+   "fuji": false,
+   "evidence": "A great bridge with lantern towers over the Thames, crowds and carriages; clear sky, pink horizon. Complete triptych."
+  }
  }
 ]
